@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans", "Noto Sans CJK JP", "Noto Sans JP", system-ui, sans-serif;
+  --font-jp: "Noto Sans CJK JP", "Noto Sans JP", "Noto Serif CJK JP", sans-serif;
+  --color-hinomaru: #bc002d;
+}
+
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  @apply bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100 antialiased;
+}
+
+:lang(ja) {
+  font-family: var(--font-jp);
+}
+
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-hinomaru;
+}

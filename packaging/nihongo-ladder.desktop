@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Nihongo Ladder
+GenericName=Japanese study
+Comment=Offline Japanese and Japan study ladder
+Exec=nihongo-ladder
+Icon=nihongo-ladder
+Terminal=false
+Categories=Education;Languages;
+Keywords=Japanese;JLPT;kanji;language;
+StartupWMClass=nihongo-ladder

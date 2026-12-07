@@ -1,0 +1,107 @@
+/**
+ * Every tunable number in the app lives here (Architecture rule 4).
+ * Learning logic imports from this file; nothing else hard-codes these values.
+ */
+
+export const SESSION_LENGTHS_MINUTES = [15, 30, 60] as const;
+export type SessionLengthMinutes = (typeof SESSION_LENGTHS_MINUTES)[number];
+
+export const tuning = {
+  scheduler: {
+    /** FSRS desired retention (spec: 0.90). */
+    desiredRetention: 0.9,
+    /** Longest interval FSRS may schedule, in days. */
+    maximumIntervalDays: 36500,
+    /** First interval for "verify" cards placed below a track's rung, in days. */
+    verifyFirstIntervalDays: 21,
+    /** Failures before an item is pulled into the "tough items" deck. */
+    leechLapseThreshold: 8,
+  },
+
+  session: {
+    /** Default daily session length. Open question for Kyle; 30 until answered. */
+    defaultDailyMinutes: 30 as SessionLengthMinutes,
+    /** New items per day at a 30-minute session; scaled linearly with session length. */
+    newItemsAt30Minutes: { words: 10, kanji: 5, grammar: 1 },
+    /** Reference length the caps above are defined for. */
+    newItemsReferenceMinutes: 30,
+    /** If due reviews exceed this, new items are skipped for the day. */
+    reviewBacklogLimit: 150,
+    /** Rough seconds per review, used to fit reviews into the session length. */
+    secondsPerReview: 12,
+  },
+
+  answers: {
+    /** Response time (ms) under which a correct answer auto-rates Easy. */
+    easyUnderMs: 4000,
+    /** Response time (ms) over which a correct answer auto-rates Hard. */
+    hardOverMs: 15000,
+    /** Number of wrong kana that still counts as a near miss ("typo?" retry once). */
+    nearMissMaxWrongKana: 1,
+  },
+
+  placement: {
+    /** Adaptive placement keeps climbing while the score on a rung is at or above this. */
+    climbScore: 0.85,
+  },
+
+  gates: {
+    /** Gate test pass mark. */
+    passMark: 0.8,
+    /** Cooldown after a failed gate, in hours. */
+    failCooldownHours: 48,
+    /** Share of a rung's items that must be in FSRS "review" state before its gate unlocks. */
+    unlockReviewShare: 0.9,
+  },
+
+  kana: {
+    /** Quick timed kana check: accuracy needed within the time limit. */
+    quickCheckAccuracy: 0.95,
+    quickCheckSeconds: 120,
+  },
+
+  listening: {
+    playbackRates: [0.75, 1, 1.25] as const,
+  },
+
+  reading: {
+    /** Furigana on by default up to and including this rung. */
+    furiganaAllUntilRung: 4,
+    /** From this rung on, furigana only for newly introduced kanji. */
+    furiganaNewKanjiOnlyFromRung: 7,
+  },
+
+  japanNotes: {
+    /** Law, rules and statistics cards older than this show a "check for changes" badge. */
+    reviewAfterMonths: 12,
+    /** Language of Japan Notes cards by rung. */
+    englishUntilRung: 5,
+    mixedFromRung: 6,
+    japaneseFromRung: 9,
+  },
+
+  recordings: {
+    /** Unstarred recordings are deleted after this many days. */
+    keepDays: 30,
+  },
+
+  tutor: {
+    /** Free talk: maximum share of unknown words in Sensei's replies. */
+    maxUnknownWordShare: 0.05,
+    /** Retries after a malformed structured reply before falling back to plain text. */
+    malformedReplyRetries: 1,
+    /** Default monthly token cap in Online mode (Kyle can change it). */
+    defaultMonthlyTokenCap: 2_000_000,
+  },
+} as const;
+
+/** Scale the 30-minute new-item caps to another session length (rounded, never below 0). */
+export function newItemCaps(minutes: number): { words: number; kanji: number; grammar: number } {
+  const factor = minutes / tuning.session.newItemsReferenceMinutes;
+  const base = tuning.session.newItemsAt30Minutes;
+  return {
+    words: Math.max(0, Math.round(base.words * factor)),
+    kanji: Math.max(0, Math.round(base.kanji * factor)),
+    grammar: Math.max(0, Math.round(base.grammar * factor)),
+  };
+}

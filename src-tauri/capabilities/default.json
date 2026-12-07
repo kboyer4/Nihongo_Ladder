@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Offline window: core APIs only. No HTTP, shell, filesystem or updater permissions. Online mode (Milestone 8) adds a separate capability scoped to api.anthropic.com.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

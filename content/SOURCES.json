@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "jmdict",
+      "name": "JMdict (English)",
+      "kind": "dataset",
+      "usedFor": "Word meanings, readings and parts of speech",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+      "homepage": "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+      "version": "JMdict_e created 2026-12-07",
+      "retrieved": "2026-12-07",
+      "credit": "This app uses the JMdict dictionary file. This file is the property of the Electronic Dictionary Research and Development Group, and is used in conformance with the Group's licence."
+    },
+    {
+      "id": "kanjidic2",
+      "name": "KANJIDIC2",
+      "kind": "dataset",
+      "usedFor": "Kanji meanings, readings, stroke counts and grades (SKIP codes left out)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://www.edrdg.org/edrdg/licence.html",
+      "homepage": "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
+      "version": "file 4, database 2026-341, created 2026-12-07",
+      "retrieved": "2026-12-07",
+      "credit": "This app uses the KANJIDIC2 dictionary file. This file is the property of the Electronic Dictionary Research and Development Group, and is used in conformance with the Group's licence."
+    },
+    {
+      "id": "kanjivg",
+      "name": "KanjiVG",
+      "kind": "dataset",
+      "usedFor": "Stroke order paths for tracing kanji and kana, and kanji components",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "homepage": "https://kanjivg.tagaini.net",
+      "version": "git 9b39713b8901 (2026-11-28)",
+      "retrieved": "2026-12-07",
+      "credit": "Stroke order data from KanjiVG, copyright (C) 2009-2025 Ulrich Apel, used under CC BY-SA 3.0."
+    },
+    {
+      "id": "kanjium",
+      "name": "Kanjium pitch accent data",
+      "kind": "dataset",
+      "usedFor": "Pitch accent (downstep) positions for words",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "homepage": "https://github.com/mifunetoshiro/kanjium",
+      "version": "git 9ebca4589565 (2026-10-03)",
+      "retrieved": "2026-12-07",
+      "credit": "Pitch accent data from Kanjium by mifunetoshiro, used under CC BY-SA 4.0."
+    },
+    {
+      "id": "ts-fsrs",
+      "name": "ts-fsrs",
+      "kind": "library",
+      "usedFor": "FSRS spaced-repetition scheduling",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/open-spaced-repetition/ts-fsrs/blob/main/LICENSE",
+      "homepage": "https://github.com/open-spaced-repetition/ts-fsrs",
+      "version": "5.4.2",
+      "retrieved": null,
+      "credit": "Scheduling by ts-fsrs from the Open Spaced Repetition project, MIT licence."
+    }
+  ]
+}

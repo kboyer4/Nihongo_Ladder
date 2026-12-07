@@ -1,0 +1,86 @@
+//! Tauri core: owns the progress database and (later) the keyring and local-service calls.
+//! Learning logic stays in TypeScript (src/core); Rust only stores and fetches.
+
+pub mod db;
+
+use rusqlite::Connection;
+use serde::Serialize;
+use std::path::PathBuf;
+use std::sync::Mutex;
+use tauri::{Manager, State};
+
+/// Folder for the database, recordings and snapshots: ~/.local/share/nihongo-ladder/
+pub const DATA_DIR_NAME: &str = "nihongo-ladder";
+
+pub struct AppState {
+    conn: Mutex<Option<Connection>>,
+    /// Why the database could not be opened, shown to Kyle instead of a crash.
+    open_error: Option<String>,
+    report: Option<db::OpenReport>,
+    data_dir: PathBuf,
+}
+
+#[derive(Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct AppStatus {
+    data_dir: String,
+    app_version: String,
+    db: Option<db::OpenReport>,
+    db_error: Option<String>,
+}
+
+fn with_conn<T>(state: &State<'_, AppState>, f: impl FnOnce(&Connection) -> db::Result<T>) -> Result<T, String> {
+    let guard = state.conn.lock().map_err(|_| "database lock poisoned".to_string())?;
+    match guard.as_ref() {
+        Some(conn) => f(conn).map_err(|e| e.to_string()),
+        None => Err(state.open_error.clone().unwrap_or_else(|| "database is not open".into())),
+    }
+}
+
+#[tauri::command]
+fn app_status(state: State<'_, AppState>, app: tauri::AppHandle) -> AppStatus {
+    AppStatus {
+        data_dir: state.data_dir.display().to_string(),
+        app_version: app.package_info().version.to_string(),
+        db: state.report.clone(),
+        db_error: state.open_error.clone(),
+    }
+}
+
+#[tauri::command]
+fn profile_get(state: State<'_, AppState>) -> Result<db::Profile, String> {
+    with_conn(&state, db::get_profile)
+}
+
+#[tauri::command]
+fn profile_update(state: State<'_, AppState>, patch: db::ProfilePatch) -> Result<db::Profile, String> {
+    with_conn(&state, |c| db::update_profile(c, &patch))
+}
+
+pub fn data_dir(app: &tauri::App) -> PathBuf {
+    // Honour an override so tests and a second profile never touch the real data.
+    if let Some(dir) = std::env::var_os("NIHONGO_LADDER_DATA_DIR") {
+        return PathBuf::from(dir);
+    }
+    app.path()
+        .data_dir()
+        .map(|d| d.join(DATA_DIR_NAME))
+        .unwrap_or_else(|_| PathBuf::from(DATA_DIR_NAME))
+}
+
+#[cfg_attr(mobile, tauri::mobile_entry_point)]
+pub fn run() {
+    tauri::Builder::default()
+        .setup(|app| {
+            let dir = data_dir(app);
+            let (conn, report, open_error) = match db::open(&dir) {
+                Ok((conn, report)) => (Some(conn), Some(report), None),
+                Err(e) => (None, None, Some(e.to_string())),
+            };
+            app.manage(AppState { conn: Mutex::new(conn), open_error, report, data_dir: dir });
+            Ok(())
+        })
+        .invoke_handler(tauri::generate_handler![app_status, profile_get, profile_update])
+        .run(tauri::generate_context!())
+        .expect("error while running Nihongo Ladder");
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "0.1.0",
+  "rung": {
+    "id": 1,
+    "title": "Sounds and first steps",
+    "jlptLevel": "pre-N5",
+    "cefr": {
+      "from": "pre-A1",
+      "to": "pre-A1"
+    },
+    "lessonIds": [
+      "lesson-r1-kana-vowels"
+    ],
+    "gateTestIds": {},
+    "targets": {
+      "kanji": 0,
+      "words": 100
+    },
+    "canDo": [
+      {
+        "id": "cando-r1-kana-1",
+        "track": "kana",
+        "text": "Can read and type every hiragana and katakana character quickly and accurately."
+      },
+      {
+        "id": "cando-r1-listening-1",
+        "track": "listening",
+        "text": "Can tell apart long and short vowels and small っ in clearly spoken words."
+      },
+      {
+        "id": "cando-r1-speaking-1",
+        "track": "speaking",
+        "text": "Can greet people and say thank you with natural pitch."
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson-r1-kana-vowels",
+      "rungId": 1,
+      "track": "kana",
+      "title": "The five vowels",
+      "explanation": "Japanese has five vowel sounds, always pronounced the same way:\n\n| Kana | Sound |\n|---|---|\n| あ | a as in *father* |\n| い | i as in *machine* |\n| う | u, with lips relaxed, not rounded |\n| え | e as in *met* |\n| お | o as in *go*, but shorter |\n\nEvery other kana is a consonant plus one of these vowels.",
+      "itemIds": [
+        "kana-3042",
+        "kana-3044",
+        "kana-3046",
+        "kana-3048",
+        "kana-304a"
+      ],
+      "exerciseIds": [
+        "ex-r1-kana-vowels-1",
+        "ex-r1-kana-vowels-2"
+      ],
+      "order": 0
+    }
+  ],
+  "kana": [
+    {
+      "id": "kana-3042",
+      "char": "あ",
+      "romaji": "a",
+      "type": "hiragana",
+      "strokeSvgRef": "dict/strokes.json",
+      "audioRef": "audio/kana/3042.ogg"
+    },
+    {
+      "id": "kana-3044",
+      "char": "い",
+      "romaji": "i",
+      "type": "hiragana",
+      "strokeSvgRef": "dict/strokes.json",
+      "audioRef": "audio/kana/3044.ogg"
+    },
+    {
+      "id": "kana-3046",
+      "char": "う",
+      "romaji": "u",
+      "type": "hiragana",
+      "strokeSvgRef": "dict/strokes.json",
+      "audioRef": "audio/kana/3046.ogg"
+    },
+    {
+      "id": "kana-3048",
+      "char": "え",
+      "romaji": "e",
+      "type": "hiragana",
+      "strokeSvgRef": "dict/strokes.json",
+      "audioRef": "audio/kana/3048.ogg"
+    },
+    {
+      "id": "kana-304a",
+      "char": "お",
+      "romaji": "o",
+      "type": "hiragana",
+      "strokeSvgRef": "dict/strokes.json",
+      "audioRef": "audio/kana/304a.ogg"
+    }
+  ],
+  "japanNotes": [
+    {
+      "id": "note-r1-etiquette-bowing",
+      "track": "etiquette",
+      "rungId": 1,
+      "title": "Bowing (お辞儀)",
+      "bodyEn": "A bow (お辞儀, ojigi) does the work of a handshake, a thank-you and an apology. Depth signals how much respect or regret is meant: a light nod of about 15 degrees (会釈, eshaku) for colleagues and shop staff, about 30 degrees (敬礼, keirei) for customers or a first meeting, and about 45 degrees (最敬礼, saikeirei) for a deep apology or great thanks.\n\nWhy: bowing shows that you place the other person, or the relationship, above yourself in that moment, which is why the person of lower status often bows a little deeper and a little longer.\n\nMany younger and urban Japanese use quick nods in daily life and save deep bows for formal moments. Foreigners are not expected to get every angle right; a sincere small bow is always welcome.",
+      "bodyJa": "",
+      "keyTermIds": [],
+      "claims": "general",
+      "sourceUrl": null,
+      "asOf": null,
+      "reviewQuestions": [
+        {
+          "q": "What is the light 15-degree bow called?",
+          "a": "えしゃく",
+          "accept": [
+            "会釈",
+            "eshaku"
+          ]
+        },
+        {
+          "q": "Roughly how deep is a bow for a sincere apology?",
+          "a": "45 degrees",
+          "accept": [
+            "45"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-r1-kana-vowels-1",
+      "type": "recognition",
+      "prompt": "Which kana is the sound “e”?",
+      "answers": [
+        "え"
+      ],
+      "distractors": [
+        "あ",
+        "い",
+        "お"
+      ],
+      "itemIds": [
+        "kana-3048"
+      ],
+      "explanation": "え is e as in *met*. あ is a, い is i, お is o."
+    },
+    {
+      "id": "ex-r1-kana-vowels-2",
+      "type": "typing",
+      "prompt": "Type the kana for “ou” (as in おう, king)",
+      "answers": [
+        "おう"
+      ],
+      "distractors": [],
+      "itemIds": [
+        "kana-304a",
+        "kana-3046"
+      ],
+      "explanation": "お followed by う makes a long o sound."
+    }
+  ]
+}
