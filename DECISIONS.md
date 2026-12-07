@@ -20,8 +20,14 @@ plus a short demo note per milestone.
   the home screen change it any day.
 - **Goal date:** none. No exam countdown; mock exams stay optional.
 - **Ladder English screens to copy:** none. Follow the CEFR-style reports as designed.
-- Still assumed, not yet confirmed: Kanjium as the pitch accent source (D-004), and
-  `makepkg -si` on the X395.
+- **Kanjium** (D-004) confirmed as the pitch accent source.
+- **`makepkg -si`:** the first try failed outside the repository (makepkg needs the folder that
+  holds the PKGBUILD). README now gives the full steps: install `base-devel git`, clone, `cd`,
+  then `makepkg -si`. Milestone 1's install check is still open until this works on the X395.
+- **Audio (open question):** Kyle offered ElevenLabs, with a Japanese-speaking version of his
+  own voice ("Kyle - A Teacher's Voice - Japanese speaking"), for listening audio. That changes
+  a fixed decision (TTS is VOICEVOX), so it waits for Kyle's choice before Milestone 4, when
+  audio is first generated. No ElevenLabs credits have been spent.
 
 ## Milestone 1 — skeleton and data
 
@@ -54,7 +60,7 @@ data. Kanjium's `accents.txt` (CC BY-SA 4.0, derived from EDRDG data) gives down
 for ~124k word/reading pairs; 20,718 of the 22,680 imported common words get a value. It is
 listed in `SOURCES.json` and on the Sources screen. Words without data will need a pitch
 written and checked during content generation (Milestone 4). **Kyle: please confirm this source
-is acceptable.**
+is acceptable.** Confirmed by Kyle on 2026-12-07.
 
 ### D-005 What the trimmed dictionary keeps
 - `content/dict/kanji.json`: the 2,136 jōyō kanji (KANJIDIC2 grades 1–8): meanings, on/kun

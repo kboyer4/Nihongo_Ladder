@@ -9,10 +9,18 @@ etiquette, law, history and daily life alongside the language.
 
 ## Install on Manjaro
 
+`makepkg` reads the `PKGBUILD` in the current folder, so get the code first and run it from
+inside the folder:
+
 ```bash
-sudo pacman -S --needed base-devel nodejs npm rust webkit2gtk-4.1 noto-fonts-cjk
+sudo pacman -S --needed base-devel git
+git clone https://github.com/kboyer4/nihongo_ladder.git
+cd nihongo_ladder
 makepkg -si
 ```
+
+`-s` installs the build tools it needs (Node.js, Rust, WebKitGTK) and `-i` installs the app.
+To update later: `git pull` in the same folder, then `makepkg -si` again.
 
 ## Develop
 
