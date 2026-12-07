@@ -9,7 +9,7 @@ arch=('x86_64')
 url="https://github.com/kboyer4/nihongo_ladder"
 license=('custom:private')
 depends=('webkit2gtk-4.1' 'gtk3' 'noto-fonts-cjk')
-makedepends=('nodejs' 'npm' 'rust' 'cargo')
+makedepends=('nodejs' 'npm' 'cargo')  # cargo comes from either the rust or the rustup package
 optdepends=(
   'ollama: Sensei, the local tutor'
   'whisper.cpp: speech to text for speaking drills'
