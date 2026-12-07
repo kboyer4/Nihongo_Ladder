@@ -380,3 +380,47 @@ export const SourcesFile = z.object({
   sources: z.array(SourceEntry).min(1),
 });
 export type SourceEntry = z.infer<typeof SourceEntry>;
+
+// ---------------------------------------------------------------------------
+// Placement banks: content/placement/<track>.json
+// Multiple-choice questions tagged with the rung whose material they test.
+// ---------------------------------------------------------------------------
+
+export const PlacementItem = z
+  .object({
+    id: z.string().regex(/^place-[a-z]+-[a-z0-9-]+$/u, 'expected an id like "place-<track>-..."'),
+    rung: RungId,
+    prompt: nonEmpty,
+    /** Optional Japanese shown large above the prompt (a word, a kanji, a sentence with a blank). */
+    ja: z.string().optional(),
+    choices: z.array(nonEmpty).min(2).max(6),
+    /** Index into choices. */
+    answer: z.number().int().min(0),
+    /** Shown after answering: the reason and the rule. */
+    explanation: z.string().default(''),
+  })
+  .superRefine((it, ctx) => {
+    if (it.answer >= it.choices.length) ctx.addIssue({ code: 'custom', path: ['answer'], message: 'answer index is past the last choice' });
+    if (new Set(it.choices).size !== it.choices.length) ctx.addIssue({ code: 'custom', path: ['choices'], message: 'choices repeat' });
+  });
+
+export const PlacementBank = z
+  .object({
+    schemaVersion: z.literal(1),
+    track: z.enum(PLACED_TRACKS),
+    /** "generated" from dictionary data by a script, or "written" by hand and reviewed. */
+    origin: z.enum(['generated', 'written']),
+    note: z.string().default(''),
+    items: z.array(PlacementItem).min(1),
+  })
+  .superRefine((b, ctx) => {
+    const seen = new Set<string>();
+    b.items.forEach((it, i) => {
+      if (seen.has(it.id)) ctx.addIssue({ code: 'custom', path: ['items', i, 'id'], message: `duplicate id ${it.id}` });
+      seen.add(it.id);
+      if (!it.id.startsWith(`place-${b.track}-`)) ctx.addIssue({ code: 'custom', path: ['items', i, 'id'], message: `ids in the ${b.track} bank start with place-${b.track}-` });
+    });
+  });
+
+export type PlacementItem = z.infer<typeof PlacementItem>;
+export type PlacementBank = z.infer<typeof PlacementBank>;

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "0.1.0",
+  "rung": {
+    "id": 9,
+    "title": "Keigo at work",
+    "jlptLevel": "N2",
+    "cefr": {
+      "from": "B2",
+      "to": "B2"
+    },
+    "lessonIds": [],
+    "gateTestIds": {},
+    "targets": {
+      "kanji": 1000,
+      "words": 6000
+    },
+    "canDo": [
+      {
+        "id": "cando-r9-kanji-1",
+        "track": "kanji",
+        "text": "Can read about 1,000 kanji, enough for business documents and most magazines."
+      },
+      {
+        "id": "cando-r9-vocabulary-1",
+        "track": "vocabulary",
+        "text": "Can talk about the economy, media and working life with about 6,000 words."
+      },
+      {
+        "id": "cando-r9-grammar-1",
+        "track": "grammar",
+        "text": "Can use honorific and humble language correctly in business situations."
+      },
+      {
+        "id": "cando-r9-listening-1",
+        "track": "listening",
+        "text": "Can follow a business phone call or meeting at normal speed."
+      },
+      {
+        "id": "cando-r9-speaking-1",
+        "track": "speaking",
+        "text": "Can handle business phone calls and meetings using appropriate keigo."
+      },
+      {
+        "id": "cando-r9-reading-1",
+        "track": "reading",
+        "text": "Can read business emails, reports and magazine articles without much help."
+      },
+      {
+        "id": "cando-r9-writing-1",
+        "track": "writing",
+        "text": "Can write business emails with correct keigo and set phrases."
+      }
+    ]
+  }
+}

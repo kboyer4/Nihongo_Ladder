@@ -1,0 +1,1128 @@
+{
+  "schemaVersion": 1,
+  "track": "grammar",
+  "origin": "written",
+  "note": "Original sentences written for placement. Answer is stored first; the app shuffles choices. Kyle (and a native speaker) should review a sample.",
+  "items": [
+    {
+      "id": "place-grammar-r2-1",
+      "rung": 2,
+      "prompt": "I am a student.",
+      "ja": "わたし（　）がくせいです。",
+      "choices": [
+        "は",
+        "を",
+        "に",
+        "で"
+      ],
+      "answer": 0,
+      "explanation": "は marks the topic: \"as for me, (I) am a student\"."
+    },
+    {
+      "id": "place-grammar-r2-2",
+      "rung": 2,
+      "prompt": "I drink coffee every morning.",
+      "ja": "まいあさ　コーヒー（　）のみます。",
+      "choices": [
+        "を",
+        "が",
+        "に",
+        "へ"
+      ],
+      "answer": 0,
+      "explanation": "を marks the direct object of an action verb like のむ."
+    },
+    {
+      "id": "place-grammar-r2-3",
+      "rung": 2,
+      "prompt": "Tomorrow I will go to school.",
+      "ja": "あした　がっこう（　）いきます。",
+      "choices": [
+        "へ",
+        "を",
+        "で",
+        "が"
+      ],
+      "answer": 0,
+      "explanation": "へ (or に) marks the direction of movement with いく."
+    },
+    {
+      "id": "place-grammar-r2-4",
+      "rung": 2,
+      "prompt": "I study at the library.",
+      "ja": "としょかん（　）べんきょうします。",
+      "choices": [
+        "で",
+        "を",
+        "が",
+        "と"
+      ],
+      "answer": 0,
+      "explanation": "で marks the place where an action happens."
+    },
+    {
+      "id": "place-grammar-r2-5",
+      "rung": 2,
+      "prompt": "I get up at 7.",
+      "ja": "7じ（　）おきます。",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "が"
+      ],
+      "answer": 0,
+      "explanation": "に marks a specific point in time such as a clock time."
+    },
+    {
+      "id": "place-grammar-r2-6",
+      "rung": 2,
+      "prompt": "There are two pencils.",
+      "ja": "えんぴつが（　）あります。",
+      "choices": [
+        "にほん",
+        "ふたつ",
+        "にまい",
+        "ふたり"
+      ],
+      "answer": 0,
+      "explanation": "Long thin objects use the counter 本: いっぽん, にほん, さんぼん. 枚 is for flat things, 人 for people."
+    },
+    {
+      "id": "place-grammar-r2-7",
+      "rung": 2,
+      "prompt": "Whose bag is this?",
+      "ja": "これは　だれ（　）かばんですか。",
+      "choices": [
+        "の",
+        "が",
+        "を",
+        "に"
+      ],
+      "answer": 0,
+      "explanation": "の links two nouns to show possession: だれのかばん, \"whose bag\"."
+    },
+    {
+      "id": "place-grammar-r2-8",
+      "rung": 2,
+      "prompt": "I didn’t watch TV yesterday.",
+      "ja": "きのう、テレビを　み（　）。",
+      "choices": [
+        "ませんでした",
+        "ません",
+        "ました",
+        "ないでした"
+      ],
+      "answer": 0,
+      "explanation": "Polite past negative is 〜ませんでした. 〜ないでした is not a correct form."
+    },
+    {
+      "id": "place-grammar-r3-1",
+      "rung": 3,
+      "prompt": "Please wait a moment.",
+      "ja": "ちょっと　まって（　）。",
+      "choices": [
+        "ください",
+        "ほしい",
+        "たい",
+        "です"
+      ],
+      "answer": 0,
+      "explanation": "て-form + ください makes a polite request."
+    },
+    {
+      "id": "place-grammar-r3-2",
+      "rung": 3,
+      "prompt": "There is a cat in the room.",
+      "ja": "へやに　ねこが（　）。",
+      "choices": [
+        "います",
+        "あります",
+        "です",
+        "いきます"
+      ],
+      "answer": 0,
+      "explanation": "いる is for living things that move (people, animals); ある is for objects and plants."
+    },
+    {
+      "id": "place-grammar-r3-3",
+      "rung": 3,
+      "prompt": "There is a book on the desk.",
+      "ja": "つくえの　うえに　ほんが（　）。",
+      "choices": [
+        "あります",
+        "います",
+        "おきます",
+        "です"
+      ],
+      "answer": 0,
+      "explanation": "ある is for objects; いる is for people and animals."
+    },
+    {
+      "id": "place-grammar-r3-4",
+      "rung": 3,
+      "prompt": "I wrote a letter and sent it.",
+      "ja": "てがみを（　）、だしました。",
+      "choices": [
+        "かいて",
+        "かきて",
+        "かって",
+        "かいで"
+      ],
+      "answer": 0,
+      "explanation": "Verbs ending in く change to いて in the て-form: かく → かいて (いく is the one exception)."
+    },
+    {
+      "id": "place-grammar-r3-5",
+      "rung": 3,
+      "prompt": "I will take the medicine, then sleep.",
+      "ja": "くすりを（　）から、ねます。",
+      "choices": [
+        "のんで",
+        "のみて",
+        "のって",
+        "のんて"
+      ],
+      "answer": 0,
+      "explanation": "Verbs ending in む, ぶ, ぬ change to んで: のむ → のんで."
+    },
+    {
+      "id": "place-grammar-r3-6",
+      "rung": 3,
+      "prompt": "It was very cold yesterday.",
+      "ja": "きのうは　とても（　）です。",
+      "choices": [
+        "さむかった",
+        "さむいでした",
+        "さむかったでした",
+        "さむくて"
+      ],
+      "answer": 0,
+      "explanation": "い-adjectives make their own past tense: さむい → さむかった (+ です for politeness). 〜いでした is wrong."
+    },
+    {
+      "id": "place-grammar-r3-7",
+      "rung": 3,
+      "prompt": "This is a quiet park.",
+      "ja": "ここは（　）こうえんです。",
+      "choices": [
+        "しずかな",
+        "しずかい",
+        "しずかの",
+        "しずか"
+      ],
+      "answer": 0,
+      "explanation": "な-adjectives take な before a noun: しずかなこうえん."
+    },
+    {
+      "id": "place-grammar-r3-8",
+      "rung": 3,
+      "prompt": "This curry is not very spicy.",
+      "ja": "このカレーは　あまり（　）。",
+      "choices": [
+        "からくないです",
+        "からいじゃないです",
+        "からいないです",
+        "からくありました"
+      ],
+      "answer": 0,
+      "explanation": "い-adjectives become negative with 〜くない: からい → からくない. じゃない is for nouns and な-adjectives."
+    },
+    {
+      "id": "place-grammar-r4-1",
+      "rung": 4,
+      "prompt": "I want to see a film tomorrow.",
+      "ja": "あした　えいがを（　）たいです。",
+      "choices": [
+        "み",
+        "みる",
+        "みて",
+        "みた"
+      ],
+      "answer": 0,
+      "explanation": "〜たい attaches to the ます-stem: みます → みたい."
+    },
+    {
+      "id": "place-grammar-r4-2",
+      "rung": 4,
+      "prompt": "It is raining now.",
+      "ja": "いま、あめが（　）います。",
+      "choices": [
+        "ふって",
+        "ふる",
+        "ふり",
+        "ふった"
+      ],
+      "answer": 0,
+      "explanation": "て-form + いる describes an action in progress: ふる → ふっている."
+    },
+    {
+      "id": "place-grammar-r4-3",
+      "rung": 4,
+      "prompt": "Mount Fuji is higher than Mount Takao.",
+      "ja": "ふじさんは　たかおさん（　）たかいです。",
+      "choices": [
+        "より",
+        "ほど",
+        "から",
+        "まで"
+      ],
+      "answer": 0,
+      "explanation": "A は B より 〜: \"A is more ... than B\". ほど is used with negatives."
+    },
+    {
+      "id": "place-grammar-r4-4",
+      "rung": 4,
+      "prompt": "Which is faster, the train or the bus?",
+      "ja": "でんしゃと　バスと、（　）が　はやいですか。",
+      "choices": [
+        "どちら",
+        "どれ",
+        "なに",
+        "どこ"
+      ],
+      "answer": 0,
+      "explanation": "Choosing between two things uses どちら (casual: どっち). どれ is for three or more."
+    },
+    {
+      "id": "place-grammar-r4-5",
+      "rung": 4,
+      "prompt": "(casual) I’m not going to school tomorrow.",
+      "ja": "あしたは　がっこうに（　）。",
+      "choices": [
+        "いかない",
+        "いかなかった",
+        "いきない",
+        "いくない"
+      ],
+      "answer": 0,
+      "explanation": "Plain negative of a う-verb: change う-sound to あ + ない: いく → いかない."
+    },
+    {
+      "id": "place-grammar-r4-6",
+      "rung": 4,
+      "prompt": "(casual) Did you already do your homework?",
+      "ja": "しゅくだい、もう（　）？",
+      "choices": [
+        "した",
+        "しった",
+        "すった",
+        "さした"
+      ],
+      "answer": 0,
+      "explanation": "する is irregular: plain past is した."
+    },
+    {
+      "id": "place-grammar-r4-7",
+      "rung": 4,
+      "prompt": "My older brother is married.",
+      "ja": "あには　けっこん（　）います。",
+      "choices": [
+        "して",
+        "する",
+        "した",
+        "しに"
+      ],
+      "answer": 0,
+      "explanation": "〜ている can describe a resulting state: けっこんしている = \"is married\" (not \"is getting married\")."
+    },
+    {
+      "id": "place-grammar-r4-8",
+      "rung": 4,
+      "prompt": "Which fruit do you like best?",
+      "ja": "くだものの　なかで　なにが（　）すきですか。",
+      "choices": [
+        "いちばん",
+        "もっと",
+        "より",
+        "ほど"
+      ],
+      "answer": 0,
+      "explanation": "〜の中で…いちばん asks for the top of a group."
+    },
+    {
+      "id": "place-grammar-r5-1",
+      "rung": 5,
+      "prompt": "I can eat sashimi.",
+      "ja": "わたしは　さしみが（　）。",
+      "choices": [
+        "たべられます",
+        "たべさせます",
+        "たべられさせます",
+        "たべれられます"
+      ],
+      "answer": 0,
+      "explanation": "Potential of ru-verbs: 〜られる. In casual speech many people say たべれる (ら抜き), but たべられる is standard."
+    },
+    {
+      "id": "place-grammar-r5-2",
+      "rung": 5,
+      "prompt": "I can write a little kanji.",
+      "ja": "かんじが　すこし（　）。",
+      "choices": [
+        "かけます",
+        "かきられます",
+        "かかせます",
+        "かきれます"
+      ],
+      "answer": 0,
+      "explanation": "Potential of u-verbs: change to the え-sound + る: かく → かける."
+    },
+    {
+      "id": "place-grammar-r5-3",
+      "rung": 5,
+      "prompt": "(casual) Let’s eat lunch together.",
+      "ja": "いっしょに　ひるごはんを（　）。",
+      "choices": [
+        "たべよう",
+        "たべろう",
+        "たべるう",
+        "たべましょ"
+      ],
+      "answer": 0,
+      "explanation": "Casual volitional of ru-verbs: 〜よう (たべよう). Polite form is たべましょう."
+    },
+    {
+      "id": "place-grammar-r5-4",
+      "rung": 5,
+      "prompt": "I’m thinking of going to Japan next year.",
+      "ja": "らいねん、にほんに（　）と　おもっています。",
+      "choices": [
+        "いこう",
+        "いけ",
+        "いき",
+        "いって"
+      ],
+      "answer": 0,
+      "explanation": "Volitional + と思っている expresses an intention you have been considering."
+    },
+    {
+      "id": "place-grammar-r5-5",
+      "rung": 5,
+      "prompt": "A friend gave me a book.",
+      "ja": "ともだちが　わたしに　ほんを（　）。",
+      "choices": [
+        "くれました",
+        "あげました",
+        "もらいました",
+        "やりました"
+      ],
+      "answer": 0,
+      "explanation": "くれる is giving toward the speaker (or the speaker’s group). あげる is giving away from the speaker."
+    },
+    {
+      "id": "place-grammar-r5-6",
+      "rung": 5,
+      "prompt": "I received a dictionary from my teacher.",
+      "ja": "わたしは　せんせいに　じしょを（　）。",
+      "choices": [
+        "もらいました",
+        "くれました",
+        "あげました",
+        "さしあげました"
+      ],
+      "answer": 0,
+      "explanation": "Receiver は giver に もらう."
+    },
+    {
+      "id": "place-grammar-r5-7",
+      "rung": 5,
+      "prompt": "I read a picture book to my little sister.",
+      "ja": "いもうとに　えほんを　よんで（　）。",
+      "choices": [
+        "あげました",
+        "くれました",
+        "もらいました",
+        "いただきました"
+      ],
+      "answer": 0,
+      "explanation": "て-form + あげる: doing a favour for someone else."
+    },
+    {
+      "id": "place-grammar-r5-8",
+      "rung": 5,
+      "prompt": "My mother knitted a sweater for me.",
+      "ja": "ははに　セーターを　あんで（　）。",
+      "choices": [
+        "もらいました",
+        "あげました",
+        "やりました",
+        "さしあげました"
+      ],
+      "answer": 0,
+      "explanation": "Person に て-form + もらう: having someone do something for you. (はは が あんでくれました says the same.)"
+    },
+    {
+      "id": "place-grammar-r6-1",
+      "rung": 6,
+      "prompt": "Someone stepped on my foot on the train.",
+      "ja": "でんしゃで　あしを（　）。",
+      "choices": [
+        "ふまれました",
+        "ふませました",
+        "ふみました",
+        "ふまられました"
+      ],
+      "answer": 0,
+      "explanation": "The suffering passive: 〜れる/られる shows something happened to you. ふむ → ふまれる."
+    },
+    {
+      "id": "place-grammar-r6-2",
+      "rung": 6,
+      "prompt": "The teacher made the students write essays.",
+      "ja": "せんせいは　がくせいに　さくぶんを（　）。",
+      "choices": [
+        "かかせました",
+        "かかれました",
+        "かきました",
+        "かかされました"
+      ],
+      "answer": 0,
+      "explanation": "Causative: u-verbs take 〜せる: かく → かかせる (\"make/let write\")."
+    },
+    {
+      "id": "place-grammar-r6-3",
+      "rung": 6,
+      "prompt": "As a child, I was made to eat vegetables by my mother.",
+      "ja": "こどものころ、ははに　やさいを（　）。",
+      "choices": [
+        "たべさせられました",
+        "たべさせました",
+        "たべられました",
+        "たべさせさせました"
+      ],
+      "answer": 0,
+      "explanation": "Causative-passive 〜させられる: being made to do something."
+    },
+    {
+      "id": "place-grammar-r6-4",
+      "rung": 6,
+      "prompt": "A: What’s wrong? B: I have a headache.",
+      "ja": "A：どうしたんですか。B：あたまが（　）んです。",
+      "choices": [
+        "いたい",
+        "いたいな",
+        "いたくて",
+        "いたかっ"
+      ],
+      "answer": 0,
+      "explanation": "〜んです explains a situation; い-adjectives attach directly: いたいんです."
+    },
+    {
+      "id": "place-grammar-r6-5",
+      "rung": 6,
+      "prompt": "Why didn’t you come yesterday?",
+      "ja": "どうして　きのう　こなかった（　）か。",
+      "choices": [
+        "んです",
+        "のだ",
+        "ことです",
+        "ものです"
+      ],
+      "answer": 0,
+      "explanation": "〜んですか asks for an explanation."
+    },
+    {
+      "id": "place-grammar-r6-6",
+      "rung": 6,
+      "prompt": "What time will the teacher come?",
+      "ja": "せんせいは　なんじに（　）か。",
+      "choices": [
+        "いらっしゃいます",
+        "まいります",
+        "おります",
+        "いたします"
+      ],
+      "answer": 0,
+      "explanation": "いらっしゃる is the honorific for 来る/行く/いる, used for others. まいる and おる are humble, used for yourself."
+    },
+    {
+      "id": "place-grammar-r6-7",
+      "rung": 6,
+      "prompt": "I will carry your luggage.",
+      "ja": "わたしが　にもつを（　）。",
+      "choices": [
+        "おもちします",
+        "おもちになります",
+        "もたれます",
+        "おもちください"
+      ],
+      "answer": 0,
+      "explanation": "Humble form お + ます-stem + する for your own action toward someone you respect."
+    },
+    {
+      "id": "place-grammar-r6-8",
+      "rung": 6,
+      "prompt": "I was told by the doctor to stop drinking.",
+      "ja": "いしゃに　おさけを　やめるように（　）。",
+      "choices": [
+        "いわれました",
+        "いわせました",
+        "いいました",
+        "いわさせました"
+      ],
+      "answer": 0,
+      "explanation": "Passive of いう: いわれる. 〜ように言われる = \"was told to\"."
+    },
+    {
+      "id": "place-grammar-r7-1",
+      "rung": 7,
+      "prompt": "If you press this button, the door opens.",
+      "ja": "このボタンを　おす（　）、ドアが　あきます。",
+      "choices": [
+        "と",
+        "なら",
+        "ので",
+        "けど"
+      ],
+      "answer": 0,
+      "explanation": "と shows a natural or automatic result: whenever A, B happens."
+    },
+    {
+      "id": "place-grammar-r7-2",
+      "rung": 7,
+      "prompt": "If it were cheaper, I would buy it.",
+      "ja": "もっと　やす（　）、かいます。",
+      "choices": [
+        "ければ",
+        "くれば",
+        "いれば",
+        "かれば"
+      ],
+      "answer": 0,
+      "explanation": "ば-form of い-adjectives: drop い, add ければ: やすい → やすければ."
+    },
+    {
+      "id": "place-grammar-r7-3",
+      "rung": 7,
+      "prompt": "A: I want to go to Kyoto. B: If it’s Kyoto, autumn is best.",
+      "ja": "A：きょうとに　いきたいんです。B：きょうと（　）、あきが　いちばんですよ。",
+      "choices": [
+        "なら",
+        "たら",
+        "と",
+        "ば"
+      ],
+      "answer": 0,
+      "explanation": "なら picks up what the other person said: \"if (we are talking about) Kyoto...\"."
+    },
+    {
+      "id": "place-grammar-r7-4",
+      "rung": 7,
+      "prompt": "I’ll call when I get home.",
+      "ja": "うちに　かえっ（　）、でんわします。",
+      "choices": [
+        "たら",
+        "と",
+        "ば",
+        "なら"
+      ],
+      "answer": 0,
+      "explanation": "たら: \"when/after A happens, (then) B\". It works with requests and intentions, which と cannot take."
+    },
+    {
+      "id": "place-grammar-r7-5",
+      "rung": 7,
+      "prompt": "This cake looks delicious.",
+      "ja": "このケーキは　おいし（　）ですね。",
+      "choices": [
+        "そう",
+        "らしい",
+        "よう",
+        "みたい"
+      ],
+      "answer": 0,
+      "explanation": "Stem + そう: \"looks ~\" from what you see. い-adjectives drop the い: おいしい → おいしそう."
+    },
+    {
+      "id": "place-grammar-r7-6",
+      "rung": 7,
+      "prompt": "According to the forecast, it will rain tomorrow.",
+      "ja": "てんきよほうに　よると、あしたは　あめが　ふる（　）です。",
+      "choices": [
+        "そう",
+        "つもり",
+        "ため",
+        "ばかり"
+      ],
+      "answer": 0,
+      "explanation": "Plain form + そうだ reports hearsay: \"I hear that...\". Often paired with によると."
+    },
+    {
+      "id": "place-grammar-r7-7",
+      "rung": 7,
+      "prompt": "The lights are off. It seems no one is here.",
+      "ja": "でんきが　ついていません。だれも　いない（　）です。",
+      "choices": [
+        "よう",
+        "ように",
+        "ような",
+        "ようで"
+      ],
+      "answer": 0,
+      "explanation": "〜ようだ: a judgement based on evidence you observe."
+    },
+    {
+      "id": "place-grammar-r7-8",
+      "rung": 7,
+      "prompt": "He is a manly man.",
+      "ja": "かれは　おとこ（　）ひとです。",
+      "choices": [
+        "らしい",
+        "らしく",
+        "そうな",
+        "ような"
+      ],
+      "answer": 0,
+      "explanation": "Noun + らしい: \"typical of / living up to\" that noun. Before a noun it stays らしい."
+    },
+    {
+      "id": "place-grammar-r8-1",
+      "rung": 8,
+      "prompt": "(written style) This is an important problem.",
+      "ja": "これは重要な問題（　）。",
+      "choices": [
+        "である",
+        "でございます",
+        "であります",
+        "なのです"
+      ],
+      "answer": 0,
+      "explanation": "Written だ/である style uses である. であります is a speech style; でございます is very polite speech."
+    },
+    {
+      "id": "place-grammar-r8-2",
+      "rung": 8,
+      "prompt": "It was raining. Nevertheless, the match went ahead as planned.",
+      "ja": "雨が降っていた。（　）、試合は予定通り行われた。",
+      "choices": [
+        "それにもかかわらず",
+        "そのため",
+        "したがって",
+        "つまり"
+      ],
+      "answer": 0,
+      "explanation": "それにもかかわらず introduces a result contrary to expectation."
+    },
+    {
+      "id": "place-grammar-r8-3",
+      "rung": 8,
+      "prompt": "The yen weakened. As a result, import prices rose.",
+      "ja": "円安が進んだ。（　）、輸入品の価格が上がった。",
+      "choices": [
+        "そのため",
+        "ところが",
+        "ただし",
+        "それとも"
+      ],
+      "answer": 0,
+      "explanation": "そのため introduces a consequence."
+    },
+    {
+      "id": "place-grammar-r8-4",
+      "rung": 8,
+      "prompt": "Participation is free. However, travel costs are your own.",
+      "ja": "参加費は無料です。（　）、交通費は各自負担です。",
+      "choices": [
+        "ただし",
+        "だから",
+        "それで",
+        "すると"
+      ],
+      "answer": 0,
+      "explanation": "ただし adds a condition or exception to what was just said."
+    },
+    {
+      "id": "place-grammar-r8-5",
+      "rung": 8,
+      "prompt": "Although he had a fever, he went to work.",
+      "ja": "彼は熱がある（　）、出勤した。",
+      "choices": [
+        "にもかかわらず",
+        "によって",
+        "について",
+        "に対して"
+      ],
+      "answer": 0,
+      "explanation": "〜にもかかわらず: \"despite / although\", formal."
+    },
+    {
+      "id": "place-grammar-r8-6",
+      "rung": 8,
+      "prompt": "According to the police, the cause of the accident was speeding.",
+      "ja": "警察（　）、事故の原因はスピードの出しすぎだという。",
+      "choices": [
+        "によると",
+        "において",
+        "にとって",
+        "に比べて"
+      ],
+      "answer": 0,
+      "explanation": "〜によると names the source of information, common in news."
+    },
+    {
+      "id": "place-grammar-r8-7",
+      "rung": 8,
+      "prompt": "The mayor answered the citizens’ questions carefully.",
+      "ja": "市民の質問（　）、市長は丁寧に答えた。",
+      "choices": [
+        "に対して",
+        "にとって",
+        "によって",
+        "において"
+      ],
+      "answer": 0,
+      "explanation": "〜に対して: \"toward / in response to\"."
+    },
+    {
+      "id": "place-grammar-r8-8",
+      "rung": 8,
+      "prompt": "It is not the case that all Japanese people like sashimi.",
+      "ja": "日本人がみんな刺身が好きだという（　）。",
+      "choices": [
+        "わけではない",
+        "ことにする",
+        "ものだ",
+        "ところだ"
+      ],
+      "answer": 0,
+      "explanation": "〜わけではない denies a general assumption: \"it doesn’t mean that...\"."
+    },
+    {
+      "id": "place-grammar-r9-1",
+      "rung": 9,
+      "prompt": "May I see the materials?",
+      "ja": "資料を（　）でしょうか。",
+      "choices": [
+        "拝見してもよろしい",
+        "拝見なさっても",
+        "ご覧になってもよろしい",
+        "見られても"
+      ],
+      "answer": 0,
+      "explanation": "拝見する is the humble form of 見る for your own action. ご覧になる is honorific, for the other person."
+    },
+    {
+      "id": "place-grammar-r9-2",
+      "rung": 9,
+      "prompt": "(on the phone to a client) Tanaka, our manager, is away from his desk.",
+      "ja": "（電話で）部長の田中は、ただいま席を（　）。",
+      "choices": [
+        "外しております",
+        "お外しになっています",
+        "外されています",
+        "外していらっしゃいます"
+      ],
+      "answer": 0,
+      "explanation": "Speaking to someone outside your company, you use humble forms even for your own boss (uchi/soto)."
+    },
+    {
+      "id": "place-grammar-r9-3",
+      "rung": 9,
+      "prompt": "I plan to visit your company tomorrow.",
+      "ja": "明日、御社に（　）予定です。",
+      "choices": [
+        "伺う",
+        "いらっしゃる",
+        "参られる",
+        "お越しになる"
+      ],
+      "answer": 0,
+      "explanation": "伺う is the humble form of 行く/訪ねる for your own visit."
+    },
+    {
+      "id": "place-grammar-r9-4",
+      "rung": 9,
+      "prompt": "(email opening) Thank you as always for your support.",
+      "ja": "いつも大変お世話に（　）。",
+      "choices": [
+        "なっております",
+        "なります",
+        "されております",
+        "いたしております"
+      ],
+      "answer": 0,
+      "explanation": "いつもお世話になっております is the standard business email opening."
+    },
+    {
+      "id": "place-grammar-r9-5",
+      "rung": 9,
+      "prompt": "I would be grateful if you could confirm.",
+      "ja": "ご確認（　）ますよう、よろしくお願いいたします。",
+      "choices": [
+        "いただけ",
+        "させていただき",
+        "いたし",
+        "なされ"
+      ],
+      "answer": 0,
+      "explanation": "ご + noun + いただけますよう: a polite request for the other person’s action."
+    },
+    {
+      "id": "place-grammar-r9-6",
+      "rung": 9,
+      "prompt": "I read the book my teacher wrote.",
+      "ja": "先生がお書きになった本を（　）。",
+      "choices": [
+        "拝読しました",
+        "お読みになりました",
+        "読まれました",
+        "ご覧になりました"
+      ],
+      "answer": 0,
+      "explanation": "拝読する is the humble form of 読む for your own reading."
+    },
+    {
+      "id": "place-grammar-r9-7",
+      "rung": 9,
+      "prompt": "Is this Mr Tanaka? Please wait a moment.",
+      "ja": "田中様でいらっしゃいますか。少々（　）ください。",
+      "choices": [
+        "お待ち",
+        "お待ちして",
+        "待たれて",
+        "待ちになって"
+      ],
+      "answer": 0,
+      "explanation": "お + ます-stem + ください is an honorific request: お待ちください."
+    },
+    {
+      "id": "place-grammar-r9-8",
+      "rung": 9,
+      "prompt": "We will deliver your order tomorrow.",
+      "ja": "ご注文の品は、明日（　）いたします。",
+      "choices": [
+        "お届け",
+        "お届けに",
+        "届けられ",
+        "お届けさせ"
+      ],
+      "answer": 0,
+      "explanation": "お + stem + いたす is a humble form for your own action toward the customer."
+    },
+    {
+      "id": "place-grammar-r10-1",
+      "rung": 10,
+      "prompt": "Because of heavy rain, we had no choice but to cancel the event.",
+      "ja": "大雨のため、イベントは中止（　）。",
+      "choices": [
+        "せざるを得なかった",
+        "しざるを得なかった",
+        "するざるを得なかった",
+        "さざるを得なかった"
+      ],
+      "answer": 0,
+      "explanation": "〜ざるを得ない: \"cannot avoid doing\". する becomes せざるを得ない."
+    },
+    {
+      "id": "place-grammar-r10-2",
+      "rung": 10,
+      "prompt": "Ignoring everyone’s worries, he climbed the mountain alone.",
+      "ja": "周囲の心配（　）、彼は一人で山に登った。",
+      "choices": [
+        "をよそに",
+        "をもとに",
+        "を通じて",
+        "をめぐって"
+      ],
+      "answer": 0,
+      "explanation": "〜をよそに: disregarding something others care about."
+    },
+    {
+      "id": "place-grammar-r10-3",
+      "rung": 10,
+      "prompt": "Once you become company president, you probably can’t relax even on holidays.",
+      "ja": "社長（　）、休日も気が休まらないだろう。",
+      "choices": [
+        "ともなると",
+        "にしては",
+        "とはいえ",
+        "であれ"
+      ],
+      "answer": 0,
+      "explanation": "〜ともなると: \"when it comes to (a higher status or level)\", followed by what naturally follows."
+    },
+    {
+      "id": "place-grammar-r10-4",
+      "rung": 10,
+      "prompt": "Hearing that story, I couldn’t help laughing.",
+      "ja": "その話を聞いて、笑わ（　）。",
+      "choices": [
+        "ずにはいられなかった",
+        "ざるをえた",
+        "ないわけだった",
+        "ずじまいだった"
+      ],
+      "answer": 0,
+      "explanation": "〜ずにはいられない: \"cannot help doing\"."
+    },
+    {
+      "id": "place-grammar-r10-5",
+      "rung": 10,
+      "prompt": "He can’t keep a secret, so better not tell him.",
+      "ja": "彼は口が（　）から、秘密は話さないほうがいい。",
+      "choices": [
+        "軽い",
+        "重い",
+        "高い",
+        "堅い"
+      ],
+      "answer": 0,
+      "explanation": "口が軽い: talks too freely. 口が堅い is the opposite: keeps secrets."
+    },
+    {
+      "id": "place-grammar-r10-6",
+      "rung": 10,
+      "prompt": "This is a matter of life and death.",
+      "ja": "これは命（　）問題だ。",
+      "choices": [
+        "にかかわる",
+        "に沿った",
+        "にわたる",
+        "にひきかえ"
+      ],
+      "answer": 0,
+      "explanation": "〜にかかわる: \"affecting / involving (something serious)\"."
+    },
+    {
+      "id": "place-grammar-r10-7",
+      "rung": 10,
+      "prompt": "Although I got my licence, I haven’t driven even once.",
+      "ja": "免許は取った（　）、まだ一度も運転していない。",
+      "choices": [
+        "ものの",
+        "ものなら",
+        "ものだから",
+        "ものを"
+      ],
+      "answer": 0,
+      "explanation": "〜ものの: \"although\", admitting A but B does not follow."
+    },
+    {
+      "id": "place-grammar-r10-8",
+      "rung": 10,
+      "prompt": "So busy I’d take help from anyone.",
+      "ja": "猫の手も（　）ほど忙しい。",
+      "choices": [
+        "借りたい",
+        "貸したい",
+        "欲しくない",
+        "借りられる"
+      ],
+      "answer": 0,
+      "explanation": "猫の手も借りたい: \"would even borrow a cat’s paws\", extremely busy."
+    },
+    {
+      "id": "place-grammar-r11-1",
+      "rung": 11,
+      "prompt": "Hearing the victim’s story, I cannot help feeling sympathy.",
+      "ja": "被害者の話に、同情（　）。",
+      "choices": [
+        "を禁じ得ない",
+        "を余儀なくされる",
+        "に足る",
+        "をもって"
+      ],
+      "answer": 0,
+      "explanation": "〜を禁じ得ない (formal): cannot suppress a feeling."
+    },
+    {
+      "id": "place-grammar-r11-2",
+      "rung": 11,
+      "prompt": "As of today, applications will close.",
+      "ja": "本日（　）、受付を終了いたします。",
+      "choices": [
+        "をもって",
+        "にあって",
+        "をおいて",
+        "に至って"
+      ],
+      "answer": 0,
+      "explanation": "〜をもって marks the point of ending in formal announcements."
+    },
+    {
+      "id": "place-grammar-r11-3",
+      "rung": 11,
+      "prompt": "Anyone who is a teacher should be a model for students.",
+      "ja": "教師（　）、生徒の模範であるべきだ。",
+      "choices": [
+        "たるもの",
+        "なりとも",
+        "ならでは",
+        "ごとき"
+      ],
+      "answer": 0,
+      "explanation": "〜たるもの: \"anyone who is (a role)\", followed by how they should be."
+    },
+    {
+      "id": "place-grammar-r11-4",
+      "rung": 11,
+      "prompt": "This is a scene you can only find in Kyoto.",
+      "ja": "これは京都（　）の風景だ。",
+      "choices": [
+        "ならでは",
+        "ばかり",
+        "ずくめ",
+        "まみれ"
+      ],
+      "answer": 0,
+      "explanation": "〜ならではの: unique to that place or person."
+    },
+    {
+      "id": "place-grammar-r11-5",
+      "rung": 11,
+      "prompt": "Regardless of the reason, lateness is not accepted.",
+      "ja": "理由の（　）、遅刻は認めない。",
+      "choices": [
+        "いかんによらず",
+        "ことなしに",
+        "ゆえに",
+        "までもなく"
+      ],
+      "answer": 0,
+      "explanation": "〜のいかんによらず (formal): regardless of."
+    },
+    {
+      "id": "place-grammar-r11-6",
+      "rung": 11,
+      "prompt": "He is a person worthy of trust.",
+      "ja": "彼は信頼する（　）人物だ。",
+      "choices": [
+        "に足る",
+        "に堪えない",
+        "に至る",
+        "に即した"
+      ],
+      "answer": 0,
+      "explanation": "〜に足る: \"worthy of / sufficient for\"."
+    },
+    {
+      "id": "place-grammar-r11-7",
+      "rung": 11,
+      "prompt": "In order to realise his dream, he decided to study abroad.",
+      "ja": "夢を実現す（　）、彼は留学を決意した。",
+      "choices": [
+        "べく",
+        "べし",
+        "べき",
+        "べからず"
+      ],
+      "answer": 0,
+      "explanation": "〜べく (formal): \"in order to\". する can become すべく."
+    },
+    {
+      "id": "place-grammar-r11-8",
+      "rung": 11,
+      "prompt": "Because it’s a long weekend, tourist spots are all crowded.",
+      "ja": "連休（　）、観光地はどこも混雑している。",
+      "choices": [
+        "とあって",
+        "といえども",
+        "とばかりに",
+        "ときたら"
+      ],
+      "answer": 0,
+      "explanation": "〜とあって: \"because of (a special circumstance)\", formal or news style."
+    }
+  ]
+}

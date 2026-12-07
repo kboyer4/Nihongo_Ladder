@@ -1,0 +1,2546 @@
+{
+  "schemaVersion": 1,
+  "track": "vocabulary",
+  "origin": "generated",
+  "note": "Generated from JMdict by scripts/build-placement.ts. Rungs follow JMdict frequency bands split at the ladder targets.",
+  "items": [
+    {
+      "id": "place-vocabulary-r1-1",
+      "rung": 1,
+      "prompt": "What does this word mean?",
+      "ja": "これ",
+      "choices": [
+        "this",
+        "already",
+        "Mr",
+        "this sort of"
+      ],
+      "answer": 0,
+      "explanation": "これ: this, this one."
+    },
+    {
+      "id": "place-vocabulary-r1-2",
+      "rung": 1,
+      "prompt": "Which word means \"already\"?",
+      "choices": [
+        "もう",
+        "ただ",
+        "そんな",
+        "その"
+      ],
+      "answer": 0,
+      "explanation": "\"already\" is もう."
+    },
+    {
+      "id": "place-vocabulary-r1-3",
+      "rung": 1,
+      "prompt": "What does this word mean?",
+      "ja": "ちょっと",
+      "choices": [
+        "a little",
+        "already",
+        "that",
+        "ordinary"
+      ],
+      "answer": 0,
+      "explanation": "ちょっと: a little, a bit, slightly."
+    },
+    {
+      "id": "place-vocabulary-r1-4",
+      "rung": 1,
+      "prompt": "Which word means \"here\"?",
+      "choices": [
+        "ここ",
+        "こんな",
+        "さん",
+        "いい"
+      ],
+      "answer": 0,
+      "explanation": "\"here\" is ここ."
+    },
+    {
+      "id": "place-vocabulary-r1-5",
+      "rung": 1,
+      "prompt": "What does this word mean?",
+      "ja": "さん",
+      "choices": [
+        "Mr",
+        "good",
+        "such",
+        "already"
+      ],
+      "answer": 0,
+      "explanation": "さん: Mr, Mrs, Miss."
+    },
+    {
+      "id": "place-vocabulary-r1-6",
+      "rung": 1,
+      "prompt": "Which word means \"-ness\"?",
+      "choices": [
+        "さ",
+        "もう",
+        "ただ",
+        "その"
+      ],
+      "answer": 0,
+      "explanation": "\"-ness\" is さ."
+    },
+    {
+      "id": "place-vocabulary-r1-7",
+      "rung": 1,
+      "prompt": "What does this word mean?",
+      "ja": "ただ",
+      "choices": [
+        "ordinary",
+        "this",
+        "Mr",
+        "here"
+      ],
+      "answer": 0,
+      "explanation": "ただ: ordinary, common, usual."
+    },
+    {
+      "id": "place-vocabulary-r1-8",
+      "rung": 1,
+      "prompt": "Which word means \"such\"?",
+      "choices": [
+        "そんな",
+        "こんな",
+        "その",
+        "この"
+      ],
+      "answer": 0,
+      "explanation": "\"such\" is そんな."
+    },
+    {
+      "id": "place-vocabulary-r1-9",
+      "rung": 1,
+      "prompt": "What does this word mean?",
+      "ja": "その",
+      "choices": [
+        "that",
+        "this",
+        "such",
+        "this sort of"
+      ],
+      "answer": 0,
+      "explanation": "その: that, the."
+    },
+    {
+      "id": "place-vocabulary-r1-10",
+      "rung": 1,
+      "prompt": "Which word means \"good\"?",
+      "choices": [
+        "いい",
+        "そんな",
+        "こんな",
+        "ちょっと"
+      ],
+      "answer": 0,
+      "explanation": "\"good\" is いい."
+    },
+    {
+      "id": "place-vocabulary-r1-11",
+      "rung": 1,
+      "prompt": "What does this word mean?",
+      "ja": "この",
+      "choices": [
+        "this",
+        "that",
+        "this sort of",
+        "such"
+      ],
+      "answer": 0,
+      "explanation": "この: this."
+    },
+    {
+      "id": "place-vocabulary-r1-12",
+      "rung": 1,
+      "prompt": "Which word means \"as\"?",
+      "choices": [
+        "まま",
+        "さ",
+        "ただ",
+        "いい"
+      ],
+      "answer": 0,
+      "explanation": "\"as\" is まま."
+    },
+    {
+      "id": "place-vocabulary-r1-13",
+      "rung": 1,
+      "prompt": "What does this word mean?",
+      "ja": "こんな",
+      "choices": [
+        "this sort of",
+        "such",
+        "this",
+        "that"
+      ],
+      "answer": 0,
+      "explanation": "こんな: this sort of, this kind of, like this."
+    },
+    {
+      "id": "place-vocabulary-r2-1",
+      "rung": 2,
+      "prompt": "What does this word mean?",
+      "ja": "言",
+      "choices": [
+        "word",
+        "president",
+        "foreigner",
+        "head office"
+      ],
+      "answer": 0,
+      "explanation": "言 (げん): word, remark, statement."
+    },
+    {
+      "id": "place-vocabulary-r2-2",
+      "rung": 2,
+      "prompt": "Which word means \"doomed\"?",
+      "choices": [
+        "上がったり",
+        "十二",
+        "こちら",
+        "かなり"
+      ],
+      "answer": 0,
+      "explanation": "\"doomed\" is 上がったり (あがったり)."
+    },
+    {
+      "id": "place-vocabulary-r2-3",
+      "rung": 2,
+      "prompt": "What does this word mean?",
+      "ja": "見つける",
+      "choices": [
+        "to find",
+        "to be seen",
+        "to show",
+        "to arrange"
+      ],
+      "answer": 0,
+      "explanation": "見つける (みつける): to find, to discover, to come across."
+    },
+    {
+      "id": "place-vocabulary-r2-4",
+      "rung": 2,
+      "prompt": "Which word means \"from now on\"?",
+      "choices": [
+        "今後",
+        "三人",
+        "国会",
+        "山"
+      ],
+      "answer": 0,
+      "explanation": "\"from now on\" is 今後 (こんご)."
+    },
+    {
+      "id": "place-vocabulary-r2-5",
+      "rung": 2,
+      "prompt": "What does this word mean?",
+      "ja": "社長",
+      "choices": [
+        "company president",
+        "time",
+        "university",
+        "a year"
+      ],
+      "answer": 0,
+      "explanation": "社長 (しゃちょう): company president, manager, director."
+    },
+    {
+      "id": "place-vocabulary-r2-6",
+      "rung": 2,
+      "prompt": "Which word means \"head office\"?",
+      "choices": [
+        "本社",
+        "気分",
+        "国会",
+        "東"
+      ],
+      "answer": 0,
+      "explanation": "\"head office\" is 本社 (ほんしゃ)."
+    },
+    {
+      "id": "place-vocabulary-r2-7",
+      "rung": 2,
+      "prompt": "What does this word mean?",
+      "ja": "二つ",
+      "choices": [
+        "two",
+        "four",
+        "six",
+        "eight"
+      ],
+      "answer": 0,
+      "explanation": "二つ (ふたつ): two."
+    },
+    {
+      "id": "place-vocabulary-r2-8",
+      "rung": 2,
+      "prompt": "Which word means \"to also be\"?",
+      "choices": [
+        "でもある",
+        "今後",
+        "大会",
+        "どう"
+      ],
+      "answer": 0,
+      "explanation": "\"to also be\" is でもある."
+    },
+    {
+      "id": "place-vocabulary-r2-9",
+      "rung": 2,
+      "prompt": "What does this word mean?",
+      "ja": "後ろ",
+      "choices": [
+        "back",
+        "metre",
+        "east",
+        "mountain"
+      ],
+      "answer": 0,
+      "explanation": "後ろ (うしろ): back, behind, rear."
+    },
+    {
+      "id": "place-vocabulary-r2-10",
+      "rung": 2,
+      "prompt": "Which word means \"east\"?",
+      "choices": [
+        "東",
+        "人間",
+        "三人",
+        "気"
+      ],
+      "answer": 0,
+      "explanation": "\"east\" is 東 (ひがし)."
+    },
+    {
+      "id": "place-vocabulary-r2-11",
+      "rung": 2,
+      "prompt": "What does this word mean?",
+      "ja": "出す",
+      "choices": [
+        "to take out",
+        "to give birth",
+        "university",
+        "Japan"
+      ],
+      "answer": 0,
+      "explanation": "出す (だす): to take out, to get out."
+    },
+    {
+      "id": "place-vocabulary-r2-12",
+      "rung": 2,
+      "prompt": "Which word means \"human being\"?",
+      "choices": [
+        "人間",
+        "一日",
+        "時間",
+        "国"
+      ],
+      "answer": 0,
+      "explanation": "\"human being\" is 人間 (にんげん)."
+    },
+    {
+      "id": "place-vocabulary-r2-13",
+      "rung": 2,
+      "prompt": "What does this word mean?",
+      "ja": "来る",
+      "choices": [
+        "to come",
+        "considerably",
+        "to arrange",
+        "to put in"
+      ],
+      "answer": 0,
+      "explanation": "来る (くる): to come, to approach, to arrive."
+    },
+    {
+      "id": "place-vocabulary-r2-14",
+      "rung": 2,
+      "prompt": "Which word means \"eye\"?",
+      "choices": [
+        "目",
+        "時間",
+        "今後",
+        "外国"
+      ],
+      "answer": 0,
+      "explanation": "\"eye\" is 目 (め)."
+    },
+    {
+      "id": "place-vocabulary-r2-15",
+      "rung": 2,
+      "prompt": "What does this word mean?",
+      "ja": "小さな",
+      "choices": [
+        "small",
+        "that sort of",
+        "which",
+        "what kind of"
+      ],
+      "answer": 0,
+      "explanation": "小さな (ちいさな): small, little, tiny."
+    },
+    {
+      "id": "place-vocabulary-r2-16",
+      "rung": 2,
+      "prompt": "Which word means \"the preceding year\"?",
+      "choices": [
+        "前年",
+        "大会",
+        "手",
+        "中国"
+      ],
+      "answer": 0,
+      "explanation": "\"the preceding year\" is 前年 (ぜんねん)."
+    },
+    {
+      "id": "place-vocabulary-r3-1",
+      "rung": 3,
+      "prompt": "What does this word mean?",
+      "ja": "少女",
+      "choices": [
+        "girl",
+        "meeting",
+        "alighting",
+        "word"
+      ],
+      "answer": 0,
+      "explanation": "少女 (しょうじょ): girl, young lady."
+    },
+    {
+      "id": "place-vocabulary-r3-2",
+      "rung": 3,
+      "prompt": "Which word means \"abruptly\"?",
+      "choices": [
+        "いきなり",
+        "少し",
+        "少なくとも",
+        "何で"
+      ],
+      "answer": 0,
+      "explanation": "\"abruptly\" is いきなり."
+    },
+    {
+      "id": "place-vocabulary-r3-3",
+      "rung": 3,
+      "prompt": "What does this word mean?",
+      "ja": "何と",
+      "choices": [
+        "what",
+        "motionlessly",
+        "at least",
+        "why?"
+      ],
+      "answer": 0,
+      "explanation": "何と (なんと): what, how."
+    },
+    {
+      "id": "place-vocabulary-r3-4",
+      "rung": 3,
+      "prompt": "Which word means \"so\"?",
+      "choices": [
+        "こんなに",
+        "何と",
+        "多分",
+        "じっと"
+      ],
+      "answer": 0,
+      "explanation": "\"so\" is こんなに."
+    },
+    {
+      "id": "place-vocabulary-r3-5",
+      "rung": 3,
+      "prompt": "What does this word mean?",
+      "ja": "一気",
+      "choices": [
+        "one breath",
+        "north",
+        "people",
+        "senior high school student"
+      ],
+      "answer": 0,
+      "explanation": "一気 (いっき): one breath."
+    },
+    {
+      "id": "place-vocabulary-r3-6",
+      "rung": 3,
+      "prompt": "Which word means \"newspaper\"?",
+      "choices": [
+        "新聞",
+        "右",
+        "三年",
+        "少年"
+      ],
+      "answer": 0,
+      "explanation": "\"newspaper\" is 新聞 (しんぶん)."
+    },
+    {
+      "id": "place-vocabulary-r3-7",
+      "rung": 3,
+      "prompt": "What does this word mean?",
+      "ja": "会",
+      "choices": [
+        "meeting",
+        "line",
+        "foot",
+        "father"
+      ],
+      "answer": 0,
+      "explanation": "会 (かい): meeting, assembly, party."
+    },
+    {
+      "id": "place-vocabulary-r3-8",
+      "rung": 3,
+      "prompt": "Which word means \"raw\"?",
+      "choices": [
+        "生",
+        "下さる",
+        "一気",
+        "四人"
+      ],
+      "answer": 0,
+      "explanation": "\"raw\" is 生 (なま)."
+    },
+    {
+      "id": "place-vocabulary-r3-9",
+      "rung": 3,
+      "prompt": "What does this word mean?",
+      "ja": "出かける",
+      "choices": [
+        "to go out",
+        "to look up at",
+        "to eat",
+        "to be heard"
+      ],
+      "answer": 0,
+      "explanation": "出かける (でかける): to go out, to leave, to depart."
+    },
+    {
+      "id": "place-vocabulary-r3-10",
+      "rung": 3,
+      "prompt": "Which word means \"to look up at\"?",
+      "choices": [
+        "見上げる",
+        "聞こえる",
+        "出かける",
+        "食べる"
+      ],
+      "answer": 0,
+      "explanation": "\"to look up at\" is 見上げる (みあげる)."
+    },
+    {
+      "id": "place-vocabulary-r3-11",
+      "rung": 3,
+      "prompt": "What does this word mean?",
+      "ja": "いるか",
+      "choices": [
+        "dolphin",
+        "fire",
+        "afternoon",
+        "mother"
+      ],
+      "answer": 0,
+      "explanation": "いるか: dolphin."
+    },
+    {
+      "id": "place-vocabulary-r3-12",
+      "rung": 3,
+      "prompt": "Which word means \"three years\"?",
+      "choices": [
+        "三年",
+        "西",
+        "雨",
+        "先月"
+      ],
+      "answer": 0,
+      "explanation": "\"three years\" is 三年 (さんねん)."
+    },
+    {
+      "id": "place-vocabulary-r3-13",
+      "rung": 3,
+      "prompt": "What does this word mean?",
+      "ja": "書く",
+      "choices": [
+        "to write",
+        "mere",
+        "previously",
+        "to give"
+      ],
+      "answer": 0,
+      "explanation": "書く (かく): to write, to compose, to pen."
+    },
+    {
+      "id": "place-vocabulary-r3-14",
+      "rung": 3,
+      "prompt": "Which word means \"north-east\"?",
+      "choices": [
+        "東北",
+        "空気",
+        "南",
+        "日本語"
+      ],
+      "answer": 0,
+      "explanation": "\"north-east\" is 東北 (とうほく)."
+    },
+    {
+      "id": "place-vocabulary-r3-15",
+      "rung": 3,
+      "prompt": "What does this word mean?",
+      "ja": "空く",
+      "choices": [
+        "to become less crowded",
+        "to be sufficient",
+        "north",
+        "probably"
+      ],
+      "answer": 0,
+      "explanation": "空く (すく): to become less crowded, to thin out, to get empty."
+    },
+    {
+      "id": "place-vocabulary-r3-16",
+      "rung": 3,
+      "prompt": "Which word means \"white\"?",
+      "choices": [
+        "白い",
+        "少ない",
+        "多い",
+        "古い"
+      ],
+      "answer": 0,
+      "explanation": "\"white\" is 白い (しろい)."
+    },
+    {
+      "id": "place-vocabulary-r4-1",
+      "rung": 4,
+      "prompt": "What does this word mean?",
+      "ja": "合う",
+      "choices": [
+        "to come together",
+        "to meet",
+        "to think",
+        "to use"
+      ],
+      "answer": 0,
+      "explanation": "合う (あう): to come together, to merge, to unite."
+    },
+    {
+      "id": "place-vocabulary-r4-2",
+      "rung": 4,
+      "prompt": "Which word means \"important\"?",
+      "choices": [
+        "大事",
+        "重大",
+        "特別",
+        "有名"
+      ],
+      "answer": 0,
+      "explanation": "\"important\" is 大事 (だいじ)."
+    },
+    {
+      "id": "place-vocabulary-r4-3",
+      "rung": 4,
+      "prompt": "What does this word mean?",
+      "ja": "先発",
+      "choices": [
+        "starting in advance",
+        "meeting",
+        "real estate",
+        "the same prefecture"
+      ],
+      "answer": 0,
+      "explanation": "先発 (せんぱつ): starting in advance, starting first, going first."
+    },
+    {
+      "id": "place-vocabulary-r4-4",
+      "rung": 4,
+      "prompt": "Which word means \"place\"?",
+      "choices": [
+        "場所",
+        "海",
+        "引き上げ",
+        "研究所"
+      ],
+      "answer": 0,
+      "explanation": "\"place\" is 場所 (ばしょ)."
+    },
+    {
+      "id": "place-vocabulary-r4-5",
+      "rung": 4,
+      "prompt": "What does this word mean?",
+      "ja": "明るい",
+      "choices": [
+        "light",
+        "near",
+        "strong",
+        "enjoyable"
+      ],
+      "answer": 0,
+      "explanation": "明るい (あかるい): light, bright, well-lit."
+    },
+    {
+      "id": "place-vocabulary-r4-6",
+      "rung": 4,
+      "prompt": "Which word means \"once\"?",
+      "choices": [
+        "一度",
+        "合意",
+        "東南",
+        "作業"
+      ],
+      "answer": 0,
+      "explanation": "\"once\" is 一度 (いちど)."
+    },
+    {
+      "id": "place-vocabulary-r4-7",
+      "rung": 4,
+      "prompt": "What does this word mean?",
+      "ja": "行方",
+      "choices": [
+        "whereabouts",
+        "meeting",
+        "condominium",
+        "distinction"
+      ],
+      "answer": 0,
+      "explanation": "行方 (ゆくえ): whereabouts."
+    },
+    {
+      "id": "place-vocabulary-r4-8",
+      "rung": 4,
+      "prompt": "Which word means \"to start\"?",
+      "choices": [
+        "始める",
+        "教える",
+        "知れる",
+        "切れる"
+      ],
+      "answer": 0,
+      "explanation": "\"to start\" is 始める (はじめる)."
+    },
+    {
+      "id": "place-vocabulary-r4-9",
+      "rung": 4,
+      "prompt": "What does this word mean?",
+      "ja": "土地",
+      "choices": [
+        "plot of land",
+        "the same prefecture",
+        "reason",
+        "sale"
+      ],
+      "answer": 0,
+      "explanation": "土地 (とち): plot of land, lot, soil."
+    },
+    {
+      "id": "place-vocabulary-r4-10",
+      "rung": 4,
+      "prompt": "Which word means \"to die\"?",
+      "choices": [
+        "死ぬ",
+        "問い合わせ",
+        "来月",
+        "作品"
+      ],
+      "answer": 0,
+      "explanation": "\"to die\" is 死ぬ (しぬ)."
+    },
+    {
+      "id": "place-vocabulary-r4-11",
+      "rung": 4,
+      "prompt": "What does this word mean?",
+      "ja": "別",
+      "choices": [
+        "distinction",
+        "town",
+        "events of the day",
+        "private"
+      ],
+      "answer": 0,
+      "explanation": "別 (べつ): distinction, difference, discrimination."
+    },
+    {
+      "id": "place-vocabulary-r4-12",
+      "rung": 4,
+      "prompt": "Which word means \"to roll\"?",
+      "choices": [
+        "転がる",
+        "通る",
+        "作る",
+        "始まる"
+      ],
+      "answer": 0,
+      "explanation": "\"to roll\" is 転がる (ころがる)."
+    },
+    {
+      "id": "place-vocabulary-r4-13",
+      "rung": 4,
+      "prompt": "What does this word mean?",
+      "ja": "小説",
+      "choices": [
+        "novel",
+        "neck",
+        "the north",
+        "period"
+      ],
+      "answer": 0,
+      "explanation": "小説 (しょうせつ): novel, story, fiction."
+    },
+    {
+      "id": "place-vocabulary-r4-14",
+      "rung": 4,
+      "prompt": "Which word means \"unclear\"?",
+      "choices": [
+        "不明",
+        "元気",
+        "大事",
+        "重大"
+      ],
+      "answer": 0,
+      "explanation": "\"unclear\" is 不明 (ふめい)."
+    },
+    {
+      "id": "place-vocabulary-r4-15",
+      "rung": 4,
+      "prompt": "What does this word mean?",
+      "ja": "発足",
+      "choices": [
+        "starting",
+        "previous time",
+        "plan",
+        "substitute"
+      ],
+      "answer": 0,
+      "explanation": "発足 (ほっそく): starting, inauguration, launch."
+    },
+    {
+      "id": "place-vocabulary-r4-16",
+      "rung": 4,
+      "prompt": "Which word means \"really\"?",
+      "choices": [
+        "何とも",
+        "ともかく",
+        "いよいよ",
+        "そろそろ"
+      ],
+      "answer": 0,
+      "explanation": "\"really\" is 何とも (なんとも)."
+    },
+    {
+      "id": "place-vocabulary-r5-1",
+      "rung": 5,
+      "prompt": "What does this word mean?",
+      "ja": "以内",
+      "choices": [
+        "within",
+        "light",
+        "movie",
+        "market price"
+      ],
+      "answer": 0,
+      "explanation": "以内 (いない): within, inside of, less than."
+    },
+    {
+      "id": "place-vocabulary-r5-2",
+      "rung": 5,
+      "prompt": "Which word means \"this evening\"?",
+      "choices": [
+        "今夜",
+        "文字",
+        "野菜",
+        "注目"
+      ],
+      "answer": 0,
+      "explanation": "\"this evening\" is 今夜 (こんや)."
+    },
+    {
+      "id": "place-vocabulary-r5-3",
+      "rung": 5,
+      "prompt": "What does this word mean?",
+      "ja": "門",
+      "choices": [
+        "gate",
+        "within the metropolitan area",
+        "Democratic Party",
+        "study"
+      ],
+      "answer": 0,
+      "explanation": "門 (もん): gate."
+    },
+    {
+      "id": "place-vocabulary-r5-4",
+      "rung": 5,
+      "prompt": "Which word means \"to take with one\"?",
+      "choices": [
+        "連れる",
+        "答える",
+        "借りる",
+        "決める"
+      ],
+      "answer": 0,
+      "explanation": "\"to take with one\" is 連れる (つれる)."
+    },
+    {
+      "id": "place-vocabulary-r5-5",
+      "rung": 5,
+      "prompt": "What does this word mean?",
+      "ja": "働く",
+      "choices": [
+        "to work",
+        "day and night",
+        "notice",
+        "song"
+      ],
+      "answer": 0,
+      "explanation": "働く (はたらく): to work, to labor, to labour."
+    },
+    {
+      "id": "place-vocabulary-r5-6",
+      "rung": 5,
+      "prompt": "Which word means \"blue\"?",
+      "choices": [
+        "青い",
+        "赤い",
+        "早い",
+        "黒い"
+      ],
+      "answer": 0,
+      "explanation": "\"blue\" is 青い (あおい)."
+    },
+    {
+      "id": "place-vocabulary-r5-7",
+      "rung": 5,
+      "prompt": "What does this word mean?",
+      "ja": "会議",
+      "choices": [
+        "meeting",
+        "tea",
+        "night",
+        "doctor"
+      ],
+      "answer": 0,
+      "explanation": "会議 (かいぎ): meeting, conference, session."
+    },
+    {
+      "id": "place-vocabulary-r5-8",
+      "rung": 5,
+      "prompt": "Which word means \"member of an assembly\"?",
+      "choices": [
+        "議員",
+        "全日",
+        "試験",
+        "黒字"
+      ],
+      "answer": 0,
+      "explanation": "\"member of an assembly\" is 議員 (ぎいん)."
+    },
+    {
+      "id": "place-vocabulary-r5-9",
+      "rung": 5,
+      "prompt": "What does this word mean?",
+      "ja": "走る",
+      "choices": [
+        "to run",
+        "to shine",
+        "to be decided",
+        "to return"
+      ],
+      "answer": 0,
+      "explanation": "走る (はしる): to run."
+    },
+    {
+      "id": "place-vocabulary-r5-10",
+      "rung": 5,
+      "prompt": "Which word means \"minister\"?",
+      "choices": [
+        "相",
+        "全員",
+        "米国",
+        "弟子"
+      ],
+      "answer": 0,
+      "explanation": "\"minister\" is 相 (しょう)."
+    },
+    {
+      "id": "place-vocabulary-r5-11",
+      "rung": 5,
+      "prompt": "What does this word mean?",
+      "ja": "早い",
+      "choices": [
+        "fast",
+        "cold",
+        "red",
+        "light"
+      ],
+      "answer": 0,
+      "explanation": "早い (はやい): fast, quick, rapid."
+    },
+    {
+      "id": "place-vocabulary-r5-12",
+      "rung": 5,
+      "prompt": "Which word means \"loud voice\"?",
+      "choices": [
+        "大声",
+        "実力",
+        "秋",
+        "鳥"
+      ],
+      "answer": 0,
+      "explanation": "\"loud voice\" is 大声 (おおごえ)."
+    },
+    {
+      "id": "place-vocabulary-r5-13",
+      "rung": 5,
+      "prompt": "What does this word mean?",
+      "ja": "顔",
+      "choices": [
+        "face",
+        "notice",
+        "photograph",
+        "the whole country"
+      ],
+      "answer": 0,
+      "explanation": "顔 (かお): face, visage, looks."
+    },
+    {
+      "id": "place-vocabulary-r5-14",
+      "rung": 5,
+      "prompt": "Which word means \"one part\"?",
+      "choices": [
+        "一部",
+        "注目",
+        "医院",
+        "実行"
+      ],
+      "answer": 0,
+      "explanation": "\"one part\" is 一部 (いちぶ)."
+    },
+    {
+      "id": "place-vocabulary-r5-15",
+      "rung": 5,
+      "prompt": "What does this word mean?",
+      "ja": "弟",
+      "choices": [
+        "younger brother",
+        "younger sister",
+        "safety",
+        "autumn"
+      ],
+      "answer": 0,
+      "explanation": "弟 (おとうと): younger brother, little brother, kid brother."
+    },
+    {
+      "id": "place-vocabulary-r5-16",
+      "rung": 5,
+      "prompt": "Which word means \"people\"?",
+      "choices": [
+        "民族",
+        "野菜",
+        "妹",
+        "黒字"
+      ],
+      "answer": 0,
+      "explanation": "\"people\" is 民族 (みんぞく)."
+    },
+    {
+      "id": "place-vocabulary-r6-1",
+      "rung": 6,
+      "prompt": "What does this word mean?",
+      "ja": "流れる",
+      "choices": [
+        "to stream",
+        "to increase",
+        "to change",
+        "to decide"
+      ],
+      "answer": 0,
+      "explanation": "流れる (ながれる): to stream, to flow, to run."
+    },
+    {
+      "id": "place-vocabulary-r6-2",
+      "rung": 6,
+      "prompt": "Which word means \"conference\"?",
+      "choices": [
+        "協議",
+        "局長",
+        "予定",
+        "変動"
+      ],
+      "answer": 0,
+      "explanation": "\"conference\" is 協議 (きょうぎ)."
+    },
+    {
+      "id": "place-vocabulary-r6-3",
+      "rung": 6,
+      "prompt": "What does this word mean?",
+      "ja": "関係者",
+      "choices": [
+        "person concerned",
+        "collection",
+        "condition",
+        "question"
+      ],
+      "answer": 0,
+      "explanation": "関係者 (かんけいしゃ): person concerned, people involved, those concerned."
+    },
+    {
+      "id": "place-vocabulary-r6-4",
+      "rung": 6,
+      "prompt": "Which word means \"the middle of\"?",
+      "choices": [
+        "最中",
+        "得意",
+        "何年",
+        "利下げ"
+      ],
+      "answer": 0,
+      "explanation": "\"the middle of\" is 最中 (さいちゅう)."
+    },
+    {
+      "id": "place-vocabulary-r6-5",
+      "rung": 6,
+      "prompt": "What does this word mean?",
+      "ja": "流通",
+      "choices": [
+        "circulation",
+        "Japanese laurel",
+        "older brother",
+        "speech"
+      ],
+      "answer": 0,
+      "explanation": "流通 (りゅうつう): circulation, distribution."
+    },
+    {
+      "id": "place-vocabulary-r6-6",
+      "rung": 6,
+      "prompt": "Which word means \"attempt\"?",
+      "choices": [
+        "試み",
+        "飲食",
+        "再開",
+        "打者"
+      ],
+      "answer": 0,
+      "explanation": "\"attempt\" is 試み (こころみ)."
+    },
+    {
+      "id": "place-vocabulary-r6-7",
+      "rung": 6,
+      "prompt": "What does this word mean?",
+      "ja": "輸出",
+      "choices": [
+        "export",
+        "attendance",
+        "border",
+        "economic world"
+      ],
+      "answer": 0,
+      "explanation": "輸出 (ゆしゅつ): export, exportation."
+    },
+    {
+      "id": "place-vocabulary-r6-8",
+      "rung": 6,
+      "prompt": "Which word means \"public commitment\"?",
+      "choices": [
+        "公約",
+        "青果",
+        "確定",
+        "得意"
+      ],
+      "answer": 0,
+      "explanation": "\"public commitment\" is 公約 (こうやく)."
+    },
+    {
+      "id": "place-vocabulary-r6-9",
+      "rung": 6,
+      "prompt": "What does this word mean?",
+      "ja": "権力",
+      "choices": [
+        "power",
+        "scoring",
+        "branch",
+        "work"
+      ],
+      "answer": 0,
+      "explanation": "権力 (けんりょく): power, authority, influence."
+    },
+    {
+      "id": "place-vocabulary-r6-10",
+      "rung": 6,
+      "prompt": "Which word means \"way\"?",
+      "choices": [
+        "流",
+        "めく",
+        "次第",
+        "ずつ"
+      ],
+      "answer": 0,
+      "explanation": "\"way\" is 流 (りゅう)."
+    },
+    {
+      "id": "place-vocabulary-r6-11",
+      "rung": 6,
+      "prompt": "What does this word mean?",
+      "ja": "聞かす",
+      "choices": [
+        "to let hear",
+        "to spend",
+        "to lose",
+        "to show"
+      ],
+      "answer": 0,
+      "explanation": "聞かす (きかす): to let hear, to tell, to inform."
+    },
+    {
+      "id": "place-vocabulary-r6-12",
+      "rung": 6,
+      "prompt": "Which word means \"acting as agent for\"?",
+      "choices": [
+        "代行",
+        "院長",
+        "増税",
+        "神社"
+      ],
+      "answer": 0,
+      "explanation": "\"acting as agent for\" is 代行 (だいこう)."
+    },
+    {
+      "id": "place-vocabulary-r6-13",
+      "rung": 6,
+      "prompt": "What does this word mean?",
+      "ja": "好調",
+      "choices": [
+        "favourable",
+        "unlawful",
+        "clear",
+        "serious"
+      ],
+      "answer": 0,
+      "explanation": "好調 (こうちょう): favourable, favorable, promising."
+    },
+    {
+      "id": "place-vocabulary-r6-14",
+      "rung": 6,
+      "prompt": "Which word means \"house\"?",
+      "choices": [
+        "宅",
+        "総務",
+        "公害",
+        "会計"
+      ],
+      "answer": 0,
+      "explanation": "\"house\" is 宅 (たく)."
+    },
+    {
+      "id": "place-vocabulary-r6-15",
+      "rung": 6,
+      "prompt": "What does this word mean?",
+      "ja": "母さん",
+      "choices": [
+        "mother",
+        "joining",
+        "man",
+        "ahead"
+      ],
+      "answer": 0,
+      "explanation": "母さん (かあさん): mother."
+    },
+    {
+      "id": "place-vocabulary-r6-16",
+      "rung": 6,
+      "prompt": "Which word means \"retirement age\"?",
+      "choices": [
+        "定年",
+        "市町村",
+        "地点",
+        "明治"
+      ],
+      "answer": 0,
+      "explanation": "\"retirement age\" is 定年 (ていねん)."
+    },
+    {
+      "id": "place-vocabulary-r7-1",
+      "rung": 7,
+      "prompt": "What does this word mean?",
+      "ja": "苦労",
+      "choices": [
+        "trouble",
+        "weight",
+        "both sides",
+        "nature"
+      ],
+      "answer": 0,
+      "explanation": "苦労 (くろう): trouble, hardship, difficulty."
+    },
+    {
+      "id": "place-vocabulary-r7-2",
+      "rung": 7,
+      "prompt": "Which word means \"Russia\"?",
+      "choices": [
+        "ロシア",
+        "課",
+        "守備",
+        "長さ"
+      ],
+      "answer": 0,
+      "explanation": "\"Russia\" is ロシア."
+    },
+    {
+      "id": "place-vocabulary-r7-3",
+      "rung": 7,
+      "prompt": "What does this word mean?",
+      "ja": "舞",
+      "choices": [
+        "dancing",
+        "one line",
+        "youth",
+        "launch"
+      ],
+      "answer": 0,
+      "explanation": "舞 (まい): dancing, dance."
+    },
+    {
+      "id": "place-vocabulary-r7-4",
+      "rung": 7,
+      "prompt": "Which word means \"your husband\"?",
+      "choices": [
+        "ご主人",
+        "イタリア",
+        "友達",
+        "同省"
+      ],
+      "answer": 0,
+      "explanation": "\"your husband\" is ご主人 (ごしゅじん)."
+    },
+    {
+      "id": "place-vocabulary-r7-5",
+      "rung": 7,
+      "prompt": "What does this word mean?",
+      "ja": "持ち上げる",
+      "choices": [
+        "to elevate",
+        "to serve",
+        "to take on",
+        "to act"
+      ],
+      "answer": 0,
+      "explanation": "持ち上げる (もちあげる): to elevate, to raise, to lift up."
+    },
+    {
+      "id": "place-vocabulary-r7-6",
+      "rung": 7,
+      "prompt": "Which word means \"estimate\"?",
+      "choices": [
+        "見当",
+        "二階",
+        "商人",
+        "登校"
+      ],
+      "answer": 0,
+      "explanation": "\"estimate\" is 見当 (けんとう)."
+    },
+    {
+      "id": "place-vocabulary-r7-7",
+      "rung": 7,
+      "prompt": "What does this word mean?",
+      "ja": "究明",
+      "choices": [
+        "investigation",
+        "night",
+        "special investigation",
+        "Far East"
+      ],
+      "answer": 0,
+      "explanation": "究明 (きゅうめい): investigation, finding out the facts, bringing to light."
+    },
+    {
+      "id": "place-vocabulary-r7-8",
+      "rung": 7,
+      "prompt": "Which word means \"to make round\"?",
+      "choices": [
+        "丸める",
+        "近づける",
+        "間違える",
+        "捕まえる"
+      ],
+      "answer": 0,
+      "explanation": "\"to make round\" is 丸める (まるめる)."
+    },
+    {
+      "id": "place-vocabulary-r7-9",
+      "rung": 7,
+      "prompt": "What does this word mean?",
+      "ja": "飲み込む",
+      "choices": [
+        "to swallow",
+        "to knit",
+        "to contain",
+        "to be crowded"
+      ],
+      "answer": 0,
+      "explanation": "飲み込む (のみこむ): to swallow, to gulp down."
+    },
+    {
+      "id": "place-vocabulary-r7-10",
+      "rung": 7,
+      "prompt": "Which word means \"key\"?",
+      "choices": [
+        "キー",
+        "親方",
+        "被告人",
+        "根本"
+      ],
+      "answer": 0,
+      "explanation": "\"key\" is キー."
+    },
+    {
+      "id": "place-vocabulary-r7-11",
+      "rung": 7,
+      "prompt": "What does this word mean?",
+      "ja": "舞う",
+      "choices": [
+        "to dance",
+        "to carry on one's shoulder",
+        "to lose",
+        "to be in time"
+      ],
+      "answer": 0,
+      "explanation": "舞う (まう): to dance."
+    },
+    {
+      "id": "place-vocabulary-r7-12",
+      "rung": 7,
+      "prompt": "Which word means \"language\"?",
+      "choices": [
+        "言葉",
+        "水準",
+        "会議室",
+        "葉"
+      ],
+      "answer": 0,
+      "explanation": "\"language\" is 言葉 (ことば)."
+    },
+    {
+      "id": "place-vocabulary-r7-13",
+      "rung": 7,
+      "prompt": "What does this word mean?",
+      "ja": "賞金",
+      "choices": [
+        "prize money",
+        "new type",
+        "investment",
+        "tens"
+      ],
+      "answer": 0,
+      "explanation": "賞金 (しょうきん): prize money, monetary award, reward."
+    },
+    {
+      "id": "place-vocabulary-r7-14",
+      "rung": 7,
+      "prompt": "Which word means \"merchant\"?",
+      "choices": [
+        "商人",
+        "広さ",
+        "戸口",
+        "登山"
+      ],
+      "answer": 0,
+      "explanation": "\"merchant\" is 商人 (しょうにん)."
+    },
+    {
+      "id": "place-vocabulary-r7-15",
+      "rung": 7,
+      "prompt": "What does this word mean?",
+      "ja": "朝食",
+      "choices": [
+        "breakfast",
+        "city",
+        "laboratory",
+        "circumference"
+      ],
+      "answer": 0,
+      "explanation": "朝食 (ちょうしょく): breakfast."
+    },
+    {
+      "id": "place-vocabulary-r7-16",
+      "rung": 7,
+      "prompt": "Which word means \"process\"?",
+      "choices": [
+        "過程",
+        "蔵",
+        "数値",
+        "歴代"
+      ],
+      "answer": 0,
+      "explanation": "\"process\" is 過程 (かてい)."
+    },
+    {
+      "id": "place-vocabulary-r8-1",
+      "rung": 8,
+      "prompt": "What does this word mean?",
+      "ja": "全土",
+      "choices": [
+        "whole nation",
+        "stoppage",
+        "movie theatre",
+        "construction"
+      ],
+      "answer": 0,
+      "explanation": "全土 (ぜんど): whole nation, whole land, whole country."
+    },
+    {
+      "id": "place-vocabulary-r8-2",
+      "rung": 8,
+      "prompt": "Which word means \"degree\"?",
+      "choices": [
+        "加減",
+        "通報",
+        "出席者",
+        "難題"
+      ],
+      "answer": 0,
+      "explanation": "\"degree\" is 加減 (かげん)."
+    },
+    {
+      "id": "place-vocabulary-r8-3",
+      "rung": 8,
+      "prompt": "What does this word mean?",
+      "ja": "決め手",
+      "choices": [
+        "decider",
+        "sunset",
+        "technical skill",
+        "insurrection"
+      ],
+      "answer": 0,
+      "explanation": "決め手 (きめて): decider, person who decides."
+    },
+    {
+      "id": "place-vocabulary-r8-4",
+      "rung": 8,
+      "prompt": "Which word means \"assault\"?",
+      "choices": [
+        "暴行",
+        "歌劇",
+        "実業",
+        "絵本"
+      ],
+      "answer": 0,
+      "explanation": "\"assault\" is 暴行 (ぼうこう)."
+    },
+    {
+      "id": "place-vocabulary-r8-5",
+      "rung": 8,
+      "prompt": "What does this word mean?",
+      "ja": "抜き",
+      "choices": [
+        "leaving out",
+        "taking a lecture",
+        "age",
+        "library"
+      ],
+      "answer": 0,
+      "explanation": "抜き (ぬき): leaving out, omitting, skipping."
+    },
+    {
+      "id": "place-vocabulary-r8-6",
+      "rung": 8,
+      "prompt": "Which word means \"to account for\"?",
+      "choices": [
+        "占める",
+        "逃れる",
+        "強める",
+        "着替える"
+      ],
+      "answer": 0,
+      "explanation": "\"to account for\" is 占める (しめる)."
+    },
+    {
+      "id": "place-vocabulary-r8-7",
+      "rung": 8,
+      "prompt": "What does this word mean?",
+      "ja": "三本",
+      "choices": [
+        "three",
+        "taking the mound",
+        "stone steps",
+        "delay"
+      ],
+      "answer": 0,
+      "explanation": "三本 (さんぼん): three."
+    },
+    {
+      "id": "place-vocabulary-r8-8",
+      "rung": 8,
+      "prompt": "Which word means \"major general\"?",
+      "choices": [
+        "少将",
+        "損害",
+        "右側",
+        "世帯"
+      ],
+      "answer": 0,
+      "explanation": "\"major general\" is 少将 (しょうしょう)."
+    },
+    {
+      "id": "place-vocabulary-r8-9",
+      "rung": 8,
+      "prompt": "What does this word mean?",
+      "ja": "延期",
+      "choices": [
+        "postponement",
+        "composition",
+        "angle",
+        "draft"
+      ],
+      "answer": 0,
+      "explanation": "延期 (えんき): postponement, deferment, adjournment."
+    },
+    {
+      "id": "place-vocabulary-r8-10",
+      "rung": 8,
+      "prompt": "Which word means \"crime\"?",
+      "choices": [
+        "罪",
+        "厚生年金",
+        "暮れ",
+        "曲"
+      ],
+      "answer": 0,
+      "explanation": "\"crime\" is 罪 (つみ)."
+    },
+    {
+      "id": "place-vocabulary-r8-11",
+      "rung": 8,
+      "prompt": "What does this word mean?",
+      "ja": "学芸",
+      "choices": [
+        "arts and sciences",
+        "library",
+        "prohibition",
+        "process"
+      ],
+      "answer": 0,
+      "explanation": "学芸 (がくげい): arts and sciences, liberal arts."
+    },
+    {
+      "id": "place-vocabulary-r8-12",
+      "rung": 8,
+      "prompt": "Which word means \"life insurance\"?",
+      "choices": [
+        "生命保険",
+        "上がり",
+        "復旧",
+        "空爆"
+      ],
+      "answer": 0,
+      "explanation": "\"life insurance\" is 生命保険 (せいめいほけん)."
+    },
+    {
+      "id": "place-vocabulary-r8-13",
+      "rung": 8,
+      "prompt": "What does this word mean?",
+      "ja": "入居",
+      "choices": [
+        "moving in",
+        "blue",
+        "achievements",
+        "reliance"
+      ],
+      "answer": 0,
+      "explanation": "入居 (にゅうきょ): moving in, taking up residence."
+    },
+    {
+      "id": "place-vocabulary-r8-14",
+      "rung": 8,
+      "prompt": "Which word means \"to hold back\"?",
+      "choices": [
+        "制する",
+        "加速",
+        "待機",
+        "頭部"
+      ],
+      "answer": 0,
+      "explanation": "\"to hold back\" is 制する (せいする)."
+    },
+    {
+      "id": "place-vocabulary-r8-15",
+      "rung": 8,
+      "prompt": "What does this word mean?",
+      "ja": "分子",
+      "choices": [
+        "molecule",
+        "comprehension",
+        "oil",
+        "repeated blows"
+      ],
+      "answer": 0,
+      "explanation": "分子 (ぶんし): molecule."
+    },
+    {
+      "id": "place-vocabulary-r8-16",
+      "rung": 8,
+      "prompt": "Which word means \"internal organs\"?",
+      "choices": [
+        "臓器",
+        "テスト",
+        "分科会",
+        "連帯"
+      ],
+      "answer": 0,
+      "explanation": "\"internal organs\" is 臓器 (ぞうき)."
+    },
+    {
+      "id": "place-vocabulary-r9-1",
+      "rung": 9,
+      "prompt": "What does this word mean?",
+      "ja": "専業",
+      "choices": [
+        "special occupation",
+        "peace",
+        "stone bridge",
+        "band"
+      ],
+      "answer": 0,
+      "explanation": "専業 (せんぎょう): special occupation, principal occupation, specialty."
+    },
+    {
+      "id": "place-vocabulary-r9-2",
+      "rung": 9,
+      "prompt": "Which word means \"to be buried\"?",
+      "choices": [
+        "埋まる",
+        "眠る",
+        "怒鳴る",
+        "怒る"
+      ],
+      "answer": 0,
+      "explanation": "\"to be buried\" is 埋まる (うまる)."
+    },
+    {
+      "id": "place-vocabulary-r9-3",
+      "rung": 9,
+      "prompt": "What does this word mean?",
+      "ja": "続き",
+      "choices": [
+        "continuation",
+        "deep red",
+        "Second World War",
+        "health insurance"
+      ],
+      "answer": 0,
+      "explanation": "続き (つづき): continuation, rest, next installment."
+    },
+    {
+      "id": "place-vocabulary-r9-4",
+      "rung": 9,
+      "prompt": "Which word means \"operation\"?",
+      "choices": [
+        "操業",
+        "相続税",
+        "紅",
+        "第一人者"
+      ],
+      "answer": 0,
+      "explanation": "\"operation\" is 操業 (そうぎょう)."
+    },
+    {
+      "id": "place-vocabulary-r9-5",
+      "rung": 9,
+      "prompt": "What does this word mean?",
+      "ja": "悲鳴",
+      "choices": [
+        "shriek",
+        "list price",
+        "favorable reception",
+        "second highest division"
+      ],
+      "answer": 0,
+      "explanation": "悲鳴 (ひめい): shriek, scream."
+    },
+    {
+      "id": "place-vocabulary-r9-6",
+      "rung": 9,
+      "prompt": "Which word means \"Yomiuri\"?",
+      "choices": [
+        "読売",
+        "棒",
+        "指図",
+        "大詰め"
+      ],
+      "answer": 0,
+      "explanation": "\"Yomiuri\" is 読売 (よみうり)."
+    },
+    {
+      "id": "place-vocabulary-r9-7",
+      "rung": 9,
+      "prompt": "What does this word mean?",
+      "ja": "忘れる",
+      "choices": [
+        "to forget",
+        "to load",
+        "to sink",
+        "to finish up"
+      ],
+      "answer": 0,
+      "explanation": "忘れる (わすれる): to forget, to leave carelessly, to be forgetful of."
+    },
+    {
+      "id": "place-vocabulary-r9-8",
+      "rung": 9,
+      "prompt": "Which word means \"temporary transfer\"?",
+      "choices": [
+        "出向",
+        "愛好",
+        "炭鉱",
+        "塩"
+      ],
+      "answer": 0,
+      "explanation": "\"temporary transfer\" is 出向 (しゅっこう)."
+    },
+    {
+      "id": "place-vocabulary-r9-9",
+      "rung": 9,
+      "prompt": "What does this word mean?",
+      "ja": "お祖母さん",
+      "choices": [
+        "grandmother",
+        "national holiday",
+        "interest rate",
+        "saint"
+      ],
+      "answer": 0,
+      "explanation": "お祖母さん (おばあさん): grandmother."
+    },
+    {
+      "id": "place-vocabulary-r9-10",
+      "rung": 9,
+      "prompt": "Which word means \"sad\"?",
+      "choices": [
+        "悲しい",
+        "浅い",
+        "煙い",
+        "久しい"
+      ],
+      "answer": 0,
+      "explanation": "\"sad\" is 悲しい (かなしい)."
+    },
+    {
+      "id": "place-vocabulary-r9-11",
+      "rung": 9,
+      "prompt": "What does this word mean?",
+      "ja": "言い渡す",
+      "choices": [
+        "to announce",
+        "to lay waste",
+        "to spill",
+        "to spout out"
+      ],
+      "answer": 0,
+      "explanation": "言い渡す (いいわたす): to announce, to tell, to sentence."
+    },
+    {
+      "id": "place-vocabulary-r9-12",
+      "rung": 9,
+      "prompt": "Which word means \"ocean\"?",
+      "choices": [
+        "大洋",
+        "心地",
+        "月曜",
+        "通告"
+      ],
+      "answer": 0,
+      "explanation": "\"ocean\" is 大洋 (たいよう)."
+    },
+    {
+      "id": "place-vocabulary-r9-13",
+      "rung": 9,
+      "prompt": "What does this word mean?",
+      "ja": "正す",
+      "choices": [
+        "to correct",
+        "to pollute",
+        "to steam",
+        "to call"
+      ],
+      "answer": 0,
+      "explanation": "正す (ただす): to correct, to rectify, to reform."
+    },
+    {
+      "id": "place-vocabulary-r9-14",
+      "rung": 9,
+      "prompt": "Which word means \"matter\"?",
+      "choices": [
+        "案件",
+        "紅茶",
+        "不服",
+        "銅貨"
+      ],
+      "answer": 0,
+      "explanation": "\"matter\" is 案件 (あんけん)."
+    },
+    {
+      "id": "place-vocabulary-r9-15",
+      "rung": 9,
+      "prompt": "What does this word mean?",
+      "ja": "仮に",
+      "choices": [
+        "supposing",
+        "restlessly",
+        "possibly",
+        "surely"
+      ],
+      "answer": 0,
+      "explanation": "仮に (かりに): supposing, even if, granting that."
+    },
+    {
+      "id": "place-vocabulary-r9-16",
+      "rung": 9,
+      "prompt": "Which word means \"to be shy\"?",
+      "choices": [
+        "照れる",
+        "転じる",
+        "授ける",
+        "交える"
+      ],
+      "answer": 0,
+      "explanation": "\"to be shy\" is 照れる (てれる)."
+    },
+    {
+      "id": "place-vocabulary-r10-1",
+      "rung": 10,
+      "prompt": "What does this word mean?",
+      "ja": "拠出",
+      "choices": [
+        "donation",
+        "leased land",
+        "ratings",
+        "Mediterranean Sea"
+      ],
+      "answer": 0,
+      "explanation": "拠出 (きょしゅつ): donation, contribution."
+    },
+    {
+      "id": "place-vocabulary-r10-2",
+      "rung": 10,
+      "prompt": "Which word means \"coast\"?",
+      "choices": [
+        "沿岸",
+        "暴落",
+        "刑事",
+        "御殿"
+      ],
+      "answer": 0,
+      "explanation": "\"coast\" is 沿岸 (えんがん)."
+    },
+    {
+      "id": "place-vocabulary-r10-3",
+      "rung": 10,
+      "prompt": "What does this word mean?",
+      "ja": "応援",
+      "choices": [
+        "aid",
+        "recording",
+        "true state",
+        "glory"
+      ],
+      "answer": 0,
+      "explanation": "応援 (おうえん): aid, assistance, help."
+    },
+    {
+      "id": "place-vocabulary-r10-4",
+      "rung": 10,
+      "prompt": "Which word means \"residence\"?",
+      "choices": [
+        "屋敷",
+        "雄",
+        "浴室",
+        "拒否"
+      ],
+      "answer": 0,
+      "explanation": "\"residence\" is 屋敷 (やしき)."
+    },
+    {
+      "id": "place-vocabulary-r10-5",
+      "rung": 10,
+      "prompt": "What does this word mean?",
+      "ja": "課する",
+      "choices": [
+        "to impose",
+        "to call",
+        "to come to an end",
+        "to belong to"
+      ],
+      "answer": 0,
+      "explanation": "課する (かする): to impose, to levy, to assign."
+    },
+    {
+      "id": "place-vocabulary-r10-6",
+      "rung": 10,
+      "prompt": "Which word means \"sticking\"?",
+      "choices": [
+        "定着",
+        "歓声",
+        "用具",
+        "フロア"
+      ],
+      "answer": 0,
+      "explanation": "\"sticking\" is 定着 (ていちゃく)."
+    },
+    {
+      "id": "place-vocabulary-r10-7",
+      "rung": 10,
+      "prompt": "What does this word mean?",
+      "ja": "興",
+      "choices": [
+        "interest",
+        "flag",
+        "monthly salary",
+        "abolition"
+      ],
+      "answer": 0,
+      "explanation": "興 (きょう): interest, entertainment, pleasure."
+    },
+    {
+      "id": "place-vocabulary-r10-8",
+      "rung": 10,
+      "prompt": "Which word means \"tower\"?",
+      "choices": [
+        "塔",
+        "阻止",
+        "国籍",
+        "混雑"
+      ],
+      "answer": 0,
+      "explanation": "\"tower\" is 塔 (とう)."
+    },
+    {
+      "id": "place-vocabulary-r10-9",
+      "rung": 10,
+      "prompt": "What does this word mean?",
+      "ja": "身なり",
+      "choices": [
+        "dress",
+        "rest",
+        "posture",
+        "cat"
+      ],
+      "answer": 0,
+      "explanation": "身なり (みなり): dress, attire, clothing."
+    },
+    {
+      "id": "place-vocabulary-r10-10",
+      "rung": 10,
+      "prompt": "Which word means \"example\"?",
+      "choices": [
+        "範",
+        "取締役",
+        "筒",
+        "幹"
+      ],
+      "answer": 0,
+      "explanation": "\"example\" is 範 (はん)."
+    },
+    {
+      "id": "place-vocabulary-r10-11",
+      "rung": 10,
+      "prompt": "What does this word mean?",
+      "ja": "申請",
+      "choices": [
+        "application",
+        "earnings",
+        "usually",
+        "psychology"
+      ],
+      "answer": 0,
+      "explanation": "申請 (しんせい): application, request, petition."
+    },
+    {
+      "id": "place-vocabulary-r10-12",
+      "rung": 10,
+      "prompt": "Which word means \"response\"?",
+      "choices": [
+        "答弁",
+        "タイム",
+        "中盤",
+        "スタジオ"
+      ],
+      "answer": 0,
+      "explanation": "\"response\" is 答弁 (とうべん)."
+    },
+    {
+      "id": "place-vocabulary-r10-13",
+      "rung": 10,
+      "prompt": "What does this word mean?",
+      "ja": "屋外",
+      "choices": [
+        "outdoors",
+        "financial institutions",
+        "log",
+        "advice"
+      ],
+      "answer": 0,
+      "explanation": "屋外 (おくがい): outdoors, outside."
+    },
+    {
+      "id": "place-vocabulary-r10-14",
+      "rung": 10,
+      "prompt": "Which word means \"paper bag\"?",
+      "choices": [
+        "紙袋",
+        "顧客",
+        "外壁",
+        "郵送"
+      ],
+      "answer": 0,
+      "explanation": "\"paper bag\" is 紙袋 (かみぶくろ)."
+    },
+    {
+      "id": "place-vocabulary-r10-15",
+      "rung": 10,
+      "prompt": "What does this word mean?",
+      "ja": "奨励",
+      "choices": [
+        "encouragement",
+        "conscience",
+        "expressing one's feelings",
+        "construction cost"
+      ],
+      "answer": 0,
+      "explanation": "奨励 (しょうれい): encouragement, promotion, inducement."
+    },
+    {
+      "id": "place-vocabulary-r10-16",
+      "rung": 10,
+      "prompt": "Which word means \"to get used to seeing\"?",
+      "choices": [
+        "見慣れる",
+        "委ねる",
+        "揺れる",
+        "漏れる"
+      ],
+      "answer": 0,
+      "explanation": "\"to get used to seeing\" is 見慣れる (みなれる)."
+    },
+    {
+      "id": "place-vocabulary-r11-1",
+      "rung": 11,
+      "prompt": "What does this word mean?",
+      "ja": "六十四分音符",
+      "choices": [
+        "64th note",
+        "investment trust",
+        "minus",
+        "neighbouring country"
+      ],
+      "answer": 0,
+      "explanation": "六十四分音符 (ろくじゅうしぶおんぷ): 64th note, hemidemisemiquaver, semidemisemiquaver."
+    },
+    {
+      "id": "place-vocabulary-r11-2",
+      "rung": 11,
+      "prompt": "Which word means \"ego\"?",
+      "choices": [
+        "自我",
+        "敗因",
+        "共催",
+        "前髪"
+      ],
+      "answer": 0,
+      "explanation": "\"ego\" is 自我 (じが)."
+    },
+    {
+      "id": "place-vocabulary-r11-3",
+      "rung": 11,
+      "prompt": "What does this word mean?",
+      "ja": "指揮者",
+      "choices": [
+        "conductor",
+        "fragment",
+        "the whole face",
+        "enlightenment"
+      ],
+      "answer": 0,
+      "explanation": "指揮者 (しきしゃ): conductor."
+    },
+    {
+      "id": "place-vocabulary-r11-4",
+      "rung": 11,
+      "prompt": "Which word means \"type\"?",
+      "choices": [
+        "典型",
+        "総勢",
+        "年賀状",
+        "心筋"
+      ],
+      "answer": 0,
+      "explanation": "\"type\" is 典型 (てんけい)."
+    },
+    {
+      "id": "place-vocabulary-r11-5",
+      "rung": 11,
+      "prompt": "What does this word mean?",
+      "ja": "値引き",
+      "choices": [
+        "price reduction",
+        "calamity",
+        "panel",
+        "traces"
+      ],
+      "answer": 0,
+      "explanation": "値引き (ねびき): price reduction, discount."
+    },
+    {
+      "id": "place-vocabulary-r11-6",
+      "rung": 11,
+      "prompt": "Which word means \"kern\"?",
+      "choices": [
+        "カーン",
+        "直径",
+        "落ち着き",
+        "恩恵"
+      ],
+      "answer": 0,
+      "explanation": "\"kern\" is カーン."
+    },
+    {
+      "id": "place-vocabulary-r11-7",
+      "rung": 11,
+      "prompt": "What does this word mean?",
+      "ja": "密度",
+      "choices": [
+        "density",
+        "base",
+        "throw",
+        "placement"
+      ],
+      "answer": 0,
+      "explanation": "密度 (みつど): density."
+    },
+    {
+      "id": "place-vocabulary-r11-8",
+      "rung": 11,
+      "prompt": "Which word means \"light motor vehicle\"?",
+      "choices": [
+        "軽自動車",
+        "根幹",
+        "追求",
+        "崩れ"
+      ],
+      "answer": 0,
+      "explanation": "\"light motor vehicle\" is 軽自動車 (けいじどうしゃ)."
+    },
+    {
+      "id": "place-vocabulary-r11-9",
+      "rung": 11,
+      "prompt": "What does this word mean?",
+      "ja": "宇宙開発",
+      "choices": [
+        "space development",
+        "ecology",
+        "petal",
+        "interception"
+      ],
+      "answer": 0,
+      "explanation": "宇宙開発 (うちゅうかいはつ): space development, space exploration."
+    },
+    {
+      "id": "place-vocabulary-r11-10",
+      "rung": 11,
+      "prompt": "Which word means \"nap\"?",
+      "choices": [
+        "昼寝",
+        "通い",
+        "密度",
+        "収納"
+      ],
+      "answer": 0,
+      "explanation": "\"nap\" is 昼寝 (ひるね)."
+    },
+    {
+      "id": "place-vocabulary-r11-11",
+      "rung": 11,
+      "prompt": "What does this word mean?",
+      "ja": "目白",
+      "choices": [
+        "white-eye family of birds",
+        "strong pressure",
+        "cause of defeat",
+        "burn"
+      ],
+      "answer": 0,
+      "explanation": "目白 (めじろ): white-eye family of birds."
+    },
+    {
+      "id": "place-vocabulary-r11-12",
+      "rung": 11,
+      "prompt": "Which word means \"indiscrimination\"?",
+      "choices": [
+        "無差別",
+        "放出",
+        "流し",
+        "迷宮"
+      ],
+      "answer": 0,
+      "explanation": "\"indiscrimination\" is 無差別 (むさべつ)."
+    },
+    {
+      "id": "place-vocabulary-r11-13",
+      "rung": 11,
+      "prompt": "What does this word mean?",
+      "ja": "上積み",
+      "choices": [
+        "loading on top",
+        "surprise",
+        "amassing of wealth",
+        "violent shock"
+      ],
+      "answer": 0,
+      "explanation": "上積み (うわづみ): loading on top, piling on top, upper load."
+    },
+    {
+      "id": "place-vocabulary-r11-14",
+      "rung": 11,
+      "prompt": "Which word means \"reflexive\"?",
+      "choices": [
+        "反射的",
+        "丁重",
+        "不意",
+        "好都合"
+      ],
+      "answer": 0,
+      "explanation": "\"reflexive\" is 反射的 (はんしゃてき)."
+    },
+    {
+      "id": "place-vocabulary-r11-15",
+      "rung": 11,
+      "prompt": "What does this word mean?",
+      "ja": "同感",
+      "choices": [
+        "same feeling",
+        "threat",
+        "winner",
+        "branch office"
+      ],
+      "answer": 0,
+      "explanation": "同感 (どうかん): same feeling, same sentiment, same opinion."
+    },
+    {
+      "id": "place-vocabulary-r11-16",
+      "rung": 11,
+      "prompt": "Which word means \"regular meeting\"?",
+      "choices": [
+        "例会",
+        "耐久",
+        "羽織",
+        "併殺"
+      ],
+      "answer": 0,
+      "explanation": "\"regular meeting\" is 例会 (れいかい)."
+    },
+    {
+      "id": "place-vocabulary-r12-1",
+      "rung": 12,
+      "prompt": "What does this word mean?",
+      "ja": "売上金",
+      "choices": [
+        "proceeds",
+        "back and front",
+        "patting",
+        "breath"
+      ],
+      "answer": 0,
+      "explanation": "売上金 (うりあげきん): proceeds, takings."
+    },
+    {
+      "id": "place-vocabulary-r12-2",
+      "rung": 12,
+      "prompt": "Which word means \"dismissal\"?",
+      "choices": [
+        "免職",
+        "同列",
+        "雑居",
+        "洗練"
+      ],
+      "answer": 0,
+      "explanation": "\"dismissal\" is 免職 (めんしょく)."
+    },
+    {
+      "id": "place-vocabulary-r12-4",
+      "rung": 12,
+      "prompt": "Which word means \"pulsar\"?",
+      "choices": [
+        "パルサー",
+        "エデン",
+        "在米",
+        "門松"
+      ],
+      "answer": 0,
+      "explanation": "\"pulsar\" is パルサー."
+    },
+    {
+      "id": "place-vocabulary-r12-5",
+      "rung": 12,
+      "prompt": "What does this word mean?",
+      "ja": "控えめ",
+      "choices": [
+        "moderate",
+        "good",
+        "tragic but brave",
+        "lack of virtue"
+      ],
+      "answer": 0,
+      "explanation": "控えめ (ひかえめ): moderate, reserved, modest."
+    },
+    {
+      "id": "place-vocabulary-r12-6",
+      "rung": 12,
+      "prompt": "Which word means \"hawk\"?",
+      "choices": [
+        "鷹",
+        "ポリマー",
+        "渋面",
+        "聴聞"
+      ],
+      "answer": 0,
+      "explanation": "\"hawk\" is 鷹 (たか)."
+    },
+    {
+      "id": "place-vocabulary-r12-7",
+      "rung": 12,
+      "prompt": "What does this word mean?",
+      "ja": "チャイルド",
+      "choices": [
+        "child",
+        "first day of spring",
+        "birthday",
+        "paddle"
+      ],
+      "answer": 0,
+      "explanation": "チャイルド: child."
+    },
+    {
+      "id": "place-vocabulary-r12-8",
+      "rung": 12,
+      "prompt": "Which word means \"unpaid\"?",
+      "choices": [
+        "無給",
+        "塾生",
+        "若人",
+        "情感"
+      ],
+      "answer": 0,
+      "explanation": "\"unpaid\" is 無給 (むきゅう)."
+    },
+    {
+      "id": "place-vocabulary-r12-9",
+      "rung": 12,
+      "prompt": "What does this word mean?",
+      "ja": "ホームシック",
+      "choices": [
+        "homesickness",
+        "younger brother and sister",
+        "first snow",
+        "tuna"
+      ],
+      "answer": 0,
+      "explanation": "ホームシック: homesickness."
+    },
+    {
+      "id": "place-vocabulary-r12-10",
+      "rung": 12,
+      "prompt": "Which word means \"performance\"?",
+      "choices": [
+        "履行",
+        "遠近法",
+        "バードコール",
+        "洞穴"
+      ],
+      "answer": 0,
+      "explanation": "\"performance\" is 履行 (りこう)."
+    },
+    {
+      "id": "place-vocabulary-r12-11",
+      "rung": 12,
+      "prompt": "What does this word mean?",
+      "ja": "必読",
+      "choices": [
+        "must-read",
+        "gain",
+        "perception",
+        "riverside"
+      ],
+      "answer": 0,
+      "explanation": "必読 (ひつどく): must-read, required reading."
+    },
+    {
+      "id": "place-vocabulary-r12-12",
+      "rung": 12,
+      "prompt": "Which word means \"spice\"?",
+      "choices": [
+        "香辛料",
+        "明星",
+        "醤油",
+        "ラミネート"
+      ],
+      "answer": 0,
+      "explanation": "\"spice\" is 香辛料 (こうしんりょう)."
+    },
+    {
+      "id": "place-vocabulary-r12-13",
+      "rung": 12,
+      "prompt": "What does this word mean?",
+      "ja": "黒鉛",
+      "choices": [
+        "graphite",
+        "cook",
+        "farce",
+        "potato"
+      ],
+      "answer": 0,
+      "explanation": "黒鉛 (こくえん): graphite."
+    },
+    {
+      "id": "place-vocabulary-r12-14",
+      "rung": 12,
+      "prompt": "Which word means \"snack\"?",
+      "choices": [
+        "スナック",
+        "争議",
+        "バックボーン",
+        "シリア"
+      ],
+      "answer": 0,
+      "explanation": "\"snack\" is スナック."
+    },
+    {
+      "id": "place-vocabulary-r12-15",
+      "rung": 12,
+      "prompt": "What does this word mean?",
+      "ja": "電磁石",
+      "choices": [
+        "electromagnet",
+        "durability",
+        "chronicle",
+        "flavor"
+      ],
+      "answer": 0,
+      "explanation": "電磁石 (でんじしゃく): electromagnet."
+    },
+    {
+      "id": "place-vocabulary-r12-16",
+      "rung": 12,
+      "prompt": "Which word means \"foolishness\"?",
+      "choices": [
+        "愚",
+        "カテゴリ",
+        "シーク",
+        "サバイバル"
+      ],
+      "answer": 0,
+      "explanation": "\"foolishness\" is 愚 (ぐ)."
+    }
+  ]
+}

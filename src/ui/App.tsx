@@ -1,40 +1,28 @@
-import { useCallback, useEffect, useState } from 'react';
-import { loadBundledPacks } from '../content/bundled';
-import type { LoadedContent } from '../content/loader';
-import { appStatus, getProfile, updateProfile, type AppStatus, type Profile, type ProfilePatch } from './lib/backend';
+import { useState } from 'react';
+import type { PlacedTrack } from '../content/schema';
 import { ContentErrors } from './components/ContentErrors';
+import { useAppData } from './lib/appData';
+import { GateTestScreen } from './screens/GateTestScreen';
 import { HomeScreen } from './screens/HomeScreen';
+import { PlacementScreen } from './screens/PlacementScreen';
+import { ReportScreen } from './screens/ReportScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
 import { SourcesScreen } from './screens/SourcesScreen';
 
-type Screen = 'home' | 'settings' | 'sources';
+type Screen = { id: 'home' } | { id: 'placement' } | { id: 'report' } | { id: 'settings' } | { id: 'sources' } | { id: 'gate'; track: PlacedTrack; testId: string };
 
-const NAV: { id: Screen; label: string }[] = [
+const NAV: { id: Screen['id']; label: string }[] = [
   { id: 'home', label: 'Ladders' },
+  { id: 'placement', label: 'Placement' },
+  { id: 'report', label: 'Report' },
   { id: 'settings', label: 'Settings' },
   { id: 'sources', label: 'Sources' },
 ];
 
 export function App() {
-  const [screen, setScreen] = useState<Screen>('home');
-  const [content, setContent] = useState<LoadedContent | null>(null);
-  const [profile, setProfile] = useState<Profile | null>(null);
-  const [status, setStatus] = useState<AppStatus | null>(null);
-  const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    loadBundledPacks().then(setContent, (e: unknown) => setError(String(e)));
-    appStatus().then(setStatus, (e: unknown) => setError(String(e)));
-    getProfile().then(setProfile, (e: unknown) => setError(String(e)));
-  }, []);
-
-  const save = useCallback(async (patch: ProfilePatch) => {
-    try {
-      setProfile(await updateProfile(patch));
-    } catch (e) {
-      setError(String(e));
-    }
-  }, []);
+  const [screen, setScreen] = useState<Screen>({ id: 'home' });
+  const { data, error, actions } = useAppData();
+  const go = (id: Screen['id']) => setScreen({ id } as Screen);
 
   return (
     <div className="flex min-h-screen">
@@ -47,10 +35,10 @@ export function App() {
           <button
             key={n.id}
             type="button"
-            onClick={() => setScreen(n.id)}
-            aria-current={screen === n.id ? 'page' : undefined}
+            onClick={() => go(n.id)}
+            aria-current={screen.id === n.id ? 'page' : undefined}
             className={`rounded-md px-3 py-2 text-left text-sm ${
-              screen === n.id ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900' : 'hover:bg-stone-100 dark:hover:bg-stone-800'
+              screen.id === n.id ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900' : 'hover:bg-stone-100 dark:hover:bg-stone-800'
             }`}
           >
             {n.label}
@@ -61,21 +49,36 @@ export function App() {
 
       <main className="flex-1 overflow-auto p-8">
         {error && (
-          <div role="alert" className="mb-6 rounded-md border border-red-300 bg-red-50 p-4 text-sm text-red-900 dark:border-red-800 dark:bg-red-950 dark:text-red-200">
-            {error}
+          <div role="alert" className="mb-6 flex justify-between gap-4 rounded-md border border-red-300 bg-red-50 p-4 text-sm text-red-900 dark:border-red-800 dark:bg-red-950 dark:text-red-200">
+            <span>{error}</span>
+            <button type="button" onClick={actions.dismissError} className="underline">
+              Dismiss
+            </button>
           </div>
         )}
-        {status?.dbError && (
+        {data?.status.dbError && (
           <div role="alert" className="mb-6 rounded-md border border-red-300 bg-red-50 p-4 text-sm text-red-900 dark:border-red-800 dark:bg-red-950 dark:text-red-200">
             <p className="font-semibold">Your progress database could not be opened. Nothing was changed.</p>
-            <p className="mt-1">{status.dbError}</p>
+            <p className="mt-1">{data.status.dbError}</p>
           </div>
         )}
-        {content && content.errors.length > 0 && <ContentErrors errors={content.errors} />}
+        {data && [...data.content.errors, ...data.bankErrors].length > 0 && <ContentErrors errors={[...data.content.errors, ...data.bankErrors]} />}
 
-        {screen === 'home' && <HomeScreen content={content} profile={profile} />}
-        {screen === 'settings' && <SettingsScreen profile={profile} status={status} onSave={save} />}
-        {screen === 'sources' && <SourcesScreen />}
+        {!data ? (
+          <p className="text-stone-500">Loading…</p>
+        ) : screen.id === 'home' ? (
+          <HomeScreen data={data} actions={actions} onPlace={() => go('placement')} onGate={(track, testId) => setScreen({ id: 'gate', track, testId })} />
+        ) : screen.id === 'placement' ? (
+          <PlacementScreen data={data} actions={actions} onDone={() => go('home')} />
+        ) : screen.id === 'gate' ? (
+          <GateTestScreen data={data} actions={actions} track={screen.track} testId={screen.testId} onDone={() => go('home')} />
+        ) : screen.id === 'report' ? (
+          <ReportScreen data={data} />
+        ) : screen.id === 'settings' ? (
+          <SettingsScreen profile={data.profile} status={data.status} onSave={(p) => void actions.saveProfile(p)} />
+        ) : (
+          <SourcesScreen />
+        )}
       </main>
     </div>
   );

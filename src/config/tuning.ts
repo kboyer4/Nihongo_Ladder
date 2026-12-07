@@ -14,12 +14,16 @@ export const tuning = {
     maximumIntervalDays: 36500,
     /** First interval for "verify" cards placed below a track's rung, in days. */
     verifyFirstIntervalDays: 21,
+    /** Verify cards are spread over this many extra days so they never arrive as one pile. */
+    verifySpreadDays: 70,
+    /** FSRS difficulty given to verify cards (1 easy to 10 hard). */
+    verifyDifficulty: 5,
     /** Failures before an item is pulled into the "tough items" deck. */
     leechLapseThreshold: 8,
   },
 
   session: {
-    /** Default daily session length. Open question for Kyle; 30 until answered. */
+    /** Default daily session length (Kyle: keep 15, 30 and 60 all available). */
     defaultDailyMinutes: 30 as SessionLengthMinutes,
     /** New items per day at a 30-minute session; scaled linearly with session length. */
     newItemsAt30Minutes: { words: 10, kanji: 5, grammar: 1 },
@@ -43,6 +47,14 @@ export const tuning = {
   placement: {
     /** Adaptive placement keeps climbing while the score on a rung is at or above this. */
     climbScore: 0.85,
+    /** Questions asked per rung (fewer if the bank has fewer; stops early once decided). */
+    blockSize: 8,
+    /**
+     * Rung each tested track starts on. Set a little below Kyle's expected level
+     * (speaking, listening and grammar near 6-7; kanji and reading near 2) so placement
+     * confirms by climbing; a failed first block steps down.
+     */
+    startRung: { kanji: 2, vocabulary: 4, grammar: 5 } as Record<string, number>,
   },
 
   gates: {
@@ -52,6 +64,8 @@ export const tuning = {
     failCooldownHours: 48,
     /** Share of a rung's items that must be in FSRS "review" state before its gate unlocks. */
     unlockReviewShare: 0.9,
+    /** A failed gate scoring at least this is reported at the rung's lower CEFR level. */
+    partialBandScore: 0.6,
   },
 
   kana: {

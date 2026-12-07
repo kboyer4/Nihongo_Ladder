@@ -4,7 +4,7 @@
  * No React or Tauri imports, so scripts and tests use it directly.
  */
 import { z } from 'zod';
-import { Pack, SourcesFile, type Pack as PackT } from './schema';
+import { Pack, PlacementBank, SourcesFile, type Pack as PackT, type PlacementBank as PlacementBankT } from './schema';
 
 export interface PackError {
   /** Where the pack came from (file path or label). */
@@ -163,4 +163,9 @@ export function validateSources(raw: unknown): { ok: true; value: z.infer<typeof
 /** One readable line per error, for the UI and the validation script. */
 export function formatPackError(e: PackError): string {
   return `${e.source} → ${e.path}: ${e.message}`;
+}
+
+export function validatePlacementBank(source: string, raw: unknown): { ok: true; bank: PlacementBankT } | { ok: false; errors: PackError[] } {
+  const parsed = PlacementBank.safeParse(raw);
+  return parsed.success ? { ok: true, bank: parsed.data } : { ok: false, errors: zodErrors(source, parsed.error) };
 }

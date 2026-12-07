@@ -1,0 +1,2248 @@
+{
+  "schemaVersion": 1,
+  "track": "kanji",
+  "origin": "generated",
+  "note": "Generated from KANJIDIC2 and JMdict by scripts/build-placement.ts. Rungs follow newspaper frequency split at the ladder targets.",
+  "items": [
+    {
+      "id": "place-kanji-r2-1",
+      "rung": 2,
+      "prompt": "What does this kanji mean?",
+      "ja": "金",
+      "choices": [
+        "gold",
+        "see",
+        "nine",
+        "ten"
+      ],
+      "answer": 0,
+      "explanation": "金: gold."
+    },
+    {
+      "id": "place-kanji-r2-2",
+      "rung": 2,
+      "prompt": "How is this word read?",
+      "ja": "日本",
+      "choices": [
+        "にほん",
+        "むよう",
+        "ばくろ",
+        "ねんざ"
+      ],
+      "answer": 0,
+      "explanation": "日本 is read にほん (Japan)."
+    },
+    {
+      "id": "place-kanji-r2-3",
+      "rung": 2,
+      "prompt": "What does this kanji mean?",
+      "ja": "前",
+      "choices": [
+        "in front",
+        "hand",
+        "tall",
+        "long"
+      ],
+      "answer": 0,
+      "explanation": "前: in front, before."
+    },
+    {
+      "id": "place-kanji-r2-4",
+      "rung": 2,
+      "prompt": "How is this word read?",
+      "ja": "外国",
+      "choices": [
+        "がいこく",
+        "ちょうだ",
+        "きょうか",
+        "さんそん"
+      ],
+      "answer": 0,
+      "explanation": "外国 is read がいこく (foreign country)."
+    },
+    {
+      "id": "place-kanji-r2-5",
+      "rung": 2,
+      "prompt": "What does this kanji mean?",
+      "ja": "中",
+      "choices": [
+        "in",
+        "enter",
+        "mountain",
+        "child"
+      ],
+      "answer": 0,
+      "explanation": "中: in, inside, middle."
+    },
+    {
+      "id": "place-kanji-r2-6",
+      "rung": 2,
+      "prompt": "How is this word read?",
+      "ja": "日本",
+      "choices": [
+        "にほん",
+        "けなげ",
+        "じゅう",
+        "おとる"
+      ],
+      "answer": 0,
+      "explanation": "日本 is read にほん (Japan)."
+    },
+    {
+      "id": "place-kanji-r2-7",
+      "rung": 2,
+      "prompt": "What does this kanji mean?",
+      "ja": "八",
+      "choices": [
+        "eight",
+        "now",
+        "little",
+        "study"
+      ],
+      "answer": 0,
+      "explanation": "八: eight, eight radical (no. 12)."
+    },
+    {
+      "id": "place-kanji-r2-8",
+      "rung": 2,
+      "prompt": "How is this word read?",
+      "ja": "入る",
+      "choices": [
+        "はいる",
+        "ゆらぐ",
+        "にぎる",
+        "かせぎ"
+      ],
+      "answer": 0,
+      "explanation": "入る is read はいる (to enter)."
+    },
+    {
+      "id": "place-kanji-r2-9",
+      "rung": 2,
+      "prompt": "What does this kanji mean?",
+      "ja": "間",
+      "choices": [
+        "interval",
+        "hand",
+        "tall",
+        "large"
+      ],
+      "answer": 0,
+      "explanation": "間: interval, space."
+    },
+    {
+      "id": "place-kanji-r2-10",
+      "rung": 2,
+      "prompt": "How is this word read?",
+      "ja": "１月",
+      "choices": [
+        "いちがつ",
+        "れきだい",
+        "ひんしゅ",
+        "めいわく"
+      ],
+      "answer": 0,
+      "explanation": "１月 is read いちがつ (January)."
+    },
+    {
+      "id": "place-kanji-r2-11",
+      "rung": 2,
+      "prompt": "What does this kanji mean?",
+      "ja": "分",
+      "choices": [
+        "part",
+        "three",
+        "say",
+        "interval"
+      ],
+      "answer": 0,
+      "explanation": "分: part, minute of time, segment."
+    },
+    {
+      "id": "place-kanji-r2-12",
+      "rung": 2,
+      "prompt": "How is this word read?",
+      "ja": "立つ",
+      "choices": [
+        "たつ",
+        "ミグ",
+        "いど",
+        "げい"
+      ],
+      "answer": 0,
+      "explanation": "立つ is read たつ (to stand)."
+    },
+    {
+      "id": "place-kanji-r2-13",
+      "rung": 2,
+      "prompt": "What does this kanji mean?",
+      "ja": "年",
+      "choices": [
+        "year",
+        "part",
+        "time",
+        "three"
+      ],
+      "answer": 0,
+      "explanation": "年: year, counter for years."
+    },
+    {
+      "id": "place-kanji-r2-14",
+      "rung": 2,
+      "prompt": "How is this word read?",
+      "ja": "十六",
+      "choices": [
+        "じゅうろく",
+        "しんふぜん",
+        "こしらえる",
+        "ゆわかしき"
+      ],
+      "answer": 0,
+      "explanation": "十六 is read じゅうろく (sixteen)."
+    },
+    {
+      "id": "place-kanji-r2-15",
+      "rung": 2,
+      "prompt": "What does this kanji mean?",
+      "ja": "後",
+      "choices": [
+        "behind",
+        "time",
+        "interval",
+        "year"
+      ],
+      "answer": 0,
+      "explanation": "後: behind, back, later."
+    },
+    {
+      "id": "place-kanji-r2-16",
+      "rung": 2,
+      "prompt": "How is this word read?",
+      "ja": "子会社",
+      "choices": [
+        "こがいしゃ",
+        "どうぎょう",
+        "じょうそう",
+        "プータロー"
+      ],
+      "answer": 0,
+      "explanation": "子会社 is read こがいしゃ (subsidiary)."
+    },
+    {
+      "id": "place-kanji-r3-1",
+      "rung": 3,
+      "prompt": "What does this kanji mean?",
+      "ja": "花",
+      "choices": [
+        "flower",
+        "leg",
+        "left",
+        "south"
+      ],
+      "answer": 0,
+      "explanation": "花: flower."
+    },
+    {
+      "id": "place-kanji-r3-2",
+      "rung": 3,
+      "prompt": "How is this word read?",
+      "ja": "男子",
+      "choices": [
+        "だんし",
+        "しこく",
+        "むえん",
+        "しえい"
+      ],
+      "answer": 0,
+      "explanation": "男子 is read だんし (boy)."
+    },
+    {
+      "id": "place-kanji-r3-3",
+      "rung": 3,
+      "prompt": "What does this kanji mean?",
+      "ja": "百",
+      "choices": [
+        "hundred",
+        "soil",
+        "west",
+        "empty"
+      ],
+      "answer": 0,
+      "explanation": "百: hundred."
+    },
+    {
+      "id": "place-kanji-r3-4",
+      "rung": 3,
+      "prompt": "How is this word read?",
+      "ja": "天下",
+      "choices": [
+        "てんか",
+        "きいろ",
+        "かくど",
+        "にくや"
+      ],
+      "answer": 0,
+      "explanation": "天下 is read てんか (the whole world)."
+    },
+    {
+      "id": "place-kanji-r3-5",
+      "rung": 3,
+      "prompt": "What does this kanji mean?",
+      "ja": "電",
+      "choices": [
+        "electricity",
+        "soil",
+        "what",
+        "eat"
+      ],
+      "answer": 0,
+      "explanation": "電: electricity."
+    },
+    {
+      "id": "place-kanji-r3-6",
+      "rung": 3,
+      "prompt": "How is this word read?",
+      "ja": "聞く",
+      "choices": [
+        "きく",
+        "われ",
+        "すく",
+        "なみ"
+      ],
+      "answer": 0,
+      "explanation": "聞く is read きく (to hear)."
+    },
+    {
+      "id": "place-kanji-r3-7",
+      "rung": 3,
+      "prompt": "What does this kanji mean?",
+      "ja": "話",
+      "choices": [
+        "tale",
+        "stream",
+        "word",
+        "electricity"
+      ],
+      "answer": 0,
+      "explanation": "話: tale, talk."
+    },
+    {
+      "id": "place-kanji-r3-8",
+      "rung": 3,
+      "prompt": "How is this word read?",
+      "ja": "左右",
+      "choices": [
+        "さゆう",
+        "こしつ",
+        "いちだ",
+        "きあい"
+      ],
+      "answer": 0,
+      "explanation": "左右 is read さゆう (left and right)."
+    },
+    {
+      "id": "place-kanji-r3-9",
+      "rung": 3,
+      "prompt": "What does this kanji mean?",
+      "ja": "万",
+      "choices": [
+        "ten thousand",
+        "old",
+        "word",
+        "heavens"
+      ],
+      "answer": 0,
+      "explanation": "万: ten thousand, 10,000."
+    },
+    {
+      "id": "place-kanji-r3-10",
+      "rung": 3,
+      "prompt": "How is this word read?",
+      "ja": "安い",
+      "choices": [
+        "やすい",
+        "くぶん",
+        "かねつ",
+        "しぞく"
+      ],
+      "answer": 0,
+      "explanation": "安い is read やすい (cheap)."
+    },
+    {
+      "id": "place-kanji-r3-11",
+      "rung": 3,
+      "prompt": "What does this kanji mean?",
+      "ja": "道",
+      "choices": [
+        "road-way",
+        "rain",
+        "water",
+        "heavens"
+      ],
+      "answer": 0,
+      "explanation": "道: road-way, street, district."
+    },
+    {
+      "id": "place-kanji-r3-12",
+      "rung": 3,
+      "prompt": "How is this word read?",
+      "ja": "書店",
+      "choices": [
+        "しょてん",
+        "たいべい",
+        "ちょきん",
+        "げきとつ"
+      ],
+      "answer": 0,
+      "explanation": "書店 is read しょてん (bookshop)."
+    },
+    {
+      "id": "place-kanji-r3-13",
+      "rung": 3,
+      "prompt": "What does this kanji mean?",
+      "ja": "水",
+      "choices": [
+        "water",
+        "eat",
+        "thousand",
+        "right"
+      ],
+      "answer": 0,
+      "explanation": "水: water."
+    },
+    {
+      "id": "place-kanji-r3-14",
+      "rung": 3,
+      "prompt": "How is this word read?",
+      "ja": "国土",
+      "choices": [
+        "こくど",
+        "れんぱ",
+        "げんじ",
+        "かねて"
+      ],
+      "answer": 0,
+      "explanation": "国土 is read こくど (country)."
+    },
+    {
+      "id": "place-kanji-r3-15",
+      "rung": 3,
+      "prompt": "What does this kanji mean?",
+      "ja": "語",
+      "choices": [
+        "word",
+        "old",
+        "south",
+        "tree"
+      ],
+      "answer": 0,
+      "explanation": "語: word, speech, language."
+    },
+    {
+      "id": "place-kanji-r3-16",
+      "rung": 3,
+      "prompt": "How is this word read?",
+      "ja": "何か",
+      "choices": [
+        "なにか",
+        "にっし",
+        "よろい",
+        "きりつ"
+      ],
+      "answer": 0,
+      "explanation": "何か is read なにか (something)."
+    },
+    {
+      "id": "place-kanji-r4-1",
+      "rung": 4,
+      "prompt": "What does this kanji mean?",
+      "ja": "転",
+      "choices": [
+        "revolve",
+        "same",
+        "village",
+        "pedestal"
+      ],
+      "answer": 0,
+      "explanation": "転: revolve, turn around, change."
+    },
+    {
+      "id": "place-kanji-r4-2",
+      "rung": 4,
+      "prompt": "How is this word read?",
+      "ja": "今回",
+      "choices": [
+        "こんかい",
+        "ほんきょ",
+        "はっかく",
+        "ののしる"
+      ],
+      "answer": 0,
+      "explanation": "今回 is read こんかい (this time)."
+    },
+    {
+      "id": "place-kanji-r4-3",
+      "rung": 4,
+      "prompt": "What does this kanji mean?",
+      "ja": "院",
+      "choices": [
+        "Inst.",
+        "same",
+        "world",
+        "ill"
+      ],
+      "answer": 0,
+      "explanation": "院: Inst., institution, temple."
+    },
+    {
+      "id": "place-kanji-r4-4",
+      "rung": 4,
+      "prompt": "How is this word read?",
+      "ja": "問題",
+      "choices": [
+        "もんだい",
+        "まずしい",
+        "はいりょ",
+        "たかまり"
+      ],
+      "answer": 0,
+      "explanation": "問題 is read もんだい (question)."
+    },
+    {
+      "id": "place-kanji-r4-5",
+      "rung": 4,
+      "prompt": "What does this kanji mean?",
+      "ja": "地",
+      "choices": [
+        "ground",
+        "correct",
+        "capital",
+        "end"
+      ],
+      "answer": 0,
+      "explanation": "地: ground, earth."
+    },
+    {
+      "id": "place-kanji-r4-6",
+      "rung": 4,
+      "prompt": "How is this word read?",
+      "ja": "死体",
+      "choices": [
+        "したい",
+        "どうろ",
+        "きえる",
+        "せだい"
+      ],
+      "answer": 0,
+      "explanation": "死体 is read したい (dead body)."
+    },
+    {
+      "id": "place-kanji-r4-7",
+      "rung": 4,
+      "prompt": "What does this kanji mean?",
+      "ja": "県",
+      "choices": [
+        "prefecture",
+        "make",
+        "hold",
+        "direction"
+      ],
+      "answer": 0,
+      "explanation": "県: prefecture."
+    },
+    {
+      "id": "place-kanji-r4-8",
+      "rung": 4,
+      "prompt": "How is this word read?",
+      "ja": "意見",
+      "choices": [
+        "いけん",
+        "ひのめ",
+        "しまい",
+        "みんじ"
+      ],
+      "answer": 0,
+      "explanation": "意見 is read いけん (opinion)."
+    },
+    {
+      "id": "place-kanji-r4-9",
+      "rung": 4,
+      "prompt": "What does this kanji mean?",
+      "ja": "理",
+      "choices": [
+        "logic",
+        "end",
+        "music",
+        "direction"
+      ],
+      "answer": 0,
+      "explanation": "理: logic, arrangement, reason."
+    },
+    {
+      "id": "place-kanji-r4-10",
+      "rung": 4,
+      "prompt": "How is this word read?",
+      "ja": "国家",
+      "choices": [
+        "こっか",
+        "ごさい",
+        "かんき",
+        "むかう"
+      ],
+      "answer": 0,
+      "explanation": "国家 is read こっか (state)."
+    },
+    {
+      "id": "place-kanji-r4-11",
+      "rung": 4,
+      "prompt": "What does this kanji mean?",
+      "ja": "送",
+      "choices": [
+        "escort",
+        "thing",
+        "same",
+        "opinion"
+      ],
+      "answer": 0,
+      "explanation": "送: escort, send."
+    },
+    {
+      "id": "place-kanji-r4-12",
+      "rung": 4,
+      "prompt": "How is this word read?",
+      "ja": "病院",
+      "choices": [
+        "びょういん",
+        "しんじょう",
+        "りょうきん",
+        "サインいり"
+      ],
+      "answer": 0,
+      "explanation": "病院 is read びょういん (hospital)."
+    },
+    {
+      "id": "place-kanji-r4-13",
+      "rung": 4,
+      "prompt": "What does this kanji mean?",
+      "ja": "説",
+      "choices": [
+        "opinion",
+        "build",
+        "fish",
+        "end"
+      ],
+      "answer": 0,
+      "explanation": "説: opinion, theory, explanation."
+    },
+    {
+      "id": "place-kanji-r4-14",
+      "rung": 4,
+      "prompt": "How is this word read?",
+      "ja": "思う",
+      "choices": [
+        "おもう",
+        "はばむ",
+        "しいか",
+        "ひけつ"
+      ],
+      "answer": 0,
+      "explanation": "思う is read おもう (to think)."
+    },
+    {
+      "id": "place-kanji-r4-15",
+      "rung": 4,
+      "prompt": "What does this kanji mean?",
+      "ja": "私",
+      "choices": [
+        "private",
+        "teach",
+        "heavy",
+        "metropolis"
+      ],
+      "answer": 0,
+      "explanation": "私: private, I, me."
+    },
+    {
+      "id": "place-kanji-r4-16",
+      "rung": 4,
+      "prompt": "How is this word read?",
+      "ja": "死ぬ",
+      "choices": [
+        "しぬ",
+        "ふび",
+        "はな",
+        "なえ"
+      ],
+      "answer": 0,
+      "explanation": "死ぬ is read しぬ (to die)."
+    },
+    {
+      "id": "place-kanji-r5-1",
+      "rung": 5,
+      "prompt": "What does this kanji mean?",
+      "ja": "好",
+      "choices": [
+        "fond",
+        "night",
+        "darkness",
+        "vegetable"
+      ],
+      "answer": 0,
+      "explanation": "好: fond, pleasing, like something."
+    },
+    {
+      "id": "place-kanji-r5-2",
+      "rung": 5,
+      "prompt": "How is this word read?",
+      "ja": "声明",
+      "choices": [
+        "せいめい",
+        "やぶれる",
+        "はんけい",
+        "ほくりく"
+      ],
+      "answer": 0,
+      "explanation": "声明 is read せいめい (declaration)."
+    },
+    {
+      "id": "place-kanji-r5-3",
+      "rung": 5,
+      "prompt": "What does this kanji mean?",
+      "ja": "遠",
+      "choices": [
+        "distant",
+        "copy",
+        "weekday",
+        "vis-a-vis"
+      ],
+      "answer": 0,
+      "explanation": "遠: distant, far."
+    },
+    {
+      "id": "place-kanji-r5-4",
+      "rung": 5,
+      "prompt": "How is this word read?",
+      "ja": "黒い",
+      "choices": [
+        "くろい",
+        "どあい",
+        "そぼう",
+        "かわす"
+      ],
+      "answer": 0,
+      "explanation": "黒い is read くろい (black)."
+    },
+    {
+      "id": "place-kanji-r5-5",
+      "rung": 5,
+      "prompt": "What does this kanji mean?",
+      "ja": "相",
+      "choices": [
+        "inter-",
+        "tribe",
+        "homecoming",
+        "sound"
+      ],
+      "answer": 0,
+      "explanation": "相: inter-, mutual, together."
+    },
+    {
+      "id": "place-kanji-r5-6",
+      "rung": 5,
+      "prompt": "How is this word read?",
+      "ja": "写真",
+      "choices": [
+        "しゃしん",
+        "たっする",
+        "ふうじる",
+        "ほんせん"
+      ],
+      "answer": 0,
+      "explanation": "写真 is read しゃしん (photograph)."
+    },
+    {
+      "id": "place-kanji-r5-7",
+      "rung": 5,
+      "prompt": "What does this kanji mean?",
+      "ja": "暑",
+      "choices": [
+        "sultry",
+        "summer",
+        "inter-",
+        "short"
+      ],
+      "answer": 0,
+      "explanation": "暑: sultry, hot, summer heat."
+    },
+    {
+      "id": "place-kanji-r5-8",
+      "rung": 5,
+      "prompt": "How is this word read?",
+      "ja": "小鳥",
+      "choices": [
+        "ことり",
+        "むざい",
+        "じめい",
+        "にがて"
+      ],
+      "answer": 0,
+      "explanation": "小鳥 is read ことり (small bird)."
+    },
+    {
+      "id": "place-kanji-r5-9",
+      "rung": 5,
+      "prompt": "What does this kanji mean?",
+      "ja": "英",
+      "choices": [
+        "England",
+        "flavor",
+        "room",
+        "connection"
+      ],
+      "answer": 0,
+      "explanation": "英: England, English, hero."
+    },
+    {
+      "id": "place-kanji-r5-10",
+      "rung": 5,
+      "prompt": "How is this word read?",
+      "ja": "先頭",
+      "choices": [
+        "せんとう",
+        "なんせい",
+        "みちびく",
+        "なりゆき"
+      ],
+      "answer": 0,
+      "explanation": "先頭 is read せんとう (head)."
+    },
+    {
+      "id": "place-kanji-r5-11",
+      "rung": 5,
+      "prompt": "What does this kanji mean?",
+      "ja": "洗",
+      "choices": [
+        "wash",
+        "autumn",
+        "head",
+        "wind"
+      ],
+      "answer": 0,
+      "explanation": "洗: wash, inquire into, probe."
+    },
+    {
+      "id": "place-kanji-r5-12",
+      "rung": 5,
+      "prompt": "How is this word read?",
+      "ja": "会議",
+      "choices": [
+        "かいぎ",
+        "もみじ",
+        "やさき",
+        "へいわ"
+      ],
+      "answer": 0,
+      "explanation": "会議 is read かいぎ (meeting)."
+    },
+    {
+      "id": "place-kanji-r5-13",
+      "rung": 5,
+      "prompt": "What does this kanji mean?",
+      "ja": "走",
+      "choices": [
+        "run",
+        "meal",
+        "surface",
+        "wash"
+      ],
+      "answer": 0,
+      "explanation": "走: run."
+    },
+    {
+      "id": "place-kanji-r5-14",
+      "rung": 5,
+      "prompt": "How is this word read?",
+      "ja": "悪い",
+      "choices": [
+        "わるい",
+        "てすう",
+        "がんそ",
+        "りさげ"
+      ],
+      "answer": 0,
+      "explanation": "悪い is read わるい (bad)."
+    },
+    {
+      "id": "place-kanji-r5-15",
+      "rung": 5,
+      "prompt": "What does this kanji mean?",
+      "ja": "飯",
+      "choices": [
+        "meal",
+        "connection",
+        "winter",
+        "wind"
+      ],
+      "answer": 0,
+      "explanation": "飯: meal, boiled rice."
+    },
+    {
+      "id": "place-kanji-r5-16",
+      "rung": 5,
+      "prompt": "How is this word read?",
+      "ja": "寒い",
+      "choices": [
+        "さむい",
+        "ゆらぐ",
+        "ふじみ",
+        "ひれん"
+      ],
+      "answer": 0,
+      "explanation": "寒い is read さむい (cold)."
+    },
+    {
+      "id": "place-kanji-r6-1",
+      "rung": 6,
+      "prompt": "What does this kanji mean?",
+      "ja": "宅",
+      "choices": [
+        "home",
+        "equip",
+        "utmost",
+        "vice-"
+      ],
+      "answer": 0,
+      "explanation": "宅: home, house, residence."
+    },
+    {
+      "id": "place-kanji-r6-2",
+      "rung": 6,
+      "prompt": "How is this word read?",
+      "ja": "関税",
+      "choices": [
+        "かんぜい",
+        "きょうち",
+        "ちょぞう",
+        "こうみん"
+      ],
+      "answer": 0,
+      "explanation": "関税 is read かんぜい (customs)."
+    },
+    {
+      "id": "place-kanji-r6-3",
+      "rung": 6,
+      "prompt": "What does this kanji mean?",
+      "ja": "付",
+      "choices": [
+        "adhere",
+        "present",
+        "style",
+        "judgement"
+      ],
+      "answer": 0,
+      "explanation": "付: adhere, attach, refer to."
+    },
+    {
+      "id": "place-kanji-r6-4",
+      "rung": 6,
+      "prompt": "How is this word read?",
+      "ja": "番組",
+      "choices": [
+        "ばんぐみ",
+        "げつれい",
+        "くやしい",
+        "すみやか"
+      ],
+      "answer": 0,
+      "explanation": "番組 is read ばんぐみ (program)."
+    },
+    {
+      "id": "place-kanji-r6-5",
+      "rung": 6,
+      "prompt": "What does this kanji mean?",
+      "ja": "投",
+      "choices": [
+        "throw",
+        "task",
+        "request",
+        "tune"
+      ],
+      "answer": 0,
+      "explanation": "投: throw, discard, abandon."
+    },
+    {
+      "id": "place-kanji-r6-6",
+      "rung": 6,
+      "prompt": "How is this word read?",
+      "ja": "演説",
+      "choices": [
+        "えんぜつ",
+        "わすれる",
+        "げんけい",
+        "ざちょう"
+      ],
+      "answer": 0,
+      "explanation": "演説 is read えんぜつ (speech)."
+    },
+    {
+      "id": "place-kanji-r6-7",
+      "rung": 6,
+      "prompt": "What does this kanji mean?",
+      "ja": "初",
+      "choices": [
+        "first time",
+        "discuss",
+        "status quo",
+        "difference"
+      ],
+      "answer": 0,
+      "explanation": "初: first time, beginning."
+    },
+    {
+      "id": "place-kanji-r6-8",
+      "rung": 6,
+      "prompt": "How is this word read?",
+      "ja": "認める",
+      "choices": [
+        "みとめる",
+        "べついん",
+        "とうさん",
+        "もうそう"
+      ],
+      "answer": 0,
+      "explanation": "認める is read みとめる (to recognize)."
+    },
+    {
+      "id": "place-kanji-r6-9",
+      "rung": 6,
+      "prompt": "What does this kanji mean?",
+      "ja": "当",
+      "choices": [
+        "hit",
+        "wish",
+        "report",
+        "examination"
+      ],
+      "answer": 0,
+      "explanation": "当: hit, right, appropriate."
+    },
+    {
+      "id": "place-kanji-r6-10",
+      "rung": 6,
+      "prompt": "How is this word read?",
+      "ja": "事情",
+      "choices": [
+        "じじょう",
+        "さいしん",
+        "たにがわ",
+        "かぶぬし"
+      ],
+      "answer": 0,
+      "explanation": "事情 is read じじょう (circumstances)."
+    },
+    {
+      "id": "place-kanji-r6-11",
+      "rung": 6,
+      "prompt": "What does this kanji mean?",
+      "ja": "流",
+      "choices": [
+        "current",
+        "transport",
+        "set free",
+        "general"
+      ],
+      "answer": 0,
+      "explanation": "流: current, a sink, flow."
+    },
+    {
+      "id": "place-kanji-r6-12",
+      "rung": 6,
+      "prompt": "How is this word read?",
+      "ja": "基本",
+      "choices": [
+        "きほん",
+        "ゆずる",
+        "まげる",
+        "そめる"
+      ],
+      "answer": 0,
+      "explanation": "基本 is read きほん (basics)."
+    },
+    {
+      "id": "place-kanji-r6-13",
+      "rung": 6,
+      "prompt": "What does this kanji mean?",
+      "ja": "役",
+      "choices": [
+        "duty",
+        "mingle",
+        "assurance",
+        "somebody"
+      ],
+      "answer": 0,
+      "explanation": "役: duty, war, campaign."
+    },
+    {
+      "id": "place-kanji-r6-14",
+      "rung": 6,
+      "prompt": "How is this word read?",
+      "ja": "可能",
+      "choices": [
+        "かのう",
+        "くちく",
+        "ひくつ",
+        "こもの"
+      ],
+      "answer": 0,
+      "explanation": "可能 is read かのう (possible)."
+    },
+    {
+      "id": "place-kanji-r6-15",
+      "rung": 6,
+      "prompt": "What does this kanji mean?",
+      "ja": "勝",
+      "choices": [
+        "victory",
+        "turn into",
+        "post",
+        "establishment"
+      ],
+      "answer": 0,
+      "explanation": "勝: victory, win, prevail."
+    },
+    {
+      "id": "place-kanji-r6-16",
+      "rung": 6,
+      "prompt": "How is this word read?",
+      "ja": "西側",
+      "choices": [
+        "にしがわ",
+        "えんぽう",
+        "たびだつ",
+        "ぎょこう"
+      ],
+      "answer": 0,
+      "explanation": "西側 is read にしがわ (west side)."
+    },
+    {
+      "id": "place-kanji-r7-1",
+      "rung": 7,
+      "prompt": "What does this kanji mean?",
+      "ja": "針",
+      "choices": [
+        "needle",
+        "example",
+        "inverted",
+        "leader"
+      ],
+      "answer": 0,
+      "explanation": "針: needle, pin, staple."
+    },
+    {
+      "id": "place-kanji-r7-2",
+      "rung": 7,
+      "prompt": "How is this word read?",
+      "ja": "湾岸",
+      "choices": [
+        "わんがん",
+        "たいこう",
+        "いっさい",
+        "へんけい"
+      ],
+      "answer": 0,
+      "explanation": "湾岸 is read わんがん (gulf coast)."
+    },
+    {
+      "id": "place-kanji-r7-3",
+      "rung": 7,
+      "prompt": "What does this kanji mean?",
+      "ja": "王",
+      "choices": [
+        "king",
+        "carrier",
+        "expert",
+        "end"
+      ],
+      "answer": 0,
+      "explanation": "王: king, rule, magnate."
+    },
+    {
+      "id": "place-kanji-r7-4",
+      "rung": 7,
+      "prompt": "How is this word read?",
+      "ja": "込む",
+      "choices": [
+        "こむ",
+        "かき",
+        "いく",
+        "ちか"
+      ],
+      "answer": 0,
+      "explanation": "込む is read こむ (to be crowded)."
+    },
+    {
+      "id": "place-kanji-r7-5",
+      "rung": 7,
+      "prompt": "What does this kanji mean?",
+      "ja": "介",
+      "choices": [
+        "jammed in",
+        "wealth",
+        "valley",
+        "forehead"
+      ],
+      "answer": 0,
+      "explanation": "介: jammed in, shellfish, mediate."
+    },
+    {
+      "id": "place-kanji-r7-6",
+      "rung": 7,
+      "prompt": "How is this word read?",
+      "ja": "富む",
+      "choices": [
+        "とむ",
+        "ぎむ",
+        "かけ",
+        "ぶじ"
+      ],
+      "answer": 0,
+      "explanation": "富む is read とむ (to be rich)."
+    },
+    {
+      "id": "place-kanji-r7-7",
+      "rung": 7,
+      "prompt": "What does this kanji mean?",
+      "ja": "競",
+      "choices": [
+        "emulate",
+        "center",
+        "transit",
+        "incur"
+      ],
+      "answer": 0,
+      "explanation": "競: emulate, compete with, bid."
+    },
+    {
+      "id": "place-kanji-r7-8",
+      "rung": 7,
+      "prompt": "How is this word read?",
+      "ja": "取材",
+      "choices": [
+        "しゅざい",
+        "うきぼり",
+        "なかにわ",
+        "がくもん"
+      ],
+      "answer": 0,
+      "explanation": "取材 is read しゅざい (gathering material)."
+    },
+    {
+      "id": "place-kanji-r7-9",
+      "rung": 7,
+      "prompt": "What does this kanji mean?",
+      "ja": "敗",
+      "choices": [
+        "failure",
+        "lumber",
+        "distinction",
+        "exist"
+      ],
+      "answer": 0,
+      "explanation": "敗: failure, defeat, reversal."
+    },
+    {
+      "id": "place-kanji-r7-10",
+      "rung": 7,
+      "prompt": "How is this word read?",
+      "ja": "友達",
+      "choices": [
+        "ともだち",
+        "のうやく",
+        "くやしい",
+        "ひらたい"
+      ],
+      "answer": 0,
+      "explanation": "友達 is read ともだち (friend)."
+    },
+    {
+      "id": "place-kanji-r7-11",
+      "rung": 7,
+      "prompt": "What does this kanji mean?",
+      "ja": "谷",
+      "choices": [
+        "valley",
+        "touch",
+        "call",
+        "distinction"
+      ],
+      "answer": 0,
+      "explanation": "谷: valley."
+    },
+    {
+      "id": "place-kanji-r7-12",
+      "rung": 7,
+      "prompt": "How is this word read?",
+      "ja": "航空",
+      "choices": [
+        "こうくう",
+        "かなしい",
+        "まじゅつ",
+        "かっこく"
+      ],
+      "answer": 0,
+      "explanation": "航空 is read こうくう (aviation)."
+    },
+    {
+      "id": "place-kanji-r7-13",
+      "rung": 7,
+      "prompt": "What does this kanji mean?",
+      "ja": "逆",
+      "choices": [
+        "inverted",
+        "prize",
+        "dangerous",
+        "merit"
+      ],
+      "answer": 0,
+      "explanation": "逆: inverted, reverse, opposite."
+    },
+    {
+      "id": "place-kanji-r7-14",
+      "rung": 7,
+      "prompt": "How is this word read?",
+      "ja": "処分",
+      "choices": [
+        "しょぶん",
+        "ほほえむ",
+        "ざつだん",
+        "ばっそく"
+      ],
+      "answer": 0,
+      "explanation": "処分 is read しょぶん (disposal)."
+    },
+    {
+      "id": "place-kanji-r7-15",
+      "rung": 7,
+      "prompt": "What does this kanji mean?",
+      "ja": "捜",
+      "choices": [
+        "search",
+        "broaden",
+        "ring",
+        "fall"
+      ],
+      "answer": 0,
+      "explanation": "捜: search, look for, locate."
+    },
+    {
+      "id": "place-kanji-r7-16",
+      "rung": 7,
+      "prompt": "How is this word read?",
+      "ja": "積極的",
+      "choices": [
+        "せっきょくてき",
+        "いんしょくてん",
+        "ちきゅうじょう",
+        "おたんじょうび"
+      ],
+      "answer": 0,
+      "explanation": "積極的 is read せっきょくてき (positive)."
+    },
+    {
+      "id": "place-kanji-r8-1",
+      "rung": 8,
+      "prompt": "What does this kanji mean?",
+      "ja": "寺",
+      "choices": [
+        "Buddhist temple",
+        "quandary",
+        "acquiesce",
+        "exploits"
+      ],
+      "answer": 0,
+      "explanation": "寺: Buddhist temple."
+    },
+    {
+      "id": "place-kanji-r8-2",
+      "rung": 8,
+      "prompt": "How is this word read?",
+      "ja": "仕草",
+      "choices": [
+        "しぐさ",
+        "にらむ",
+        "つなみ",
+        "らせん"
+      ],
+      "answer": 0,
+      "explanation": "仕草 is read しぐさ (gesture)."
+    },
+    {
+      "id": "place-kanji-r8-3",
+      "rung": 8,
+      "prompt": "What does this kanji mean?",
+      "ja": "栄",
+      "choices": [
+        "flourish",
+        "waves",
+        "quake",
+        "sash"
+      ],
+      "answer": 0,
+      "explanation": "栄: flourish, prosperity, honor."
+    },
+    {
+      "id": "place-kanji-r8-4",
+      "rung": 8,
+      "prompt": "How is this word read?",
+      "ja": "損害",
+      "choices": [
+        "そんがい",
+        "みなおす",
+        "まいすう",
+        "すいぶん"
+      ],
+      "answer": 0,
+      "explanation": "損害 is read そんがい (damage)."
+    },
+    {
+      "id": "place-kanji-r8-5",
+      "rung": 8,
+      "prompt": "What does this kanji mean?",
+      "ja": "互",
+      "choices": [
+        "mutually",
+        "publish",
+        "permit",
+        "memorize"
+      ],
+      "answer": 0,
+      "explanation": "互: mutually, reciprocally, together."
+    },
+    {
+      "id": "place-kanji-r8-6",
+      "rung": 8,
+      "prompt": "How is this word read?",
+      "ja": "入札",
+      "choices": [
+        "にゅうさつ",
+        "つまらない",
+        "そうじょう",
+        "しょうこん"
+      ],
+      "answer": 0,
+      "explanation": "入札 is read にゅうさつ (bid)."
+    },
+    {
+      "id": "place-kanji-r8-7",
+      "rung": 8,
+      "prompt": "What does this kanji mean?",
+      "ja": "静",
+      "choices": [
+        "quiet",
+        "stop-over",
+        "becoming",
+        "fabricate"
+      ],
+      "answer": 0,
+      "explanation": "静: quiet."
+    },
+    {
+      "id": "place-kanji-r8-8",
+      "rung": 8,
+      "prompt": "How is this word read?",
+      "ja": "折れる",
+      "choices": [
+        "おれる",
+        "かさん",
+        "ぶたい",
+        "わいろ"
+      ],
+      "answer": 0,
+      "explanation": "折れる is read おれる (to break)."
+    },
+    {
+      "id": "place-kanji-r8-9",
+      "rung": 8,
+      "prompt": "What does this kanji mean?",
+      "ja": "練",
+      "choices": [
+        "practice",
+        "warehouse",
+        "universal",
+        "employ"
+      ],
+      "answer": 0,
+      "explanation": "練: practice, gloss, train."
+    },
+    {
+      "id": "place-kanji-r8-10",
+      "rung": 8,
+      "prompt": "How is this word read?",
+      "ja": "署名",
+      "choices": [
+        "しょめい",
+        "しかくい",
+        "はんげき",
+        "ながいき"
+      ],
+      "answer": 0,
+      "explanation": "署名 is read しょめい (signature)."
+    },
+    {
+      "id": "place-kanji-r8-11",
+      "rung": 8,
+      "prompt": "What does this kanji mean?",
+      "ja": "律",
+      "choices": [
+        "rhythm",
+        "bomb",
+        "harden",
+        "bundle"
+      ],
+      "answer": 0,
+      "explanation": "律: rhythm, law, regulation."
+    },
+    {
+      "id": "place-kanji-r8-12",
+      "rung": 8,
+      "prompt": "How is this word read?",
+      "ja": "遊ぶ",
+      "choices": [
+        "あそぶ",
+        "すいか",
+        "かちく",
+        "たまご"
+      ],
+      "answer": 0,
+      "explanation": "遊ぶ is read あそぶ (to play)."
+    },
+    {
+      "id": "place-kanji-r8-13",
+      "rung": 8,
+      "prompt": "What does this kanji mean?",
+      "ja": "倒",
+      "choices": [
+        "overthrow",
+        "re-",
+        "warehouse",
+        "fare"
+      ],
+      "answer": 0,
+      "explanation": "倒: overthrow, fall, collapse."
+    },
+    {
+      "id": "place-kanji-r8-14",
+      "rung": 8,
+      "prompt": "How is this word read?",
+      "ja": "移植",
+      "choices": [
+        "いしょく",
+        "こうげい",
+        "しつげん",
+        "あくしゅ"
+      ],
+      "answer": 0,
+      "explanation": "移植 is read いしょく (transplanting)."
+    },
+    {
+      "id": "place-kanji-r8-15",
+      "rung": 8,
+      "prompt": "What does this kanji mean?",
+      "ja": "駐",
+      "choices": [
+        "stop-over",
+        "marriage",
+        "embrace",
+        "detain"
+      ],
+      "answer": 0,
+      "explanation": "駐: stop-over, reside in, resident."
+    },
+    {
+      "id": "place-kanji-r8-16",
+      "rung": 8,
+      "prompt": "How is this word read?",
+      "ja": "賃金",
+      "choices": [
+        "ちんぎん",
+        "ほんきょ",
+        "ぶんしょ",
+        "ざいかい"
+      ],
+      "answer": 0,
+      "explanation": "賃金 is read ちんぎん (wages)."
+    },
+    {
+      "id": "place-kanji-r9-1",
+      "rung": 9,
+      "prompt": "What does this kanji mean?",
+      "ja": "祈",
+      "choices": [
+        "pray",
+        "soft",
+        "grandchild",
+        "shoes"
+      ],
+      "answer": 0,
+      "explanation": "祈: pray, wish."
+    },
+    {
+      "id": "place-kanji-r9-2",
+      "rung": 9,
+      "prompt": "How is this word read?",
+      "ja": "子孫",
+      "choices": [
+        "しそん",
+        "ぎれい",
+        "くさい",
+        "ごじょ"
+      ],
+      "answer": 0,
+      "explanation": "子孫 is read しそん (descendant)."
+    },
+    {
+      "id": "place-kanji-r9-3",
+      "rung": 9,
+      "prompt": "What does this kanji mean?",
+      "ja": "照",
+      "choices": [
+        "illuminate",
+        "cotton",
+        "once upon a time",
+        "fat"
+      ],
+      "answer": 0,
+      "explanation": "照: illuminate, shine, compare."
+    },
+    {
+      "id": "place-kanji-r9-4",
+      "rung": 9,
+      "prompt": "How is this word read?",
+      "ja": "血液",
+      "choices": [
+        "けつえき",
+        "おおくら",
+        "けんがく",
+        "ひきしめ"
+      ],
+      "answer": 0,
+      "explanation": "血液 is read けつえき (blood)."
+    },
+    {
+      "id": "place-kanji-r9-5",
+      "rung": 9,
+      "prompt": "What does this kanji mean?",
+      "ja": "衣",
+      "choices": [
+        "garment",
+        "mud",
+        "till",
+        "spicy"
+      ],
+      "answer": 0,
+      "explanation": "衣: garment, clothes, dressing."
+    },
+    {
+      "id": "place-kanji-r9-6",
+      "rung": 9,
+      "prompt": "How is this word read?",
+      "ja": "髪の毛",
+      "choices": [
+        "かみのけ",
+        "しんせい",
+        "かいぞう",
+        "そのほか"
+      ],
+      "answer": 0,
+      "explanation": "髪の毛 is read かみのけ (hair)."
+    },
+    {
+      "id": "place-kanji-r9-7",
+      "rung": 9,
+      "prompt": "What does this kanji mean?",
+      "ja": "塗",
+      "choices": [
+        "paint",
+        "blow",
+        "bough",
+        "forget"
+      ],
+      "answer": 0,
+      "explanation": "塗: paint, plaster, daub."
+    },
+    {
+      "id": "place-kanji-r9-8",
+      "rung": 9,
+      "prompt": "How is this word read?",
+      "ja": "機械",
+      "choices": [
+        "きかい",
+        "ごかい",
+        "もしゅ",
+        "よけい"
+      ],
+      "answer": 0,
+      "explanation": "機械 is read きかい (machine)."
+    },
+    {
+      "id": "place-kanji-r9-9",
+      "rung": 9,
+      "prompt": "What does this kanji mean?",
+      "ja": "磨",
+      "choices": [
+        "grind",
+        "sand",
+        "jump",
+        "sweat"
+      ],
+      "answer": 0,
+      "explanation": "磨: grind, polish, scour."
+    },
+    {
+      "id": "place-kanji-r9-10",
+      "rung": 9,
+      "prompt": "How is this word read?",
+      "ja": "祖父",
+      "choices": [
+        "そふ",
+        "そる",
+        "ぬぐ",
+        "つえ"
+      ],
+      "answer": 0,
+      "explanation": "祖父 is read そふ (grandfather)."
+    },
+    {
+      "id": "place-kanji-r9-11",
+      "rung": 9,
+      "prompt": "What does this kanji mean?",
+      "ja": "沈",
+      "choices": [
+        "sink",
+        "bathe",
+        "sweep",
+        "lamp"
+      ],
+      "answer": 0,
+      "explanation": "沈: sink, be submerged, subside."
+    },
+    {
+      "id": "place-kanji-r9-12",
+      "rung": 9,
+      "prompt": "How is this word read?",
+      "ja": "牛乳",
+      "choices": [
+        "ぎゅうにゅう",
+        "きずきあげる",
+        "てんけいてき",
+        "さしつかえる"
+      ],
+      "answer": 0,
+      "explanation": "牛乳 is read ぎゅうにゅう (milk)."
+    },
+    {
+      "id": "place-kanji-r9-13",
+      "rung": 9,
+      "prompt": "What does this kanji mean?",
+      "ja": "吸",
+      "choices": [
+        "suck",
+        "box",
+        "consume",
+        "watch over"
+      ],
+      "answer": 0,
+      "explanation": "吸: suck, imbibe, inhale."
+    },
+    {
+      "id": "place-kanji-r9-14",
+      "rung": 9,
+      "prompt": "How is this word read?",
+      "ja": "歌詞",
+      "choices": [
+        "かし",
+        "おと",
+        "こめ",
+        "なべ"
+      ],
+      "answer": 0,
+      "explanation": "歌詞 is read かし (song lyrics)."
+    },
+    {
+      "id": "place-kanji-r9-15",
+      "rung": 9,
+      "prompt": "What does this kanji mean?",
+      "ja": "宝",
+      "choices": [
+        "treasure",
+        "seal",
+        "till",
+        "cylinder"
+      ],
+      "answer": 0,
+      "explanation": "宝: treasure, wealth, valuables."
+    },
+    {
+      "id": "place-kanji-r9-16",
+      "rung": 9,
+      "prompt": "How is this word read?",
+      "ja": "柔軟",
+      "choices": [
+        "じゅうなん",
+        "そうちょう",
+        "おおどおり",
+        "むじんぞう"
+      ],
+      "answer": 0,
+      "explanation": "柔軟 is read じゅうなん (flexible)."
+    },
+    {
+      "id": "place-kanji-r10-1",
+      "rung": 10,
+      "prompt": "What does this kanji mean?",
+      "ja": "源",
+      "choices": [
+        "source",
+        "detailed",
+        "perfume",
+        "solely"
+      ],
+      "answer": 0,
+      "explanation": "源: source, origin."
+    },
+    {
+      "id": "place-kanji-r10-2",
+      "rung": 10,
+      "prompt": "How is this word read?",
+      "ja": "下旬",
+      "choices": [
+        "げじゅん",
+        "ぼしゅう",
+        "ようがん",
+        "おいわい"
+      ],
+      "answer": 0,
+      "explanation": "下旬 is read げじゅん (last third of a month)."
+    },
+    {
+      "id": "place-kanji-r10-3",
+      "rung": 10,
+      "prompt": "What does this kanji mean?",
+      "ja": "奨",
+      "choices": [
+        "exhort",
+        "destroy",
+        "consort",
+        "rebuke"
+      ],
+      "answer": 0,
+      "explanation": "奨: exhort, urge, encourage."
+    },
+    {
+      "id": "place-kanji-r10-4",
+      "rung": 10,
+      "prompt": "How is this word read?",
+      "ja": "賠償",
+      "choices": [
+        "ばいしょう",
+        "おのずから",
+        "そそのかす",
+        "とりこわし"
+      ],
+      "answer": 0,
+      "explanation": "賠償 is read ばいしょう (compensation)."
+    },
+    {
+      "id": "place-kanji-r10-5",
+      "rung": 10,
+      "prompt": "What does this kanji mean?",
+      "ja": "博",
+      "choices": [
+        "Dr.",
+        "atmosphere",
+        "collide",
+        "outline"
+      ],
+      "answer": 0,
+      "explanation": "博: Dr., command, esteem."
+    },
+    {
+      "id": "place-kanji-r10-6",
+      "rung": 10,
+      "prompt": "How is this word read?",
+      "ja": "臨時",
+      "choices": [
+        "りんじ",
+        "てらす",
+        "ほうび",
+        "とつぐ"
+      ],
+      "answer": 0,
+      "explanation": "臨時 is read りんじ (temporary)."
+    },
+    {
+      "id": "place-kanji-r10-7",
+      "rung": 10,
+      "prompt": "What does this kanji mean?",
+      "ja": "胆",
+      "choices": [
+        "gall bladder",
+        "hemp",
+        "benefit",
+        "stubborn"
+      ],
+      "answer": 0,
+      "explanation": "胆: gall bladder, courage, pluck."
+    },
+    {
+      "id": "place-kanji-r10-8",
+      "rung": 10,
+      "prompt": "How is this word read?",
+      "ja": "亀裂",
+      "choices": [
+        "きれつ",
+        "うつる",
+        "むだん",
+        "こべつ"
+      ],
+      "answer": 0,
+      "explanation": "亀裂 is read きれつ (crack)."
+    },
+    {
+      "id": "place-kanji-r10-9",
+      "rung": 10,
+      "prompt": "What does this kanji mean?",
+      "ja": "剤",
+      "choices": [
+        "dose",
+        "beans",
+        "hearth",
+        "risk"
+      ],
+      "answer": 0,
+      "explanation": "剤: dose, medicine, drug."
+    },
+    {
+      "id": "place-kanji-r10-10",
+      "rung": 10,
+      "prompt": "How is this word read?",
+      "ja": "刑事",
+      "choices": [
+        "けいじ",
+        "のぞむ",
+        "ごにん",
+        "たくみ"
+      ],
+      "answer": 0,
+      "explanation": "刑事 is read けいじ (detective)."
+    },
+    {
+      "id": "place-kanji-r10-11",
+      "rung": 10,
+      "prompt": "What does this kanji mean?",
+      "ja": "衛",
+      "choices": [
+        "defense",
+        "auspicious",
+        "dissolve",
+        "placenta"
+      ],
+      "answer": 0,
+      "explanation": "衛: defense, protection."
+    },
+    {
+      "id": "place-kanji-r10-12",
+      "rung": 10,
+      "prompt": "How is this word read?",
+      "ja": "執行部",
+      "choices": [
+        "しっこうぶ",
+        "なさけない",
+        "しきじょう",
+        "しつりょう"
+      ],
+      "answer": 0,
+      "explanation": "執行部 is read しっこうぶ (executive)."
+    },
+    {
+      "id": "place-kanji-r10-13",
+      "rung": 10,
+      "prompt": "What does this kanji mean?",
+      "ja": "聴",
+      "choices": [
+        "listen",
+        "attitude",
+        "diameter",
+        "expose"
+      ],
+      "answer": 0,
+      "explanation": "聴: listen, headstrong, naughty."
+    },
+    {
+      "id": "place-kanji-r10-14",
+      "rung": 10,
+      "prompt": "How is this word read?",
+      "ja": "視線",
+      "choices": [
+        "しせん",
+        "ぶんり",
+        "こっし",
+        "けんま"
+      ],
+      "answer": 0,
+      "explanation": "視線 is read しせん (one's line of sight)."
+    },
+    {
+      "id": "place-kanji-r10-15",
+      "rung": 10,
+      "prompt": "What does this kanji mean?",
+      "ja": "熊",
+      "choices": [
+        "bear",
+        "conspire",
+        "beat",
+        "dissolve"
+      ],
+      "answer": 0,
+      "explanation": "熊: bear."
+    },
+    {
+      "id": "place-kanji-r10-16",
+      "rung": 10,
+      "prompt": "How is this word read?",
+      "ja": "就任",
+      "choices": [
+        "しゅうにん",
+        "じゅきゅう",
+        "これをきに",
+        "おんしらず"
+      ],
+      "answer": 0,
+      "explanation": "就任 is read しゅうにん (assumption)."
+    },
+    {
+      "id": "place-kanji-r11-1",
+      "rung": 11,
+      "prompt": "What does this kanji mean?",
+      "ja": "斑",
+      "choices": [
+        "spot",
+        "jaw",
+        "riddle",
+        "starve"
+      ],
+      "answer": 0,
+      "explanation": "斑: spot, blemish, speck."
+    },
+    {
+      "id": "place-kanji-r11-2",
+      "rung": 11,
+      "prompt": "What does this kanji mean?",
+      "ja": "裾",
+      "choices": [
+        "cuff",
+        "pursue",
+        "run",
+        "bystander"
+      ],
+      "answer": 0,
+      "explanation": "裾: cuff, hem, foot of mountain."
+    },
+    {
+      "id": "place-kanji-r11-3",
+      "rung": 11,
+      "prompt": "What does this kanji mean?",
+      "ja": "租",
+      "choices": [
+        "tariff",
+        "majestic plural",
+        "key",
+        "animal"
+      ],
+      "answer": 0,
+      "explanation": "租: tariff, crop tax, borrowing."
+    },
+    {
+      "id": "place-kanji-r11-4",
+      "rung": 11,
+      "prompt": "How is this word read?",
+      "ja": "嫉妬",
+      "choices": [
+        "しっと",
+        "びわこ",
+        "ぼんち",
+        "わかて"
+      ],
+      "answer": 0,
+      "explanation": "嫉妬 is read しっと (jealousy)."
+    },
+    {
+      "id": "place-kanji-r11-5",
+      "rung": 11,
+      "prompt": "What does this kanji mean?",
+      "ja": "耗",
+      "choices": [
+        "decrease",
+        "melting",
+        "lucidity",
+        "suddenness"
+      ],
+      "answer": 0,
+      "explanation": "耗: decrease."
+    },
+    {
+      "id": "place-kanji-r11-6",
+      "rung": 11,
+      "prompt": "What does this kanji mean?",
+      "ja": "剝",
+      "choices": [
+        "come off",
+        "mountain peak",
+        "mountain stream",
+        "fine (i.e. not coarse)"
+      ],
+      "answer": 0,
+      "explanation": "剝: come off, peel, fade."
+    },
+    {
+      "id": "place-kanji-r11-7",
+      "rung": 11,
+      "prompt": "What does this kanji mean?",
+      "ja": "壇",
+      "choices": [
+        "podium",
+        "boil",
+        "chopsticks",
+        "smell"
+      ],
+      "answer": 0,
+      "explanation": "壇: podium, stage, rostrum."
+    },
+    {
+      "id": "place-kanji-r11-8",
+      "rung": 11,
+      "prompt": "How is this word read?",
+      "ja": "口笛",
+      "choices": [
+        "くちぶえ",
+        "ほんやく",
+        "てんきん",
+        "めんじょ"
+      ],
+      "answer": 0,
+      "explanation": "口笛 is read くちぶえ (whistle)."
+    },
+    {
+      "id": "place-kanji-r11-9",
+      "rung": 11,
+      "prompt": "What does this kanji mean?",
+      "ja": "尿",
+      "choices": [
+        "urine",
+        "who",
+        "small low table",
+        "torment"
+      ],
+      "answer": 0,
+      "explanation": "尿: urine."
+    },
+    {
+      "id": "place-kanji-r11-10",
+      "rung": 11,
+      "prompt": "What does this kanji mean?",
+      "ja": "𠮟",
+      "choices": [
+        "scold",
+        "kiln",
+        "wet",
+        "waiter"
+      ],
+      "answer": 0,
+      "explanation": "𠮟: scold, reprove."
+    },
+    {
+      "id": "place-kanji-r11-11",
+      "rung": 11,
+      "prompt": "What does this kanji mean?",
+      "ja": "寮",
+      "choices": [
+        "dormitory",
+        "V.I.P.",
+        "robust",
+        "pickling"
+      ],
+      "answer": 0,
+      "explanation": "寮: dormitory, hostel, villa."
+    },
+    {
+      "id": "place-kanji-r11-12",
+      "rung": 11,
+      "prompt": "How is this word read?",
+      "ja": "風呂",
+      "choices": [
+        "ふろ",
+        "すし",
+        "つち",
+        "つめ"
+      ],
+      "answer": 0,
+      "explanation": "風呂 is read ふろ (bath)."
+    },
+    {
+      "id": "place-kanji-r11-13",
+      "rung": 11,
+      "prompt": "What does this kanji mean?",
+      "ja": "謙",
+      "choices": [
+        "self-effacing",
+        "shield",
+        "heights",
+        "inferiority"
+      ],
+      "answer": 0,
+      "explanation": "謙: self-effacing, humble oneself, condescend."
+    },
+    {
+      "id": "place-kanji-r11-14",
+      "rung": 11,
+      "prompt": "How is this word read?",
+      "ja": "折衷",
+      "choices": [
+        "せっちゅう",
+        "きょうけん",
+        "しゅっせい",
+        "もうしいれ"
+      ],
+      "answer": 0,
+      "explanation": "折衷 is read せっちゅう (compromise)."
+    },
+    {
+      "id": "place-kanji-r11-15",
+      "rung": 11,
+      "prompt": "What does this kanji mean?",
+      "ja": "丙",
+      "choices": [
+        "third class",
+        "self-effacing",
+        "squad",
+        "inferiority"
+      ],
+      "answer": 0,
+      "explanation": "丙: third class, 3rd, 3rd calendar sign."
+    },
+    {
+      "id": "place-kanji-r11-16",
+      "rung": 11,
+      "prompt": "How is this word read?",
+      "ja": "殴る",
+      "choices": [
+        "なぐる",
+        "てぎわ",
+        "はしゃ",
+        "むげん"
+      ],
+      "answer": 0,
+      "explanation": "殴る is read なぐる (to strike)."
+    }
+  ]
+}

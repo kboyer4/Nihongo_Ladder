@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "0.1.0",
+  "rung": {
+    "id": 5,
+    "title": "Living in Japan",
+    "jlptLevel": "N4",
+    "cefr": {
+      "from": "A2",
+      "to": "A2"
+    },
+    "lessonIds": [],
+    "gateTestIds": {},
+    "targets": {
+      "kanji": 300,
+      "words": 1500
+    },
+    "canDo": [
+      {
+        "id": "cando-r5-kanji-1",
+        "track": "kanji",
+        "text": "Can read about 300 kanji, including those on household notices and maps."
+      },
+      {
+        "id": "cando-r5-vocabulary-1",
+        "track": "vocabulary",
+        "text": "Can talk about housing, rules and emergencies with about 1,500 words."
+      },
+      {
+        "id": "cando-r5-grammar-1",
+        "track": "grammar",
+        "text": "Can say what you can do and intend to do, and talk about giving and receiving favours."
+      },
+      {
+        "id": "cando-r5-listening-1",
+        "track": "listening",
+        "text": "Can understand simple instructions, such as garbage sorting rules explained by a neighbour."
+      },
+      {
+        "id": "cando-r5-speaking-1",
+        "track": "speaking",
+        "text": "Can describe your home, routine and plans in a few connected sentences."
+      },
+      {
+        "id": "cando-r5-reading-1",
+        "track": "reading",
+        "text": "Can read simple notices, such as garbage collection days or an evacuation map."
+      },
+      {
+        "id": "cando-r5-writing-1",
+        "track": "writing",
+        "text": "Can write a short note asking for a favour or thanking someone for one."
+      }
+    ]
+  }
+}

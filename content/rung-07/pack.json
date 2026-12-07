@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "0.1.0",
+  "rung": {
+    "id": 7,
+    "title": "Everyday law and history",
+    "jlptLevel": "N3",
+    "cefr": {
+      "from": "B1",
+      "to": "B1"
+    },
+    "lessonIds": [],
+    "gateTestIds": {},
+    "targets": {
+      "kanji": 650,
+      "words": 3750
+    },
+    "canDo": [
+      {
+        "id": "cando-r7-kanji-1",
+        "track": "kanji",
+        "text": "Can read about 650 kanji, covering most everyday forms and official notices."
+      },
+      {
+        "id": "cando-r7-vocabulary-1",
+        "track": "vocabulary",
+        "text": "Can handle most everyday situations, including the doctor, the bank and the ward office, with about 3,750 words."
+      },
+      {
+        "id": "cando-r7-grammar-1",
+        "track": "grammar",
+        "text": "Can talk about conditions with と, ば, たら and なら, and report what you heard or what seems likely."
+      },
+      {
+        "id": "cando-r7-listening-1",
+        "track": "listening",
+        "text": "Can follow the main points of a TV news item on a familiar topic."
+      },
+      {
+        "id": "cando-r7-speaking-1",
+        "track": "speaking",
+        "text": "Can tell a story about past events and give opinions with reasons."
+      },
+      {
+        "id": "cando-r7-reading-1",
+        "track": "reading",
+        "text": "Can read official forms and everyday rules, such as a notice about your residence card, with a dictionary."
+      },
+      {
+        "id": "cando-r7-writing-1",
+        "track": "writing",
+        "text": "Can write a connected text of a few paragraphs about experiences and plans."
+      }
+    ]
+  }
+}

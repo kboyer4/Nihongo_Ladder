@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "0.1.0",
+  "rung": {
+    "id": 10,
+    "title": "Nuance and argument",
+    "jlptLevel": "N1",
+    "cefr": {
+      "from": "B2",
+      "to": "C1"
+    },
+    "lessonIds": [],
+    "gateTestIds": {},
+    "targets": {
+      "kanji": 1500,
+      "words": 8000
+    },
+    "canDo": [
+      {
+        "id": "cando-r10-kanji-1",
+        "track": "kanji",
+        "text": "Can read about 1,500 kanji, including those in editorials and contracts."
+      },
+      {
+        "id": "cando-r10-vocabulary-1",
+        "track": "vocabulary",
+        "text": "Can understand about 8,000 words, including idioms and the language of law and tax."
+      },
+      {
+        "id": "cando-r10-grammar-1",
+        "track": "grammar",
+        "text": "Can understand and use advanced grammar to express fine nuance, contrast and attitude."
+      },
+      {
+        "id": "cando-r10-listening-1",
+        "track": "listening",
+        "text": "Can follow lectures, interviews and debates on unfamiliar topics."
+      },
+      {
+        "id": "cando-r10-speaking-1",
+        "track": "speaking",
+        "text": "Can explain complex topics, such as a contract or a tax question, clearly and in detail."
+      },
+      {
+        "id": "cando-r10-reading-1",
+        "track": "reading",
+        "text": "Can read editorials and opinion columns and identify the writer's attitude."
+      },
+      {
+        "id": "cando-r10-writing-1",
+        "track": "writing",
+        "text": "Can write a well-structured argument with nuance and idiomatic expression."
+      }
+    ]
+  }
+}

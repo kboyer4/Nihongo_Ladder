@@ -8,7 +8,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LADDER } from '../src/config/ladder';
-import { formatPackError, loadPacks, validateSources } from '../src/content/loader';
+import { formatPackError, loadPacks, validatePlacementBank, validateSources } from '../src/content/loader';
 import type { Pack } from '../src/content/schema';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -39,6 +39,18 @@ for (const pack of packs) {
 const sources = validateSources(JSON.parse(readFileSync(join(contentDir, 'SOURCES.json'), 'utf8')));
 if (!sources.ok) errors.push(...sources.errors);
 
+const placementDir = join(contentDir, 'placement');
+let bankCount = 0;
+for (const f of existsSync(placementDir) ? readdirSync(placementDir).filter((x) => x.endsWith('.json')) : []) {
+  const source = `content/placement/${f}`;
+  const r = validatePlacementBank(source, JSON.parse(readFileSync(join(root, source), 'utf8')));
+  if (!r.ok) errors.push(...r.errors);
+  else {
+    bankCount += 1;
+    if (`${r.bank.track}.json` !== f) errors.push({ source, path: 'track', message: `the ${r.bank.track} bank must be named ${r.bank.track}.json` });
+  }
+}
+
 function audioRefs(pack: Pack): string[] {
   return [
     ...pack.kana.map((k) => k.audioRef),
@@ -53,5 +65,5 @@ if (missingAudio > 0) console.warn(`warning: ${missingAudio} audio files not gen
 for (const e of errors) console.error(`error: ${formatPackError(e)}`);
 
 const failed = errors.length > 0 || (strict && missingAudio > 0);
-console.log(`${packs.length}/${inputs.length} packs valid, ${errors.length} errors, ${warnings.length} warnings`);
+console.log(`${packs.length}/${inputs.length} packs valid, ${bankCount} placement banks valid, ${errors.length} errors, ${warnings.length} warnings`);
 process.exit(failed ? 1 : 0);

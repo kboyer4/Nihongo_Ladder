@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "0.1.0",
+  "rung": {
+    "id": 2,
+    "title": "First sentences",
+    "jlptLevel": "N5",
+    "cefr": {
+      "from": "A1",
+      "to": "A1"
+    },
+    "lessonIds": [],
+    "gateTestIds": {},
+    "targets": {
+      "kanji": 50,
+      "words": 400
+    },
+    "canDo": [
+      {
+        "id": "cando-r2-kanji-1",
+        "track": "kanji",
+        "text": "Can recognise about 50 basic kanji, such as numbers, days of the week and 日本, in common words."
+      },
+      {
+        "id": "cando-r2-vocabulary-1",
+        "track": "vocabulary",
+        "text": "Can understand and use about 400 words for numbers, time, money, food and family."
+      },
+      {
+        "id": "cando-r2-grammar-1",
+        "track": "grammar",
+        "text": "Can make simple polite sentences with です and ます and the core particles は, が, を, に and で."
+      },
+      {
+        "id": "cando-r2-listening-1",
+        "track": "listening",
+        "text": "Can catch prices, times and numbers in slow, clear speech, such as at a konbini register."
+      },
+      {
+        "id": "cando-r2-speaking-1",
+        "track": "speaking",
+        "text": "Can introduce yourself and ask simple questions politely."
+      },
+      {
+        "id": "cando-r2-reading-1",
+        "track": "reading",
+        "text": "Can read short sentences in kana with a few simple kanji, such as a shop sign or a price tag."
+      },
+      {
+        "id": "cando-r2-writing-1",
+        "track": "writing",
+        "text": "Can write a short self-introduction in kana with basic kanji."
+      }
+    ]
+  }
+}

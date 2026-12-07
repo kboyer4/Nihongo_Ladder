@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "0.1.0",
+  "rung": {
+    "id": 6,
+    "title": "At work",
+    "jlptLevel": "N3",
+    "cefr": {
+      "from": "A2",
+      "to": "B1"
+    },
+    "lessonIds": [],
+    "gateTestIds": {},
+    "targets": {
+      "kanji": 475,
+      "words": 2600
+    },
+    "canDo": [
+      {
+        "id": "cando-r6-kanji-1",
+        "track": "kanji",
+        "text": "Can read about 475 kanji, enough for many signs, forms and simple articles with some help."
+      },
+      {
+        "id": "cando-r6-vocabulary-1",
+        "track": "vocabulary",
+        "text": "Can talk about work, health and feelings with about 2,600 words."
+      },
+      {
+        "id": "cando-r6-grammar-1",
+        "track": "grammar",
+        "text": "Can use passive and causative forms, explain reasons with 〜んです, and use basic keigo."
+      },
+      {
+        "id": "cando-r6-listening-1",
+        "track": "listening",
+        "text": "Can follow natural-speed conversations on familiar topics when they are clearly spoken."
+      },
+      {
+        "id": "cando-r6-speaking-1",
+        "track": "speaking",
+        "text": "Can explain a problem and its reason, such as why you were late, using polite forms."
+      },
+      {
+        "id": "cando-r6-reading-1",
+        "track": "reading",
+        "text": "Can understand the main points of a short article on a familiar topic."
+      },
+      {
+        "id": "cando-r6-writing-1",
+        "track": "writing",
+        "text": "Can write a polite email to a colleague or teacher."
+      }
+    ]
+  }
+}

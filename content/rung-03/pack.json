@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "0.1.0",
+  "rung": {
+    "id": 3,
+    "title": "Getting around",
+    "jlptLevel": "N5",
+    "cefr": {
+      "from": "A1",
+      "to": "A1"
+    },
+    "lessonIds": [],
+    "gateTestIds": {},
+    "targets": {
+      "kanji": 100,
+      "words": 800
+    },
+    "canDo": [
+      {
+        "id": "cando-r3-kanji-1",
+        "track": "kanji",
+        "text": "Can read about 100 kanji in everyday words, such as station names, days and directions."
+      },
+      {
+        "id": "cando-r3-vocabulary-1",
+        "track": "vocabulary",
+        "text": "Can follow everyday topics like shopping, transport and meals with about 800 words."
+      },
+      {
+        "id": "cando-r3-grammar-1",
+        "track": "grammar",
+        "text": "Can use the て-form to make requests and link actions, and describe things with adjectives."
+      },
+      {
+        "id": "cando-r3-listening-1",
+        "track": "listening",
+        "text": "Can follow a short announcement at a station about the next stop or platform."
+      },
+      {
+        "id": "cando-r3-speaking-1",
+        "track": "speaking",
+        "text": "Can order food, ask for directions and make simple requests."
+      },
+      {
+        "id": "cando-r3-reading-1",
+        "track": "reading",
+        "text": "Can read a simple menu or timetable with furigana."
+      },
+      {
+        "id": "cando-r3-writing-1",
+        "track": "writing",
+        "text": "Can write a short message about plans, such as when and where to meet."
+      }
+    ]
+  }
+}

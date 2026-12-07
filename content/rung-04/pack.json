@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "0.1.0",
+  "rung": {
+    "id": 4,
+    "title": "Plain speech",
+    "jlptLevel": "N4",
+    "cefr": {
+      "from": "A2",
+      "to": "A2"
+    },
+    "lessonIds": [],
+    "gateTestIds": {},
+    "targets": {
+      "kanji": 200,
+      "words": 1150
+    },
+    "canDo": [
+      {
+        "id": "cando-r4-kanji-1",
+        "track": "kanji",
+        "text": "Can read about 200 kanji, enough for common signs and simple instructions."
+      },
+      {
+        "id": "cando-r4-vocabulary-1",
+        "track": "vocabulary",
+        "text": "Can talk about seasons, holidays, hobbies and the weather with about 1,150 words."
+      },
+      {
+        "id": "cando-r4-grammar-1",
+        "track": "grammar",
+        "text": "Can use plain-form sentences, say what you want to do with 〜たい, and compare two things."
+      },
+      {
+        "id": "cando-r4-listening-1",
+        "track": "listening",
+        "text": "Can follow a slow, casual conversation between friends about daily plans."
+      },
+      {
+        "id": "cando-r4-speaking-1",
+        "track": "speaking",
+        "text": "Can switch between polite and casual speech with friends and family."
+      },
+      {
+        "id": "cando-r4-reading-1",
+        "track": "reading",
+        "text": "Can read a short diary entry or blog post about daily life."
+      },
+      {
+        "id": "cando-r4-writing-1",
+        "track": "writing",
+        "text": "Can write a short casual message to a friend or family member."
+      }
+    ]
+  }
+}

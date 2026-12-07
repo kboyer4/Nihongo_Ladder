@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "0.1.0",
+  "rung": {
+    "id": 11,
+    "title": "Formal and literary Japanese",
+    "jlptLevel": "N1",
+    "cefr": {
+      "from": "C1",
+      "to": "C1"
+    },
+    "lessonIds": [],
+    "gateTestIds": {},
+    "targets": {
+      "kanji": 2136,
+      "words": 10000
+    },
+    "canDo": [
+      {
+        "id": "cando-r11-kanji-1",
+        "track": "kanji",
+        "text": "Can read all 2,136 jōyō kanji in context."
+      },
+      {
+        "id": "cando-r11-vocabulary-1",
+        "track": "vocabulary",
+        "text": "Can understand about 10,000 words, enough for essays, debate and current affairs."
+      },
+      {
+        "id": "cando-r11-grammar-1",
+        "track": "grammar",
+        "text": "Can understand the literary and formal grammar used in essays, speeches and official documents."
+      },
+      {
+        "id": "cando-r11-listening-1",
+        "track": "listening",
+        "text": "Can understand fast, natural speech in films, TV dramas and unscripted conversation."
+      },
+      {
+        "id": "cando-r11-speaking-1",
+        "track": "speaking",
+        "text": "Can debate social issues fluently and adapt register to any audience."
+      },
+      {
+        "id": "cando-r11-reading-1",
+        "track": "reading",
+        "text": "Can read essays, literary texts and official documents with ease."
+      },
+      {
+        "id": "cando-r11-writing-1",
+        "track": "writing",
+        "text": "Can write essays and formal documents in an appropriate style."
+      }
+    ]
+  }
+}

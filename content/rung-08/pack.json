@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "0.1.0",
+  "rung": {
+    "id": 8,
+    "title": "News and the state",
+    "jlptLevel": "N2",
+    "cefr": {
+      "from": "B1",
+      "to": "B2"
+    },
+    "lessonIds": [],
+    "gateTestIds": {},
+    "targets": {
+      "kanji": 825,
+      "words": 4900
+    },
+    "canDo": [
+      {
+        "id": "cando-r8-kanji-1",
+        "track": "kanji",
+        "text": "Can read about 825 kanji, including most of those in news headlines."
+      },
+      {
+        "id": "cando-r8-vocabulary-1",
+        "track": "vocabulary",
+        "text": "Can follow news about government, elections and history with about 4,900 words."
+      },
+      {
+        "id": "cando-r8-grammar-1",
+        "track": "grammar",
+        "text": "Can understand written だ/である style and use formal connectors such as しかし, そのため and ただし."
+      },
+      {
+        "id": "cando-r8-listening-1",
+        "track": "listening",
+        "text": "Can follow most of a news broadcast on politics, society or the economy."
+      },
+      {
+        "id": "cando-r8-speaking-1",
+        "track": "speaking",
+        "text": "Can take part in a discussion on a current issue and defend a point of view."
+      },
+      {
+        "id": "cando-r8-reading-1",
+        "track": "reading",
+        "text": "Can read newspaper articles on familiar topics with occasional dictionary use."
+      },
+      {
+        "id": "cando-r8-writing-1",
+        "track": "writing",
+        "text": "Can write a clear opinion piece in だ/である style."
+      }
+    ]
+  }
+}

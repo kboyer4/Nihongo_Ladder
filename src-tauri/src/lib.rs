@@ -2,6 +2,7 @@
 //! Learning logic stays in TypeScript (src/core); Rust only stores and fetches.
 
 pub mod db;
+pub mod progress;
 
 use rusqlite::Connection;
 use serde::Serialize;
@@ -57,6 +58,36 @@ fn profile_update(state: State<'_, AppState>, patch: db::ProfilePatch) -> Result
     with_conn(&state, |c| db::update_profile(c, &patch))
 }
 
+#[tauri::command]
+fn cards_insert(state: State<'_, AppState>, cards: Vec<progress::NewCard>) -> Result<usize, String> {
+    with_conn(&state, |c| progress::insert_cards(c, &cards))
+}
+
+#[tauri::command]
+fn cards_states(state: State<'_, AppState>) -> Result<Vec<progress::CardState>, String> {
+    with_conn(&state, progress::card_states)
+}
+
+#[tauri::command]
+fn lessons_progress(state: State<'_, AppState>) -> Result<Vec<progress::LessonProgress>, String> {
+    with_conn(&state, progress::lesson_progress)
+}
+
+#[tauri::command]
+fn lesson_set_progress(state: State<'_, AppState>, lesson_id: String, status: String) -> Result<(), String> {
+    with_conn(&state, |c| progress::set_lesson_progress(c, &lesson_id, &status))
+}
+
+#[tauri::command]
+fn test_attempt_add(state: State<'_, AppState>, attempt: progress::TestAttempt) -> Result<(), String> {
+    with_conn(&state, |c| progress::add_test_attempt(c, &attempt))
+}
+
+#[tauri::command]
+fn test_attempts_list(state: State<'_, AppState>) -> Result<Vec<progress::TestAttempt>, String> {
+    with_conn(&state, progress::test_attempts)
+}
+
 pub fn data_dir(app: &tauri::App) -> PathBuf {
     // Honour an override so tests and a second profile never touch the real data.
     if let Some(dir) = std::env::var_os("NIHONGO_LADDER_DATA_DIR") {
@@ -80,7 +111,17 @@ pub fn run() {
             app.manage(AppState { conn: Mutex::new(conn), open_error, report, data_dir: dir });
             Ok(())
         })
-        .invoke_handler(tauri::generate_handler![app_status, profile_get, profile_update])
+        .invoke_handler(tauri::generate_handler![
+            app_status,
+            profile_get,
+            profile_update,
+            cards_insert,
+            cards_states,
+            lessons_progress,
+            lesson_set_progress,
+            test_attempt_add,
+            test_attempts_list
+        ])
         .run(tauri::generate_context!())
         .expect("error while running Nihongo Ladder");
 }

@@ -30,6 +30,8 @@ import {
   parseKanjiVg,
   type JmdictEntry,
 } from './lib/dict-parse';
+import { orderKanji, orderWords } from './lib/curriculum-order';
+import { LADDER } from '../src/config/ladder';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const cache = join(root, 'scripts', '.cache');
@@ -89,8 +91,11 @@ for (const ch of [...joyo.map((k) => k.char), ...kanaChars]) {
   components.set(ch, parsed.components);
 }
 
-const kanjiOut = joyo
+const kanjiTargets = LADDER.map((r) => r.targets.kanji);
+const wordTargets = LADDER.map((r) => r.targets.words);
+const kanjiOut = orderKanji(joyo, kanjiTargets)
   .map((k) => ({
+    rung: k.rung,
     char: k.char,
     grade: k.grade,
     strokeCount: k.strokeCount,
@@ -101,8 +106,7 @@ const kanjiOut = joyo
     kunyomi: k.kunyomi,
     meanings: k.meanings,
     components: components.get(k.char) ?? [],
-  }))
-  .sort((a, b) => (a.freq ?? 9999) - (b.freq ?? 9999) || a.strokeCount - b.strokeCount);
+  }));
 
 // --- Kanjium pitch accents ---------------------------------------------------
 console.log('Kanjium accents…');
@@ -155,6 +159,19 @@ for (const block of jmdictEntries(jmdictXml)) {
 }
 words.sort((a, b) => (a.nf ?? 99) - (b.nf ?? 99) || a.id - b.id);
 
+// Curriculum order: rung per word (see scripts/lib/curriculum-order.ts).
+const novelCounts = new Map<string, number>();
+for (const line of readFileSync(need(join(cache, 'kanjium', 'data', 'source_files', 'raw', 'novels_freq.txt')), 'utf8').split('\n')) {
+  const [w, c] = line.split('\t');
+  if (w && c && !w.startsWith('#') && !novelCounts.has(w)) novelCounts.set(w, parseInt(c, 10));
+}
+const kanjiRung = new Map(kanjiOut.map((k) => [k.char, k.rung]));
+const ordered = orderWords(
+  words.map((w, i) => ({ ...w, written: w.k[0] ?? w.r[0]!, newsRank: i, novelCount: novelCounts.get(w.k[0] ?? w.r[0]!) ?? null })),
+  kanjiRung,
+  wordTargets,
+).map(({ written: _w, newsRank: _n, novelCount: _c, ...w }) => w);
+
 const tags: Record<string, string> = {};
 for (const t of [...usedTags].sort()) tags[t] = entities.get(t) ?? t;
 
@@ -169,7 +186,7 @@ const meta = {
   kanjium: { ...kanjium, withPitch },
 };
 writeJson('kanji.json', { meta, kanji: kanjiOut });
-writeJson('words.json', { meta, words });
+writeJson('words.json', { meta, words: ordered });
 writeJson('strokes.json', { meta, viewBox: '0 0 109 109', strokes });
 writeJson('tags.json', tags);
 

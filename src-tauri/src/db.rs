@@ -11,7 +11,10 @@ use std::time::{SystemTime, UNIX_EPOCH};
 
 /// Migrations in order. Index + 1 is the schema version each one produces.
 /// Never edit a shipped migration: add a new one.
-pub const MIGRATIONS: &[(&str, &str)] = &[("0001_initial", include_str!("../migrations/0001_initial.sql"))];
+pub const MIGRATIONS: &[(&str, &str)] = &[
+    ("0001_initial", include_str!("../migrations/0001_initial.sql")),
+    ("0002_track_ceilings", include_str!("../migrations/0002_track_ceilings.sql")),
+];
 
 pub const DB_FILE: &str = "progress.sqlite3";
 pub const SNAPSHOT_DIR: &str = "snapshots";
@@ -145,6 +148,8 @@ fn ensure_profile(conn: &Connection) -> Result<()> {
 #[serde(rename_all = "camelCase")]
 pub struct Profile {
     pub track_rungs: serde_json::Map<String, serde_json::Value>,
+    pub track_ceilings: serde_json::Map<String, serde_json::Value>,
+    pub placement: serde_json::Map<String, serde_json::Value>,
     pub daily_minutes: u32,
     pub online_mode: bool,
     pub settings: serde_json::Map<String, serde_json::Value>,
@@ -159,6 +164,8 @@ pub struct Profile {
 #[serde(rename_all = "camelCase")]
 pub struct ProfilePatch {
     pub track_rungs: Option<serde_json::Map<String, serde_json::Value>>,
+    pub track_ceilings: Option<serde_json::Map<String, serde_json::Value>>,
+    pub placement: Option<serde_json::Map<String, serde_json::Value>>,
     pub daily_minutes: Option<u32>,
     pub settings: Option<serde_json::Map<String, serde_json::Value>>,
     pub placed: Option<bool>,
@@ -174,8 +181,8 @@ fn json_object(text: String) -> Result<serde_json::Map<String, serde_json::Value
 pub fn get_profile(conn: &Connection) -> Result<Profile> {
     let row = conn
         .query_row(
-            "SELECT track_rungs, daily_minutes, online_mode, settings, schema_version, placed, created_at \
-             FROM profile WHERE id = 1",
+            "SELECT track_rungs, daily_minutes, online_mode, settings, schema_version, placed, created_at, \
+             track_ceilings, placement FROM profile WHERE id = 1",
             [],
             |r| {
                 Ok((
@@ -186,6 +193,8 @@ pub fn get_profile(conn: &Connection) -> Result<Profile> {
                     r.get::<_, u32>(4)?,
                     r.get::<_, bool>(5)?,
                     r.get::<_, i64>(6)?,
+                    r.get::<_, String>(7)?,
+                    r.get::<_, String>(8)?,
                 ))
             },
         )
@@ -193,6 +202,8 @@ pub fn get_profile(conn: &Connection) -> Result<Profile> {
         .ok_or_else(|| DbError::Invalid("profile row missing".into()))?;
     Ok(Profile {
         track_rungs: json_object(row.0)?,
+        track_ceilings: json_object(row.7)?,
+        placement: json_object(row.8)?,
         daily_minutes: row.1,
         online_mode: row.2,
         settings: json_object(row.3)?,
@@ -202,28 +213,60 @@ pub fn get_profile(conn: &Connection) -> Result<Profile> {
     })
 }
 
+fn check_rungs(name: &str, rungs: &serde_json::Map<String, serde_json::Value>) -> Result<()> {
+    for (track, v) in rungs {
+        if !v.as_u64().is_some_and(|n| (1..=12).contains(&n)) {
+            return Err(DbError::Invalid(format!("{name} for {track} must be 1 to 12")));
+        }
+    }
+    Ok(())
+}
+
+/// Apply a patch atomically. A track may never sit above its ceiling (Placement rule 2).
 pub fn update_profile(conn: &Connection, patch: &ProfilePatch) -> Result<Profile> {
     if let Some(m) = patch.daily_minutes {
         if ![15, 30, 60].contains(&m) {
             return Err(DbError::Invalid(format!("daily minutes must be 15, 30 or 60, not {m}")));
         }
-        conn.execute("UPDATE profile SET daily_minutes = ?1 WHERE id = 1", params![m])?;
     }
-    if let Some(rungs) = &patch.track_rungs {
-        for (track, v) in rungs {
-            let ok = v.as_u64().is_some_and(|n| (1..=12).contains(&n));
-            if !ok {
-                return Err(DbError::Invalid(format!("rung for {track} must be 1 to 12")));
+    if let Some(r) = &patch.track_rungs {
+        check_rungs("rung", r)?;
+    }
+    if let Some(c) = &patch.track_ceilings {
+        check_rungs("ceiling", c)?;
+    }
+    let current = get_profile(conn)?;
+    let rungs = patch.track_rungs.as_ref().unwrap_or(&current.track_rungs);
+    let ceilings = patch.track_ceilings.as_ref().unwrap_or(&current.track_ceilings);
+    for (track, v) in rungs {
+        if let (Some(rung), Some(ceiling)) = (v.as_u64(), ceilings.get(track).and_then(|c| c.as_u64())) {
+            if rung > ceiling {
+                return Err(DbError::Invalid(format!(
+                    "{track} cannot be moved above Rung {ceiling}; pass its gate test to climb"
+                )));
             }
         }
-        conn.execute("UPDATE profile SET track_rungs = ?1 WHERE id = 1", params![serde_json::to_string(rungs)?])?;
+    }
+    let tx = conn.unchecked_transaction()?;
+    if let Some(m) = patch.daily_minutes {
+        tx.execute("UPDATE profile SET daily_minutes = ?1 WHERE id = 1", params![m])?;
+    }
+    if let Some(r) = &patch.track_rungs {
+        tx.execute("UPDATE profile SET track_rungs = ?1 WHERE id = 1", params![serde_json::to_string(r)?])?;
+    }
+    if let Some(c) = &patch.track_ceilings {
+        tx.execute("UPDATE profile SET track_ceilings = ?1 WHERE id = 1", params![serde_json::to_string(c)?])?;
+    }
+    if let Some(p) = &patch.placement {
+        tx.execute("UPDATE profile SET placement = ?1 WHERE id = 1", params![serde_json::to_string(p)?])?;
     }
     if let Some(settings) = &patch.settings {
-        conn.execute("UPDATE profile SET settings = ?1 WHERE id = 1", params![serde_json::to_string(settings)?])?;
+        tx.execute("UPDATE profile SET settings = ?1 WHERE id = 1", params![serde_json::to_string(settings)?])?;
     }
     if let Some(placed) = patch.placed {
-        conn.execute("UPDATE profile SET placed = ?1 WHERE id = 1", params![placed])?;
+        tx.execute("UPDATE profile SET placed = ?1 WHERE id = 1", params![placed])?;
     }
+    tx.commit()?;
     get_profile(conn)
 }
 
@@ -285,6 +328,32 @@ mod tests {
     }
 
     #[test]
+    fn version_1_database_migrates_forward_keeping_progress() {
+        let dir = tempfile::tempdir().unwrap();
+        let path = dir.path().join(DB_FILE);
+        {
+            // Build a real v1 database with progress in it.
+            let mut conn = Connection::open(&path).unwrap();
+            let tx = conn.transaction().unwrap();
+            tx.execute_batch(MIGRATIONS[0].1).unwrap();
+            tx.pragma_update(None, "user_version", 1).unwrap();
+            tx.commit().unwrap();
+            conn.execute(
+                "INSERT INTO profile (id, track_rungs, daily_minutes, schema_version, created_at) VALUES (1, '{\"grammar\":6}', 60, 1, 0)",
+                [],
+            )
+            .unwrap();
+        }
+        let (conn, report) = open(dir.path()).unwrap();
+        assert_eq!((report.from_version, report.to_version), (1, latest_version()));
+        assert!(report.snapshot.is_some(), "snapshot taken before migrating");
+        let p = get_profile(&conn).unwrap();
+        assert_eq!(p.daily_minutes, 60);
+        assert_eq!(p.track_rungs.get("grammar").and_then(|v| v.as_u64()), Some(6));
+        assert!(p.track_ceilings.is_empty());
+    }
+
+    #[test]
     fn newer_database_is_refused_untouched() {
         let dir = tempfile::tempdir().unwrap();
         let path = dir.path().join(DB_FILE);
@@ -312,6 +381,29 @@ mod tests {
         rungs.insert("grammar".into(), 6.into());
         let p = update_profile(&conn, &ProfilePatch { track_rungs: Some(rungs.clone()), ..Default::default() }).unwrap();
         assert_eq!(p.track_rungs, rungs);
+    }
+
+    #[test]
+    fn a_track_never_goes_above_its_ceiling() {
+        let dir = tempfile::tempdir().unwrap();
+        let (conn, _) = open(dir.path()).unwrap();
+        let map = |n: u64| {
+            let mut m = serde_json::Map::new();
+            m.insert("grammar".into(), n.into());
+            m
+        };
+        // Placement sets rung and ceiling together.
+        update_profile(&conn, &ProfilePatch { track_rungs: Some(map(6)), track_ceilings: Some(map(6)), ..Default::default() }).unwrap();
+        // Lower is fine, back up to the ceiling is fine.
+        update_profile(&conn, &ProfilePatch { track_rungs: Some(map(4)), ..Default::default() }).unwrap();
+        update_profile(&conn, &ProfilePatch { track_rungs: Some(map(6)), ..Default::default() }).unwrap();
+        // Higher is refused and nothing changes.
+        let err = update_profile(&conn, &ProfilePatch { track_rungs: Some(map(7)), daily_minutes: Some(60), ..Default::default() })
+            .unwrap_err();
+        assert!(err.to_string().contains("cannot be moved above Rung 6"));
+        let p = get_profile(&conn).unwrap();
+        assert_eq!(p.track_rungs, map(6));
+        assert_eq!(p.daily_minutes, 30, "a refused patch changes nothing");
     }
 
     #[test]

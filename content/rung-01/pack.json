@@ -32,6 +32,21 @@
         "id": "cando-r1-speaking-1",
         "track": "speaking",
         "text": "Can greet people and say thank you with natural pitch."
+      },
+      {
+        "id": "cando-r1-vocabulary-1",
+        "track": "vocabulary",
+        "text": "Can recognise about 100 everyday words, such as greetings, numbers and family words, when spoken slowly."
+      },
+      {
+        "id": "cando-r1-reading-1",
+        "track": "reading",
+        "text": "Can read words written in hiragana and katakana, such as names and loanwords on signs."
+      },
+      {
+        "id": "cando-r1-writing-1",
+        "track": "writing",
+        "text": "Can write every kana by hand in the correct stroke order."
       }
     ]
   },

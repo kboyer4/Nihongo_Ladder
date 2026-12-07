@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "0.1.0",
+  "rung": {
+    "id": 12,
+    "title": "Native material",
+    "jlptLevel": "beyond-N1",
+    "cefr": {
+      "from": "C1",
+      "to": "C2"
+    },
+    "lessonIds": [],
+    "gateTestIds": {},
+    "targets": {
+      "kanji": 2136,
+      "words": 15000
+    },
+    "canDo": [
+      {
+        "id": "cando-r12-kanji-1",
+        "track": "kanji",
+        "text": "Can read beyond the jōyō list, including names, place names and rare kanji in native texts."
+      },
+      {
+        "id": "cando-r12-vocabulary-1",
+        "track": "vocabulary",
+        "text": "Can understand the vocabulary of native media, including slang, dialect words and idioms."
+      },
+      {
+        "id": "cando-r12-grammar-1",
+        "track": "grammar",
+        "text": "Can recognise Kansai and other dialect grammar, and read simple classical forms."
+      },
+      {
+        "id": "cando-r12-listening-1",
+        "track": "listening",
+        "text": "Can understand Kansai and other regional speech in films and conversation."
+      },
+      {
+        "id": "cando-r12-speaking-1",
+        "track": "speaking",
+        "text": "Can express yourself spontaneously and precisely, with natural pitch and rhythm."
+      },
+      {
+        "id": "cando-r12-reading-1",
+        "track": "reading",
+        "text": "Can read novels, news and online writing as a native reader does."
+      },
+      {
+        "id": "cando-r12-writing-1",
+        "track": "writing",
+        "text": "Can write in any register, from casual messages to formal essays, with native-like control."
+      }
+    ]
+  }
+}
