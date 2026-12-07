@@ -11,9 +11,11 @@ interface FixtureOptions {
   grammar?: number;
   /** Include a vocabulary gate test with this many exercises (vocab section) + 2 Japan questions. */
   gateExercises?: number;
+  /** General Japan Notes cards on this rung (culture track, two review questions each). */
+  notes?: number;
 }
 
-export function fixturePack({ rung, words = 0, grammar = 0, gateExercises = 0 }: FixtureOptions): PackT {
+export function fixturePack({ rung, words = 0, grammar = 0, gateExercises = 0, notes = 0 }: FixtureOptions): PackT {
   const r = `r${rung}`;
   const sentences = [`sent-${r}-a`, `sent-${r}-b`];
   const wordIds = Array.from({ length: words }, (_, i) => `word-${r}-${i}`);
@@ -71,5 +73,10 @@ export function fixturePack({ rung, words = 0, grammar = 0, gateExercises = 0 }:
     })),
     exercises,
     tests,
+    japanNotes: Array.from({ length: notes }, (_, i) => ({
+      id: `note-${r}-${i}`, track: 'culture', rungId: rung, title: `Note ${i}`, bodyEn: 'Body.', bodyJa: '',
+      claims: 'general', sourceUrl: null, asOf: null,
+      reviewQuestions: [{ q: 'Q1?', a: 'A1' }, { q: 'Q2?', a: 'A2' }],
+    })),
   });
 }

@@ -1,5 +1,6 @@
 import { LADDER } from '../../config/ladder';
 import { buildReport, canDoStatuses } from '../../core/report';
+import { WeeklySummaryCard } from '../components/WeeklySummaryCard';
 import type { AppData } from '../lib/appData';
 import { trackLabel } from '../lib/labels';
 
@@ -19,6 +20,8 @@ export function ReportScreen({ data }: { data: AppData }) {
           Levels follow the CEFR, as at Ladder English. A skill shows the level of the last rung it has climbed past.
         </p>
       </header>
+
+      <WeeklySummaryCard data={data} />
 
       <table className="w-full text-sm">
         <thead className="text-left text-stone-500">

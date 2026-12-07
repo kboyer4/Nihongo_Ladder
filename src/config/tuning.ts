@@ -20,6 +20,10 @@ export const tuning = {
     verifyDifficulty: 5,
     /** Failures before an item is pulled into the "tough items" deck. */
     leechLapseThreshold: 8,
+    /** After the first leech flag, flag again every this many further lapses. */
+    leechRepeatEvery: 4,
+    /** Spread due dates slightly so cards learned together do not stay together (FSRS fuzz). */
+    fuzz: true,
   },
 
   session: {
@@ -32,7 +36,23 @@ export const tuning = {
     /** If due reviews exceed this, new items are skipped for the day. */
     reviewBacklogLimit: 150,
     /** Rough seconds per review, used to fit reviews into the session length. */
-    secondsPerReview: 12,
+    secondsPerReview: 10,
+    /** Rough seconds to teach one new item (example sentences, audio, first answers). */
+    secondsPerNewItem: { kana: 15, kanji: 40, word: 30, grammar: 180 } as Record<string, number>,
+    /** New kana per day at 30 minutes (only while the kana track still has untaught items). */
+    newKanaAt30Minutes: 10,
+    /** Minutes for the daily skill drill, by session length. */
+    drillMinutes: { 15: 3, 30: 6, 60: 12 } as Record<number, number>,
+    /** Minutes for the Japan Notes card. */
+    noteMinutes: 3,
+    /** Skill drills rotate daily in this order. */
+    drillRotation: ['listening', 'shadowing', 'reading', 'handwriting'] as const,
+    /** A card answered wrong comes back after at least this many other cards. */
+    requeueGap: 4,
+    /** Cards whose next due time falls within this many minutes come back in the same session. */
+    learnAheadMinutes: 20,
+    /** Local hour when a new study day starts (late-night study counts for the day before). */
+    dayStartsAtHour: 4,
   },
 
   answers: {
@@ -42,6 +62,11 @@ export const tuning = {
     hardOverMs: 15000,
     /** Number of wrong kana that still counts as a near miss ("typo?" retry once). */
     nearMissMaxWrongKana: 1,
+    /** Extra time allowed per typed character before a typed answer counts as slow or fast. */
+    typingMsPerChar: 500,
+    /** English answers: typos allowed (edit distance) for words of at least 5 and 10 letters. */
+    englishTyposAt5: 1,
+    englishTyposAt10: 2,
   },
 
   placement: {
@@ -110,12 +135,13 @@ export const tuning = {
 } as const;
 
 /** Scale the 30-minute new-item caps to another session length (rounded, never below 0). */
-export function newItemCaps(minutes: number): { words: number; kanji: number; grammar: number } {
+export function newItemCaps(minutes: number): { words: number; kanji: number; grammar: number; kana: number } {
   const factor = minutes / tuning.session.newItemsReferenceMinutes;
   const base = tuning.session.newItemsAt30Minutes;
   return {
     words: Math.max(0, Math.round(base.words * factor)),
     kanji: Math.max(0, Math.round(base.kanji * factor)),
     grammar: Math.max(0, Math.round(base.grammar * factor)),
+    kana: Math.max(0, Math.round(tuning.session.newKanaAt30Minutes * factor)),
   };
 }

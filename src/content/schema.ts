@@ -118,6 +118,8 @@ export const Kanji = z.object({
   strokeSvgRef: assetRef,
   /** Kanji are always taught inside words, never readings in isolation. */
   exampleWordIds: z.array(ids.word).min(1),
+  /** Memory aid shown for tough items (leeches). */
+  mnemonic: z.string().optional(),
 });
 
 export const PitchPattern = z.object({
@@ -141,6 +143,8 @@ export const Word = z
     sentenceIds: z.array(ids.sentence).min(2),
     audioRef: assetRef,
     marks: z.array(SpeechMark).default([]),
+    /** Memory aid shown for tough items (leeches). */
+    mnemonic: z.string().optional(),
   })
   .superRefine((w, ctx) => {
     const morae = countMorae(w.kana);
@@ -166,6 +170,8 @@ export const GrammarPoint = z.object({
   contrastWithIds: z.array(ids.grammar).default([]),
   sentenceIds: z.array(ids.sentence).min(2),
   marks: z.array(SpeechMark).default([]),
+  /** Memory aid shown for tough items (leeches). */
+  mnemonic: z.string().optional(),
 });
 
 export const Sentence = z

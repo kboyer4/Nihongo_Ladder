@@ -6,13 +6,17 @@ import { GateTestScreen } from './screens/GateTestScreen';
 import { HomeScreen } from './screens/HomeScreen';
 import { PlacementScreen } from './screens/PlacementScreen';
 import { ReportScreen } from './screens/ReportScreen';
+import { SessionScreen } from './screens/SessionScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
 import { SourcesScreen } from './screens/SourcesScreen';
+import { ToughItemsScreen } from './screens/ToughItemsScreen';
 
-type Screen = { id: 'home' } | { id: 'placement' } | { id: 'report' } | { id: 'settings' } | { id: 'sources' } | { id: 'gate'; track: PlacedTrack; testId: string };
+type Screen = { id: 'today' } | { id: 'tough' } | { id: 'home' } | { id: 'placement' } | { id: 'report' } | { id: 'settings' } | { id: 'sources' } | { id: 'gate'; track: PlacedTrack; testId: string };
 
 const NAV: { id: Screen['id']; label: string }[] = [
+  { id: 'today', label: 'Today' },
   { id: 'home', label: 'Ladders' },
+  { id: 'tough', label: 'Tough items' },
   { id: 'placement', label: 'Placement' },
   { id: 'report', label: 'Report' },
   { id: 'settings', label: 'Settings' },
@@ -22,7 +26,12 @@ const NAV: { id: Screen['id']; label: string }[] = [
 export function App() {
   const [screen, setScreen] = useState<Screen>({ id: 'home' });
   const { data, error, actions } = useAppData();
-  const go = (id: Screen['id']) => setScreen({ id } as Screen);
+  // A new session plan each time Today is opened.
+  const [sessionKey, setSessionKey] = useState(0);
+  const go = (id: Screen['id']) => {
+    if (id === 'today') setSessionKey((k) => k + 1);
+    setScreen({ id } as Screen);
+  };
 
   return (
     <div className="flex min-h-screen">
@@ -66,8 +75,12 @@ export function App() {
 
         {!data ? (
           <p className="text-stone-500">Loading…</p>
+        ) : screen.id === 'today' ? (
+          <SessionScreen key={sessionKey} data={data} actions={actions} onExit={() => go('home')} />
+        ) : screen.id === 'tough' ? (
+          <ToughItemsScreen data={data} actions={actions} />
         ) : screen.id === 'home' ? (
-          <HomeScreen data={data} actions={actions} onPlace={() => go('placement')} onGate={(track, testId) => setScreen({ id: 'gate', track, testId })} />
+          <HomeScreen data={data} actions={actions} onPlace={() => go('placement')} onToday={() => go('today')} onGate={(track, testId) => setScreen({ id: 'gate', track, testId })} />
         ) : screen.id === 'placement' ? (
           <PlacementScreen data={data} actions={actions} onDone={() => go('home')} />
         ) : screen.id === 'gate' ? (

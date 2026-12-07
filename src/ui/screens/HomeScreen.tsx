@@ -1,3 +1,4 @@
+import { dueCards } from '../../core/session';
 import { LADDER } from '../../config/ladder';
 import { SESSION_LENGTHS_MINUTES } from '../../config/tuning';
 import { PLACED_TRACKS, type PlacedTrack } from '../../content/schema';
@@ -11,11 +12,13 @@ export function HomeScreen({
   data,
   actions,
   onPlace,
+  onToday,
   onGate,
 }: {
   data: AppData;
   actions: Actions;
   onPlace: () => void;
+  onToday: () => void;
   onGate: (track: PlacedTrack, testId: string) => void;
 }) {
   const { profile, tracks } = data;
@@ -23,6 +26,8 @@ export function HomeScreen({
   const overall = overallRung(rungs);
   const info = LADDER[overall - 1]!;
   const mocks = mockExamsOffered(rungs);
+  const due = dueCards(data.cards, Date.now()).length;
+  const tough = new Set(data.cards.filter((c) => c.leech).map((c) => c.itemId)).size;
   const lessonsPerRung = new Map(data.content.packs.map((p) => [p.rung.id, p.lessons.length]));
 
   const moveTrack = (track: PlacedTrack, rung: number) => {
@@ -62,6 +67,19 @@ export function HomeScreen({
           ))}
         </fieldset>
       </header>
+
+      <div className="mb-8 flex flex-wrap items-center justify-between gap-4 rounded-lg border border-stone-900 bg-stone-900 p-5 text-white dark:border-stone-100 dark:bg-stone-100 dark:text-stone-900">
+        <div>
+          <h2 className="font-semibold">Today’s session · {profile.dailyMinutes} minutes</h2>
+          <p className="mt-1 text-sm opacity-80" data-testid="due-count">
+            {due === 0 ? 'No reviews due' : `${due} review${due === 1 ? '' : 's'} due`}, then new lessons, a skill drill and a Japan Notes card.
+            {tough > 0 && ` ${tough} tough item${tough === 1 ? '' : 's'} waiting.`}
+          </p>
+        </div>
+        <button type="button" onClick={onToday} className="shrink-0 rounded-md bg-hinomaru px-5 py-2 text-sm font-medium text-white" data-testid="start-today">
+          Start today’s session
+        </button>
+      </div>
 
       {!profile.placed ? (
         <div className="mb-8 flex items-center justify-between gap-4 rounded-lg border border-stone-200 bg-white p-5 dark:border-stone-800 dark:bg-stone-900">

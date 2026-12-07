@@ -14,6 +14,7 @@ use std::time::{SystemTime, UNIX_EPOCH};
 pub const MIGRATIONS: &[(&str, &str)] = &[
     ("0001_initial", include_str!("../migrations/0001_initial.sql")),
     ("0002_track_ceilings", include_str!("../migrations/0002_track_ceilings.sql")),
+    ("0003_study_sessions", include_str!("../migrations/0003_study_sessions.sql")),
 ];
 
 pub const DB_FILE: &str = "progress.sqlite3";
@@ -290,7 +291,17 @@ mod tests {
         assert!(report.snapshot.is_none(), "an empty database needs no snapshot");
         assert_eq!(
             tables(&conn),
-            vec!["cards", "journal", "lesson_progress", "profile", "recordings", "review_log", "test_attempts", "tutor_chats"]
+            vec![
+                "cards",
+                "journal",
+                "lesson_progress",
+                "profile",
+                "recordings",
+                "review_log",
+                "study_sessions",
+                "test_attempts",
+                "tutor_chats"
+            ]
         );
         let p = get_profile(&conn).unwrap();
         assert_eq!(p.daily_minutes, 30);

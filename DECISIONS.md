@@ -27,7 +27,10 @@ plus a short demo note per milestone.
 - **Audio (open question):** Kyle offered ElevenLabs, with a Japanese-speaking version of his
   own voice ("Kyle - A Teacher's Voice - Japanese speaking"), for listening audio. That changes
   a fixed decision (TTS is VOICEVOX), so it waits for Kyle's choice before Milestone 4, when
-  audio is first generated. No ElevenLabs credits have been spent.
+  audio is first generated. No ElevenLabs credits have been spent. Recommended split (see
+  D-016): VOICEVOX for word and sentence audio, ElevenLabs native Japanese voices for listening
+  dialogues. Kyle replied "for sure, let's get started"; I took that as the go-ahead for
+  Milestone 3 and will confirm the audio split before generating any audio in Milestone 4.
 
 ## Milestone 1 — skeleton and data
 
@@ -203,3 +206,115 @@ estimate when written.
   and vocabulary to 5 was placed on grammar 7, kanji 3, vocabulary 6 in 41 questions; the
   other four tracks were estimated; grammar could then be moved down to 5 but not above 7.
 - The release binary migrated the Milestone 1 database to version 2, writing a snapshot first.
+
+## Milestone 3 — FSRS and the daily session
+
+### D-016 Audio engines (proposed, to confirm before Milestone 4)
+Word and sentence audio stays on VOICEVOX: the app draws the pitch accent over every word, and
+VOICEVOX lets each accent phrase be set from the Kanjium data so the audio matches the line.
+Listening dialogues and monologues would use ElevenLabs' native, standard-Japanese library
+voices (several speakers, natural speed), pre-generated at build time and bundled, so the app
+stays offline. Kyle's own Japanese-speaking voice is not used as the model for listening or
+shadowing. Nothing is generated until Kyle confirms; each voice's terms go on the Sources screen.
+
+### D-017 How a session fits the time
+- Reviews always go first and may fill the whole session. What does not fit stays due.
+- Once reviews are placed, the drill (3/6/12 min at 15/30/60) and the Japan note (3 min) are
+  held back before new items take the rest. Strict "fill in order" starved the drill and the
+  note every day after the second week in the 30-day simulation; both are part of the daily
+  loop, so they keep their small slot.
+- The spec's new-item numbers (10 words, 5 kanji, 1 grammar point at 30 minutes) are caps.
+  When time is short, new items give way one at a time: kana first, then words, then kanji;
+  the grammar point goes last. In the simulation a 30-minute day settles at about 7 to 10 new
+  words plus the grammar point, with 80 to 100 reviews.
+- Time estimates (tuning.ts): 10 s per review; per new item 15 s kana, 30 s word, 40 s kanji,
+  180 s grammar point.
+- The backlog pause (more than 150 due) also pauses the Japan note, because its questions
+  join the reviews. The drill stays.
+- A study day turns at 4 a.m. local time. Cards due any time before that count as due today.
+  Cards taught but never answered (a session closed early) are due straight away.
+
+### D-018 Answer checking and rating
+- Japanese answers compare NFKC-normalised hiragana: katakana and hiragana alike,
+  punctuation and spaces ignored, any accepted form (kana or kanji) right.
+- Near miss: a kana-only answer within one kana edit (substitution, insertion or deletion) of
+  an accepted kana form, for answers of two kana or more. One "typo?" retry; a correct retry
+  rates Hard.
+- Recognised slips name their rule: small っ, long vowels, small ゃゅょ, voicing marks,
+  じ/ぢ and ず/づ, and particle spellings. Anything else shows the answer and the item.
+- English answers: lower case, "to"/articles and bracketed notes ignored, any meaning or
+  part of a meaning accepted, 1 typo allowed from 5 letters and 2 from 10. A wrong English
+  answer offers "I was right" (key R), which counts it correct and rates it Good, because
+  English meanings have too many valid wordings to list.
+- Kana "character → sound" cards take typed romaji, in either spelling (shi or si).
+- Auto-rating: wrong is Again; correct after a typo retry is Hard; correct is Easy under 4 s
+  and Hard over 15 s, plus 0.5 s per typed character; Good otherwise. Keys 1 to 4 override,
+  Enter continues.
+- The romaji converter follows Hepburn and wāpuro spellings. "nn" before a vowel is ん plus a
+  new n (konnichiha → こんにちは), so ん followed by a vowel is typed n' (tan'i → たんい).
+- Grammar cards use the content's exercises when they exist: cloze, sentence building and
+  pattern choice. Without one, they fall back to the grammar point's example sentences, or to
+  typing the pattern for its meaning.
+
+### D-019 Leeches and the tough items deck
+A card becomes a leech at 8 lapses (spec) and again every 4 further lapses (Anki's habit).
+Leeches leave the daily reviews and wait in Tough items. That screen shows the item with an
+optional `mnemonic` (a new optional field on kanji, words and grammar points, written with
+the content) and "fresh" example sentences: other sentences in the content that use the word
+or kanji. Kyle practises them there and sends each back to the daily reviews with one click.
+
+### D-020 FSRS settings
+ts-fsrs with request_retention 0.90, short-term learning steps on, and fuzz on, so items
+learned together drift apart. Tests run with fuzz off. Every review is stored in one
+transaction: the card's new state and its log row, with the state before. A review whose card
+changed underneath it, for example in a second window, is refused and nothing is saved.
+
+### D-021 Time studied
+Migration 0003 adds `study_sessions`. Active time only counts while the window is visible and
+Kyle has typed or clicked in the last two minutes, so a session left open is not counted as
+study.
+
+### D-022 End-to-end tests: WebdriverIO `remote()` under Vitest
+The daily-session test drives the release build through tauri-driver and WebKitWebDriver
+using WebdriverIO's standalone `remote()` API inside Vitest, rather than the separate wdio
+test runner. One test runner, fewer dependencies. WebKitWebDriver speaks classic WebDriver
+only, so the test sets `wdio:enforceWebDriverClassic`. The test runs a full session with a
+throwaway data folder, restarts the app and checks that the reviews were saved. It also
+passes in a network namespace with only loopback up (no internet).
+
+### D-023 Japanese input on Wayland (fcitx5 + Mozc)
+The answer box leaves IME composition alone: no romaji conversion while composing, and
+Enter while composing confirms the IME candidate rather than submitting. A browser test
+simulates a Mozc-style composition to check this. It cannot reproduce fcitx5 on KDE Wayland
+inside WebKitGTK, so **Kyle: please check on the X395** (Today → Start → any card that asks for
+Japanese → switch to Mozc and type). If no IME window appears in the app, start it once from
+a terminal with `GTK_IM_MODULE=fcitx nihongo-ladder` and tell me whether that fixes it. If it
+does, I'll put it in the desktop launcher. The built-in romaji converter works without any
+IME.
+
+### Milestone 3 demo note
+- `npm run test:all`: 153 Vitest tests and 16 Rust tests, all green. New: scheduling
+  (learning to review, lapses, retention at the due date, failed verify cards, leeches),
+  auto-rating, romaji to kana (24 spellings), answer checking and mistake rules, card prompts
+  for every card type, the session builder (fill order, caps by session length,
+  second-session caps, backlog pause at more than 150 with the reason, interleaving,
+  requeue), and review storage in Rust (atomic review, stale-review refusal, study time).
+- 30-day simulation (`src/core/simulation.test.ts`): a learner who recalls each card with the
+  FSRS-predicted probability, 30 minutes a day.
+  - Every day: new items within the caps, all due reviews cleared, the drill and a Japan note
+    included, never the same item twice in a row.
+  - Daily reviews settle at 80 to 100. Retention on mature cards is 0.84 to 0.96 (target
+    0.90).
+  - After a 30-day break the first day has more than 150 due, so new items pause with the
+    reason. The backlog clears within two weeks and new items resume. Nothing is reset, and
+    the only loss is the streak.
+- `xvfb-run -a npm run test:e2e`: WebdriverIO drives the real release app.
+  - Learn the five vowels and answer all their cards, one wrong on purpose (the reason is
+    shown), skip the drill, read the bowing note, answer its questions (the typo retry works).
+  - Restart the app: the report shows the same reviews and six new items. Also passes with
+    no network.
+- The release binary, run with no network, migrated the Milestone 2 database to version 3,
+  writing a snapshot first.
+- Still open: fcitx5 + Mozc in the app window on KDE Wayland (D-023), and `makepkg -si` on the
+  X395 (Milestone 1).
+

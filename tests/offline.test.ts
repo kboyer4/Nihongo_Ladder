@@ -87,8 +87,8 @@ describe('built UI makes no outside requests', () => {
     const origin = 'http://127.0.0.1:4179';
     await page.goto(origin);
     await page.getByRole('heading', { name: /Overall rung|Rung 1/u }).first().waitFor();
-    for (const name of ['Settings', 'Sources', 'Ladders']) {
-      await page.getByRole('button', { name }).click();
+    for (const name of ['Today', 'Tough items', 'Report', 'Placement', 'Settings', 'Sources', 'Ladders']) {
+      await page.getByRole('navigation', { name: 'Main' }).getByRole('button', { name, exact: true }).click();
       await page.waitForLoadState('networkidle');
     }
     const outside = requests.filter((u) => !u.startsWith(origin) && !u.startsWith('data:'));
@@ -96,4 +96,42 @@ describe('built UI makes no outside requests', () => {
     expect(requests.length).toBeGreaterThan(0);
     await context.close();
   }, 60_000);
+
+  it('leaves IME composition alone: no romaji conversion and Enter picks the candidate', async () => {
+    const context = await browser!.newContext();
+    const page = await context.newPage();
+    await page.goto('http://127.0.0.1:4179');
+    await page.getByTestId('start-today').click();
+    await page.getByTestId('start').click();
+    while (await page.getByTestId('teach').count()) await page.getByTestId('next-item').click();
+    const KANA: Record<string, string> = { 'kana-3042': 'a', 'kana-3044': 'i', 'kana-3046': 'u', 'kana-3048': 'e', 'kana-304a': 'o' };
+    const input = page.getByLabel('Your answer');
+    // Answer romaji cards until a card that wants Japanese typed.
+    for (let i = 0; i < 12; i++) {
+      const card = (await page.getByTestId('review').getAttribute('data-card'))!;
+      if (card.endsWith(':audio-to-kana')) break;
+      await input.fill(KANA[card.split(':')[0]!]!);
+      await input.press('Enter');
+      await page.getByTestId('continue').waitFor();
+      await page.waitForTimeout(320);
+      await page.getByTestId('continue').click();
+    }
+    const card = (await page.getByTestId('review').getAttribute('data-card'))!;
+    expect(card).toMatch(/:audio-to-kana$/u);
+    const want = { 'kana-3042': 'あ', 'kana-3044': 'い', 'kana-3046': 'う', 'kana-3048': 'え', 'kana-304a': 'お' }[card.split(':')[0]!]!;
+    await input.focus();
+    const cdp = await context.newCDPSession(page);
+    // Mozc-style composition: the converter must not touch it, and Enter must not submit.
+    await cdp.send('Input.imeSetComposition', { text: 'ka', selectionStart: 2, selectionEnd: 2 });
+    expect(await input.inputValue()).toBe('ka');
+    await page.keyboard.press('Enter');
+    expect(await page.getByTestId('feedback').count()).toBe(0);
+    await cdp.send('Input.insertText', { text: want });
+    expect(await input.inputValue()).toBe(want);
+    await page.waitForTimeout(50);
+    await input.press('Enter');
+    await expect(page.getByTestId('verdict').innerText()).resolves.toBe('Correct');
+    await context.close();
+  }, 60_000);
 });
+

@@ -33,4 +33,14 @@ npm run test:all      # typecheck, Vitest, content validation, Rust tests
 The browser tests in `tests/offline.test.ts` use Playwright's Chromium; on a fresh machine run
 `npx playwright install chromium` once.
 
+The end-to-end test drives the real desktop app through WebdriverIO and tauri-driver:
+
+```bash
+cargo install tauri-driver   # once; WebKitWebDriver already comes with webkit2gtk-4.1
+npm run tauri:build
+npm run test:e2e             # headless: xvfb-run -a npm run test:e2e
+```
+
+It uses a throwaway profile in /tmp, never your real progress.
+
 Data lives in `~/.local/share/nihongo-ladder/` (progress database and pre-migration snapshots).

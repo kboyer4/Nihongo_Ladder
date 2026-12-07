@@ -3,6 +3,7 @@
 
 pub mod db;
 pub mod progress;
+pub mod review;
 
 use rusqlite::Connection;
 use serde::Serialize;
@@ -88,6 +89,46 @@ fn test_attempts_list(state: State<'_, AppState>) -> Result<Vec<progress::TestAt
     with_conn(&state, progress::test_attempts)
 }
 
+#[tauri::command]
+fn cards_all(state: State<'_, AppState>) -> Result<Vec<review::CardRow>, String> {
+    with_conn(&state, review::all_cards)
+}
+
+#[tauri::command]
+fn cards_teach(state: State<'_, AppState>, cards: Vec<review::CardRow>) -> Result<usize, String> {
+    with_conn(&state, |c| review::insert_card_rows(c, &cards))
+}
+
+#[tauri::command]
+fn review_apply(state: State<'_, AppState>, card: review::CardRow, log: review::ReviewLog) -> Result<(), String> {
+    with_conn(&state, |c| review::apply_review(c, &card, &log))
+}
+
+#[tauri::command]
+fn card_set_flags(state: State<'_, AppState>, id: String, leech: Option<bool>, suspended: Option<bool>) -> Result<(), String> {
+    with_conn(&state, |c| review::set_card_flags(c, &id, leech, suspended))
+}
+
+#[tauri::command]
+fn review_logs_since(state: State<'_, AppState>, since: i64) -> Result<Vec<review::ReviewLog>, String> {
+    with_conn(&state, |c| review::review_logs_since(c, since))
+}
+
+#[tauri::command]
+fn study_session_start(state: State<'_, AppState>, minutes: i64, plan: serde_json::Value) -> Result<review::StudySession, String> {
+    with_conn(&state, |c| review::start_session(c, minutes, &plan))
+}
+
+#[tauri::command]
+fn study_session_update(state: State<'_, AppState>, id: i64, active_ms: i64, ended: bool) -> Result<(), String> {
+    with_conn(&state, |c| review::update_session(c, id, active_ms, ended))
+}
+
+#[tauri::command]
+fn study_sessions_since(state: State<'_, AppState>, since: i64) -> Result<Vec<review::StudySession>, String> {
+    with_conn(&state, |c| review::sessions_since(c, since))
+}
+
 pub fn data_dir(app: &tauri::App) -> PathBuf {
     // Honour an override so tests and a second profile never touch the real data.
     if let Some(dir) = std::env::var_os("NIHONGO_LADDER_DATA_DIR") {
@@ -120,7 +161,15 @@ pub fn run() {
             lessons_progress,
             lesson_set_progress,
             test_attempt_add,
-            test_attempts_list
+            test_attempts_list,
+            cards_all,
+            cards_teach,
+            review_apply,
+            card_set_flags,
+            review_logs_since,
+            study_session_start,
+            study_session_update,
+            study_sessions_since
         ])
         .run(tauri::generate_context!())
         .expect("error while running Nihongo Ladder");
